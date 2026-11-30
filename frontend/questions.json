@@ -1,0 +1,2202 @@
+[
+  {
+    "id": 1,
+    "q": "Tính tẩu (hay tinh tẩu) còn được gọi bằng những tên nào khác?",
+    "options": [
+      "Đàn Nguyệt hoặc đàn Tam",
+      "Đàn Tính hoặc đàn Tẩu",
+      "Đàn Bầu hoặc đàn Tranh",
+      "Đàn Nhị hoặc đàn Sáo"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 2,
+    "q": "Tên Hán-Việt của đàn Tính tẩu là gì?",
+    "options": [
+      "Địa cầm",
+      "Phong cầm",
+      "Thiên cầm",
+      "Thủy cầm"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 3,
+    "q": "Tính tẩu là nhạc cụ truyền thống của những cộng đồng dân tộc nào được nhắc đến trong tài liệu?",
+    "options": [
+      "Người Kinh, Hoa, Chăm ở Việt Nam",
+      "Người Mông, Dao, Hà Nhì ở Tây Bắc",
+      "Người Ê Đê, Gia Rai, Ba Na ở Tây Nguyên",
+      "Người Choang ở Trung Quốc, người Tày, Nùng, Thái ở Việt Nam (cùng một số vùng ở Lào, Thái Lan)"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 4,
+    "q": "Trong tiếng Tày, từ \"tính\" đọc chệch từ chữ Hán nào?",
+    "options": [
+      "天 (tiān)",
+      "地 (dì)",
+      "山 (shān)",
+      "水 (shuǐ)"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 5,
+    "q": "Chữ 天 (tiān) trong tiếng Hán có nghĩa là gì?",
+    "options": [
+      "Đất",
+      "Trời",
+      "Nước",
+      "Lửa"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 6,
+    "q": "Trong tiếng Tày, từ \"tẩu\" có nghĩa là gì?",
+    "options": [
+      "Dây đàn",
+      "Cần đàn",
+      "Bầu (quả bầu)",
+      "Mặt đàn"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 7,
+    "q": "Dịch sát nghĩa ra tiếng Việt, \"tính tẩu\" có nghĩa là gì?",
+    "options": [
+      "Đàn trời",
+      "Đàn bầu",
+      "Đàn tiên",
+      "Đàn then"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 8,
+    "q": "Vì sao nhiều người gọi tính tẩu là đàn tính để tránh nhầm lẫn?",
+    "options": [
+      "Để khỏi nhầm với đàn bầu của người miền xuôi",
+      "Vì đàn không có bầu vang",
+      "Vì đàn chỉ dùng cho trẻ em",
+      "Vì đàn do người Kinh chế tác"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 9,
+    "q": "Dịch \"tính tẩu\" thành \"đàn bầu\" là đúng hay sai?",
+    "options": [
+      "Đúng hoàn toàn",
+      "Sai, vì dễ gây nhầm lẫn với đàn bầu của người miền xuôi",
+      "Chỉ đúng khi biểu diễn trên sân khấu",
+      "Chỉ đúng ở vùng Tây Bắc"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 10,
+    "q": "Cách hiểu đúng nhất về \"đàn tính\" là gì?",
+    "options": [
+      "Là một loại sáo trúc của người Tày",
+      "Là một loại trống cái trong lễ hội",
+      "Là cách gọi tắt của đàn tính tẩu",
+      "Là tên gọi khác của chùm xóc nhạc"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 11,
+    "q": "Đối với dân tộc Choang ở Trung Quốc và người Tày ở Việt Nam, đàn tính là nhạc cụ chính dùng để làm gì?",
+    "options": [
+      "Chỉ dùng để đánh báo giờ",
+      "Chỉ dùng trong tang lễ",
+      "Chỉ dùng để trang trí nhà sàn",
+      "Độc tấu, đệm hát và chơi giai điệu múa"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 12,
+    "q": "Khi đệm hát, đàn tính thường chơi giai điệu nào?",
+    "options": [
+      "Giai điệu của lời ca",
+      "Nhạc giao hưởng phương Tây",
+      "Giai điệu hoàn toàn tách rời lời ca",
+      "Tiếng động vật kêu"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 13,
+    "q": "Trong nhạc múa thiên cầm của dân tộc Choang có đặc điểm gì?",
+    "options": [
+      "Không có bài bản cố định",
+      "Có những bài bản riêng",
+      "Chỉ dùng trống thay đàn",
+      "Chỉ biểu diễn vào ban đêm"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 14,
+    "q": "Trong nghi lễ cổ, cây đàn Tính được ví như hình ảnh gì?",
+    "options": [
+      "Chiếc thuyền vượt biển lớn",
+      "Cây cầu nối các bản làng",
+      "Con ngựa thần đưa ông Then/bà Then đi khắp mường trời, mường đất",
+      "Ngọn đèn soi đường ban đêm"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 15,
+    "q": "Đàn Tính giữ vai trò gì trong hát Then?",
+    "options": [
+      "Chỉ giữ nhịp phụ",
+      "Chỉ dùng làm đạo cụ cầm tay khi múa",
+      "Không giữ vai trò hòa âm",
+      "Dẫn dắt giai điệu, hòa âm và là \"giọng hát thứ hai\" nâng đỡ lời ca"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 16,
+    "q": "Vì sao đàn Tính được coi là \"giọng hát thứ hai\" trong hát Then?",
+    "options": [
+      "Vì tiếng đàn hòa quyện, dẫn dắt và nâng đỡ lời ca của người hát",
+      "Vì đàn có thể phát ra tiếng nói của con người",
+      "Vì luôn có hai người chơi cùng lúc",
+      "Vì đàn chỉ vang lên khi người hát dừng lại"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 17,
+    "q": "Mối liên hệ giữa hát Then và đàn Tính là gì?",
+    "options": [
+      "Hai loại hình nghệ thuật hoàn toàn độc lập",
+      "Gắn bó mật thiết, không thể tách rời trong thực hành Then",
+      "Hát Then không bao giờ dùng đàn Tính",
+      "Đàn Tính chỉ dùng cho múa, không dùng cho hát"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 18,
+    "q": "Trong thực hành Then, \"mường trời\" và \"mường đất\" gợi nhắc điều gì?",
+    "options": [
+      "Hai tỉnh miền núi phía Bắc",
+      "Hai loại nhạc cụ gõ",
+      "Không gian tâm linh và không gian trần gian trong hành trình Then",
+      "Hai mùa trong năm"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 19,
+    "q": "Tên gọi \"thiên cầm\" mang sắc thái ý nghĩa nào?",
+    "options": [
+      "Gắn với nghề đánh bắt cá",
+      "Gắn với nghề dệt thổ cẩm",
+      "Gắn với nghề rèn nông cụ",
+      "Gắn với bầu trời, sự linh thiêng và kết nối cõi trên"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 20,
+    "q": "Khi nhắc đến đàn Tính của người Tày, Nùng, cần phân biệt rõ với loại đàn nào của người Kinh ở miền xuôi?",
+    "options": [
+      "Đàn bầu",
+      "Đàn tỳ bà",
+      "Đàn nhị",
+      "Đàn tranh"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 21,
+    "q": "Chữ \"tẩu\" trong tiếng Tày chỉ bộ phận nào gắn liền với nguồn gốc nhạc cụ?",
+    "options": [
+      "Cành tre",
+      "Quả bầu",
+      "Miếng đồng",
+      "Da trâu"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 22,
+    "q": "Ngoài người Tày và người Nùng, dân tộc nào ở Việt Nam cũng gắn liền với thực hành Then và đàn tính?",
+    "options": [
+      "Người Khmer",
+      "Người Cơ Ho",
+      "Người Thái",
+      "Người Chứt"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 23,
+    "q": "Đàn tính xuất hiện trong những không gian diễn xướng nào?",
+    "options": [
+      "Chỉ trong nghi lễ cổ",
+      "Chỉ trên sân khấu hiện đại",
+      "Chỉ trong gia đình khi có tang",
+      "Cả hình thức cổ (nghi lễ) và hình thức mới (biểu diễn, văn nghệ)"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 24,
+    "q": "Trong truyền thuyết dân gian, âm thanh đàn tính có sức tác động mạnh mẽ đến đâu?",
+    "options": [
+      "Tới cả con người, loài vật và cỏ cây",
+      "Chỉ tới người chơi đàn",
+      "Chỉ tới chim muông trên trời",
+      "Chỉ tới cá dưới suối"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 25,
+    "q": "Tại sao gọi đàn tính là nhạc cụ cốt lõi của hát Then?",
+    "options": [
+      "Vì nó to nhất trong dàn nhạc lễ nghi",
+      "Vì nó dẫn giai điệu, đệm hát và là biểu tượng linh thiêng của Then",
+      "Vì nó làm hoàn toàn bằng kim loại",
+      "Vì chỉ nghệ nhân nam mới được chạm vào"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 26,
+    "q": "Trong tiếng Tày, việc gọi \"tính\" là đàn xuất phát từ cách hiểu nào?",
+    "options": [
+      "Người Tày mượn tiếng Anh",
+      "Người Tày dịch từ tiếng Pháp",
+      "Người Tày cố dịch chữ \"thiên\" thành đàn, kết hợp với \"tẩu\" là bầu thành đàn then",
+      "Người Tày gọi theo tên người thợ làm đàn"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 27,
+    "q": "Điểm giống nhau giữa người Choang (Trung Quốc) và người Tày (Việt Nam) trong việc sử dụng đàn tính là gì?",
+    "options": [
+      "Đều cấm phụ nữ chơi đàn tính",
+      "Đều chỉ dùng đàn tính trong lễ cưới",
+      "Đều làm bầu đàn bằng gốm",
+      "Đều coi đây là nhạc cụ chính để độc tấu, đệm hát và múa"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 28,
+    "q": "Khi biểu diễn văn nghệ hiện đại, đàn tính có thể kết hợp với nhạc cụ nào để làm dày hòa âm?",
+    "options": [
+      "Sáo trúc, nhị (đàn cò), trống dân tộc",
+      "Piano điện, trống jazz",
+      "Guitar điện, kèn saxophone",
+      "Đàn organ, trống điện tử"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 29,
+    "q": "Trong hát Then truyền thống, đàn tính đệm hát theo cách nào?",
+    "options": [
+      "Chơi nhạc dạo kéo dài suốt bài mà không theo lời",
+      "Thường chơi giai điệu của lời ca",
+      "Chỉ gảy một nốt duy nhất",
+      "Chỉ đánh nhịp chân"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 30,
+    "q": "Hiểu đúng nguồn gốc tên gọi \"tính tẩu\" giúp tránh sai lầm nào?",
+    "options": [
+      "Tránh nhầm với cây sáo",
+      "Tránh nhầm với cái chiêng",
+      "Tránh dịch nhầm thành \"đàn bầu\" của người miền xuôi",
+      "Tránh nhầm với chiếc quạt"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 31,
+    "q": "Nhân vật chính trong truyền thuyết nguồn gốc cây đàn tính của người Tày là ai?",
+    "options": [
+      "Một vị tướng quân đi mở cõi",
+      "Một cô gái dệt vải bên suối",
+      "Một vị vua cai quản mường trời",
+      "Một chàng trai nghèo không lấy được vợ"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 32,
+    "q": "Điều gì khiến chàng trai trong truyền thuyết buồn phiền khi ra suối?",
+    "options": [
+      "Nhìn xuống nước thấy khuôn mặt mình đã trở nên già nua",
+      "Làm rơi mất cuốc cày xuống suối",
+      "Bị nước cuốn trôi áo mới",
+      "Thấy suối cạn nước vào mùa mưa"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 33,
+    "q": "Khi cô đơn và buồn phiền, chàng trai ao ước có được thứ gì để tâm giao?",
+    "options": [
+      "Một con ngựa trắng",
+      "Một cây đàn",
+      "Một ngôi nhà lớn",
+      "Một thanh gươm báu"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 34,
+    "q": "Chàng trai đã lên trời xin ban cho những vật gì?",
+    "options": [
+      "Vàng bạc và ngọc ngà",
+      "Hạt lúa giống và trâu cày",
+      "Hạt quả bầu và giống cây dâu để nuôi tằm",
+      "Rượu ngon và thịt lợn"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 35,
+    "q": "Nguyên liệu chính chàng trai dùng để chế tác cây đàn tính là gì?",
+    "options": [
+      "Gỗ lim và dây đồng",
+      "Tre già và dây cước",
+      "Vỏ dừa và dây nilon",
+      "Quả bầu nậm và tơ tằm"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 36,
+    "q": "Ban đầu, cây đàn tính do chàng trai chế tác có bao nhiêu dây?",
+    "options": [
+      "12 dây",
+      "3 dây",
+      "7 dây",
+      "5 dây"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 37,
+    "q": "Vì sao tiếng đàn 12 dây ban đầu lại khiến vạn vật sầu não?",
+    "options": [
+      "Vì dây đàn làm bằng đồng quá chói tai",
+      "Vì mỗi khi gẩy đàn, tâm sự u buồn của chàng hóa vào âm thanh",
+      "Vì chàng trai đánh đàn vào lúc nửa đêm",
+      "Vì bầu đàn bị nứt"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 38,
+    "q": "Khi nghe tiếng đàn u buồn của chàng trai, con người và vạn vật phản ứng ra sao?",
+    "options": [
+      "Chim chóc bay đến hót theo",
+      "Mưa gió lập tức tạnh hẳn",
+      "Người và vật nao lòng chẳng buồn ăn, cỏ cây buồn mà héo úa",
+      "Muông thú nhảy múa vui vẻ"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 39,
+    "q": "Ai đã can thiệp vì lo lắng nếu chàng trai cứ đàn như vậy thì vạn vật sẽ chết hết?",
+    "options": [
+      "Thần Sấm",
+      "Hà Bá",
+      "Thổ Địa",
+      "Bụt"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 40,
+    "q": "Bụt đã yêu cầu người chế tác đàn làm gì?",
+    "options": [
+      "Bỏ bớt đi 9 dây, chỉ giữ lại 3 dây",
+      "Thêm vào 12 dây nữa",
+      "Đốt bỏ cây đàn",
+      "Chuyển đàn xuống đáy suối"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 41,
+    "q": "Sau khi chỉ còn 3 dây như cây đàn tính ngày nay, âm thanh của đàn thay đổi thế nào?",
+    "options": [
+      "Không phát ra tiếng kêu nữa",
+      "Không còn âm thanh sầu não mà chỉ còn âm rộn ràng, tươi vui, trầm bổng",
+      "Chỉ còn tiếng trầm đục",
+      "Chỉ vang lên khi có gió thổi"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 42,
+    "q": "Con số dây đàn tính hiện nay theo truyền thuyết là bao nhiêu?",
+    "options": [
+      "4 dây",
+      "6 dây",
+      "3 dây",
+      "12 dây"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 43,
+    "q": "Số dây đàn bị bỏ bớt theo lời Bụt là bao nhiêu?",
+    "options": [
+      "3 dây",
+      "6 dây",
+      "12 dây",
+      "9 dây"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 44,
+    "q": "Tại sao chàng trai lại xin giống cây dâu để nuôi tằm?",
+    "options": [
+      "Để có tơ tằm làm nguyên liệu chế tác đàn tính",
+      "Để dệt chăn bán lấy tiền",
+      "Để làm thức ăn cho trâu",
+      "Để lợp mái nhà"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 45,
+    "q": "Qua truyền thuyết, cây đàn tính ra đời từ nhu cầu tinh thần nào của con người?",
+    "options": [
+      "Nhu cầu khoe của cải",
+      "Nhu cầu sẻ chia, tâm giao khi cô đơn, buồn tủi",
+      "Nhu cầu báo động khi có giặc",
+      "Nhu cầu thi đấu thể thao"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 46,
+    "q": "Sự thay đổi từ 12 dây xuống 3 dây trong truyền thuyết mang ý nghĩa biểu tượng gì?",
+    "options": [
+      "Sự giảm sút chất lượng nhạc cụ",
+      "Sự lãng quên nguồn cội",
+      "Chuyển hóa nỗi buồn cá nhân thành niềm vui, sức sống hài hòa với thiên nhiên",
+      "Sự chấm dứt các nghi lễ"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 47,
+    "q": "Trong truyền thuyết, hình ảnh \"cỏ cây buồn mà héo úa\" thể hiện điều gì?",
+    "options": [
+      "Cây cối không chịu được nắng",
+      "Đất đai bị nhiễm mặn",
+      "Sâu bệnh phá hoại mùa màng",
+      "Sự gắn kết chặt chẽ giữa tâm trạng con người và thế giới tự nhiên"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 48,
+    "q": "Quả bầu được dùng trong truyền thuyết có tên gọi cụ thể là gì?",
+    "options": [
+      "Quả bầu nậm",
+      "Quả bầu hồ lô",
+      "Quả bầu sao",
+      "Quả bầu dài"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 49,
+    "q": "Trước khi lên trời xin giống, chàng trai sống trong hoàn cảnh thế nào?",
+    "options": [
+      "Giàu có bậc nhất bản",
+      "Nghèo khó, chưa lấy được vợ, tuổi ngày một lớn",
+      "Là thầy cúng nổi tiếng",
+      "Là thợ rèn lâu năm"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 50,
+    "q": "Âm sắc của đàn tính sau khi được Bụt điều chỉnh dây được mô tả bằng các từ nào?",
+    "options": [
+      "Buồn bã, ai oán, thê lương",
+      "Chói tai, gắt gỏng, khô khan",
+      "Rộn ràng, tươi vui, trầm bổng",
+      "Nhỏ nhẹ, rời rạc, đứt quãng"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 51,
+    "q": "Truyền thuyết về đàn tính thuộc kho tàng văn hóa của dân tộc nào?",
+    "options": [
+      "Dân tộc Ê Đê",
+      "Dân tộc Chăm",
+      "Dân tộc Hoa",
+      "Dân tộc Tày"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 52,
+    "q": "Vì sao Bụt lo lắng khi tiếng đàn 12 dây vang lên quá buồn?",
+    "options": [
+      "Lo vạn vật sẽ chết hết vì u buồn",
+      "Lo mất ngủ",
+      "Lo hỏng dây đàn",
+      "Lo chim chóc không về tổ"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 53,
+    "q": "Chi tiết chàng trai nhìn xuống suối thấy mặt già nua thể hiện sự trôi chảy của yếu tố nào?",
+    "options": [
+      "Dòng điện",
+      "Thời gian",
+      "Ánh sáng",
+      "Không gian vũ trụ"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 54,
+    "q": "Tơ tằm trong truyền thuyết gắn với loại cây nào?",
+    "options": [
+      "Cây tre",
+      "Cây thông",
+      "Cây dâu",
+      "Cây bàng"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 55,
+    "q": "Nhờ đâu cây đàn tính trở thành nhạc cụ mang âm hưởng tươi vui, gắn bó với đời sống cộng đồng?",
+    "options": [
+      "Nhờ thay bầu bằng sắt",
+      "Nhờ dùng dây nilon",
+      "Nhờ không gảy đàn nữa",
+      "Nhờ sự điều chỉnh bớt dây theo lời Bụt từ 12 dây còn 3 dây"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 56,
+    "q": "Bầu vang (bộ phận tăng âm) của đàn tính được làm từ bộ phận nào?",
+    "options": [
+      "Nửa quả bầu khô (cắt ngang)",
+      "Một khối gỗ đặc",
+      "Nửa quả bí ngô tươi",
+      "Ống tre già"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 57,
+    "q": "Đường kính phổ biến của bầu vang đàn tính là bao nhiêu?",
+    "options": [
+      "Từ 5 đến 8 cm",
+      "Thường từ 15 đến 25 cm",
+      "Từ 40 đến 60 cm",
+      "Từ 70 đến 100 cm"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 58,
+    "q": "Để có độ vang và âm sắc chuẩn, người làm đàn thường chọn loại quả bầu như thế nào?",
+    "options": [
+      "Quả bầu méo và mỏng vỏ",
+      "Quả bầu còn xanh và non",
+      "Quả bầu tròn và dày đều",
+      "Quả bầu bị sâu đục"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 59,
+    "q": "Mặt đàn tính thường được làm bằng loại gỗ nào?",
+    "options": [
+      "Gỗ thông",
+      "Gỗ bạch đàn",
+      "Gỗ xà cừ",
+      "Gỗ cây ngô đồng"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 60,
+    "q": "Độ dày phổ biến của mặt đàn làm bằng gỗ cây ngô đồng là khoảng bao nhiêu?",
+    "options": [
+      "Khoảng 3 mm",
+      "Khoảng 20 mm",
+      "Khoảng 50 mm",
+      "Khoảng 0,5 mm"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 61,
+    "q": "Trên mặt đàn tính thường khoét bao nhiêu lỗ thoát âm và có hình gì?",
+    "options": [
+      "1 lỗ hình vuông",
+      "2 lỗ hình hoa thị",
+      "4 lỗ hình tam giác",
+      "Không có lỗ thoát âm"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 62,
+    "q": "Trước kia, 2 lỗ hoa thị trên đàn tính thường được khoét ở vị trí nào?",
+    "options": [
+      "Ở đầu cần đàn",
+      "Ở trục lên dây",
+      "Ở phía sau bầu đàn",
+      "Ở ngựa đàn"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 63,
+    "q": "Ngựa đàn của đàn tính nằm ở đâu và có đặc điểm gì?",
+    "options": [
+      "Rất lớn, nằm ở cuối cần đàn",
+      "Nằm bên trong bầu vang",
+      "Nằm ở đầu lưỡi liềm",
+      "Tương đối nhỏ, nằm trên mặt đàn"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 64,
+    "q": "Cần đàn tính thường làm bằng loại gỗ nào?",
+    "options": [
+      "Gỗ dâu hoặc gỗ thừng mục",
+      "Gỗ sưa hoặc gỗ trắc",
+      "Gỗ cao su hoặc gỗ keo",
+      "Gỗ mít hoặc gỗ xoan"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 65,
+    "q": "Đặc điểm hình dáng và trọng lượng của cần đàn tính là gì?",
+    "options": [
+      "Nặng và cong hình chữ S",
+      "Nhẹ và thẳng",
+      "Rỗng ruột và ngắn ngủn",
+      "Dẹt như mái chèo"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 66,
+    "q": "Chiều dài cần đàn tính thường được đo bằng đơn vị dân gian nào?",
+    "options": [
+      "Khoảng 2 sải tay",
+      "Khoảng 1 gang tay",
+      "Khoảng 9 nắm tay của người chơi đàn",
+      "Khoảng 20 bước chân"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 67,
+    "q": "Theo kinh nghiệm dân gian, chiều dài cần đàn tính đo theo nắm tay của người chơi có ý nghĩa gì?",
+    "options": [
+      "Càng dài thì tiếng càng nhỏ",
+      "Chỉ để phân biệt đàn đắt và đàn rẻ",
+      "Không liên quan gì tới giọng hát",
+      "Số đo cỡ nào thì hợp với cỡ giọng hát của người có số đo ấy"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 68,
+    "q": "Phần dưới của cần đàn tính được gắn vào bầu vang như thế nào?",
+    "options": [
+      "Xuyên qua bầu vang",
+      "Dán keo bên ngoài bầu vang",
+      "Buộc dây quanh bầu vang",
+      "Treo lơ lửng trên miệng bầu"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 69,
+    "q": "Phần trên cùng của cần đàn (đầu đàn) thường được uốn cong tạo hình gì?",
+    "options": [
+      "Hình quả táo hoặc quả lê",
+      "Hình lưỡi liềm hoặc đầu rồng, đầu phượng…",
+      "Hình chiếc lá chuối",
+      "Hình ngôi sao năm cánh"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 70,
+    "q": "Mặt cần đàn tính có đặc điểm gì khác so với đàn tam?",
+    "options": [
+      "Có nhiều phím nổi bằng kim loại",
+      "Có gắn gương soi",
+      "Trơn, không có phím như đàn tam",
+      "Có khắc chữ Hán nổi"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 71,
+    "q": "Trên đầu cần đàn tính thường có bao nhiêu trục dây?",
+    "options": [
+      "6 hoặc 8 trục dây",
+      "10 hoặc 12 trục dây",
+      "Không có trục dây",
+      "2 hoặc 3 trục dây"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 72,
+    "q": "Vai trò của bầu vang trong cấu tạo đàn tính là gì?",
+    "options": [
+      "Là bộ phận tăng âm",
+      "Là bộ phận giữ nhịp chân",
+      "Là bộ phận gõ chuông",
+      "Là bộ phận xòe quạt"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 73,
+    "q": "Quả bầu làm bầu vang cần được xử lý thế nào trước khi chế tác?",
+    "options": [
+      "Luộc chín rồi bổ đôi",
+      "Phơi/làm khô và cắt ngang lấy nửa quả",
+      "Ngâm nước muối 1 năm",
+      "Phủ sơn dầu bên trong"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 74,
+    "q": "Kích cỡ bầu vang của đàn tính thay đổi phụ thuộc vào yếu tố nào?",
+    "options": [
+      "Màu áo của người hát",
+      "Số lượng khán giả",
+      "Quả bầu lớn nhỏ",
+      "Tên bản nhạc"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 75,
+    "q": "Vì sao mặt đàn dùng gỗ ngô đồng xẻ mỏng khoảng 3 mm?",
+    "options": [
+      "Vì gỗ ngô đồng rất cứng như đá",
+      "Để chống thấm nước tuyệt đối",
+      "Để làm nặng phần đầu đàn",
+      "Để hỗ trợ độ rung và truyền âm thanh hiệu quả"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 76,
+    "q": "Sự thay đổi vị trí 2 lỗ hoa thị từ phía sau bầu đàn ra mặt đàn nhằm mục đích gì?",
+    "options": [
+      "Để thoát âm trực tiếp, rõ ràng hơn từ mặt đàn",
+      "Để tiết kiệm gỗ",
+      "Để giấu bụi bẩn",
+      "Để giảm chiều dài cần đàn"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 77,
+    "q": "Bộ phận nào của đàn tính nâng đỡ dây đàn trên mặt đàn?",
+    "options": [
+      "Quả bầu nậm",
+      "Ngựa đàn",
+      "Chùm xóc nhạc",
+      "Lỗ hoa thị"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 78,
+    "q": "Gỗ dâu và gỗ thừng mục có ưu điểm gì khi làm cần đàn tính?",
+    "options": [
+      "Rất giòn và dễ gãy",
+      "Chìm trong nước",
+      "Nhẹ, thẳng và phù hợp chế tác truyền thống",
+      "Có mùi tanh"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 79,
+    "q": "Hốc luồn dây ở đầu đàn tính phục vụ cho bộ phận nào?",
+    "options": [
+      "Chiếc chuông đồng",
+      "Dải lụa trang trí",
+      "Quạt giấy",
+      "Các trục dây"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 80,
+    "q": "Khi so sánh cấu tạo bầu vang và cần đàn, điểm nối giữa chúng là gì?",
+    "options": [
+      "Phần dưới cần đàn xuyên qua bầu vang",
+      "Nối bằng bản lề kim loại",
+      "Nối bằng ống cao su",
+      "Không nối với nhau"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 81,
+    "q": "Đường kính 15 – 25 cm áp dụng cho bộ phận nào của đàn tính?",
+    "options": [
+      "Chiều dài cần đàn",
+      "Bầu vang",
+      "Độ dày mặt đàn",
+      "Đường kính vòng xóc nhạc"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 82,
+    "q": "Khoảng 3 mm áp dụng cho thông số nào của đàn tính?",
+    "options": [
+      "Đường kính bầu vang",
+      "Chiều dài cần đàn",
+      "Độ dày mặt đàn bằng gỗ cây ngô đồng",
+      "Đường kính vòng khuyên đồng"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 83,
+    "q": "Khoảng 9 nắm tay áp dụng cho bộ phận nào của đàn tính?",
+    "options": [
+      "Đường kính lỗ hoa thị",
+      "Số lượng trục dây",
+      "Số lượng lỗ thoát âm",
+      "Chiều dài cần đàn"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 84,
+    "q": "Nghệ thuật tạo hình đầu rồng, đầu phượng hoặc lưỡi liềm ở đỉnh cần đàn thể hiện điều gì?",
+    "options": [
+      "Óc thẩm mỹ, sự khéo léo và yếu tố biểu tượng văn hóa của nghệ nhân",
+      "Sự ngẫu nhiên khi cưa gỗ",
+      "Quy định bắt buộc của máy móc",
+      "Tính năng dùng để gõ trống"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 85,
+    "q": "Mặt cần đàn trơn không có phím đòi hỏi người chơi đàn tính phải làm gì?",
+    "options": [
+      "Bấm vào các phím kim loại",
+      "Kiểm soát cao độ và ngón bấm linh hoạt bằng cảm âm, kinh nghiệm",
+      "Dùng dùi gõ vào cần đàn",
+      "Thổi hơi qua cần đàn"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 86,
+    "q": "Trong mọi hình thức hát Then, cặp nhạc cụ nào luôn đi cùng nhau như \"bộ đôi linh hồn\"?",
+    "options": [
+      "Trống cái và Chũm chọe",
+      "Sáo trúc và Nhị",
+      "Đàn Tính và Chùm xóc nhạc",
+      "Thanh la và Chiêng nhỏ"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 87,
+    "q": "Chùm xóc nhạc còn có những tên gọi phổ biến nào khác?",
+    "options": [
+      "Trống cơm hoặc đàn đáy",
+      "Kèn bầu hoặc sáo dọc",
+      "Đàn tỳ bà hoặc đàn tranh",
+      "Cỗ nhạc hoặc cỗ ngựa"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 88,
+    "q": "Chùm xóc nhạc thuộc nhóm nhạc cụ nào?",
+    "options": [
+      "Nhạc cụ gõ tự thân vang",
+      "Nhạc cụ hơi",
+      "Nhạc cụ dây kéo",
+      "Nhạc cụ phím bấm"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 89,
+    "q": "Người Tày, Nùng gọi chùm xóc nhạc theo vùng bằng những tên nào?",
+    "options": [
+      "Đàn bầu, đàn nguyệt, đàn kìm",
+      "Miạc, pây mạ, sáu mạ, sáu má rính",
+      "Cồng chiêng, trống chiến",
+      "Sáo mông, khèn bè"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 90,
+    "q": "Cấu tạo của chùm xóc nhạc gồm những gì?",
+    "options": [
+      "Một miếng da căng trên khung gỗ lớn",
+      "Một ống tre khoét lỗ bấm",
+      "Nhiều vòng khuyên bằng đồng hoặc sắt xâu thành chùm hoặc gắn lên vòng tròn/thanh gỗ nhỏ, đôi khi có thêm quả chuông đồng nhỏ",
+      "Một dây kim loại căng trên hộp gỗ"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 91,
+    "q": "Đường kính phổ biến của các vòng khuyên bằng đồng hoặc sắt trên chùm xóc nhạc là bao nhiêu?",
+    "options": [
+      "50 – 80 mm",
+      "100 – 150 mm",
+      "2 – 5 mm",
+      "15 – 18 mm"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 92,
+    "q": "Khi ngồi hát, nghệ nhân thường sử dụng chùm xóc nhạc bằng cách nào?",
+    "options": [
+      "Xỏ vào ngón chân cái để dậm nhịp",
+      "Kẹp vào nách",
+      "Đội trên đỉnh đầu",
+      "Ngậm trong miệng"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 93,
+    "q": "Khi đứng múa chầu, nghệ nhân thường sử dụng chùm xóc nhạc bằng cách nào?",
+    "options": [
+      "Đặt cố định trên sàn nhà",
+      "Cầm trên tay rung/lắc",
+      "Treo lên trần nhà",
+      "Đá mạnh về phía trước"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 94,
+    "q": "Âm thanh \"leng keng\" của chùm xóc nhạc mô phỏng âm thanh gì?",
+    "options": [
+      "Tiếng thác nước đổ",
+      "Tiếng sấm rền",
+      "Tiếng lục lạc ngựa",
+      "Tiếng gió thổi qua rừng"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 95,
+    "q": "Chùm xóc nhạc có vai trò gì trong diễn xướng Then?",
+    "options": [
+      "Chỉ dùng để trang trí trang phục",
+      "Chỉ dùng khi kết thúc buổi lễ",
+      "Thay thế hoàn toàn tiếng hát",
+      "Giữ trường độ/tiết tấu, dẫn nhịp múa và tạo không khí linh thiêng"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 96,
+    "q": "Vì sao chùm xóc nhạc cũng được gọi là \"cỗ ngựa\"?",
+    "options": [
+      "Vì tiếng rung leng keng gợi tiếng lục lạc ngựa trên hành trình Then",
+      "Vì nó có hình con ngựa bằng đá",
+      "Vì nó nặng bằng một con ngựa",
+      "Vì chỉ dùng trong hội đua ngựa"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 97,
+    "q": "Bộ đôi Đàn Tính – Chùm xóc nhạc xuất hiện ở những hình thức hát Then nào?",
+    "options": [
+      "Chỉ ở hát Then mới",
+      "Mọi hình thức hát Then (cổ và mới)",
+      "Chỉ ở hát Then cổ",
+      "Chỉ ở lễ hội ngoài trời"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 98,
+    "q": "Sự kết hợp giữa giai điệu đàn Tính và tiếng xóc nhạc tạo nên hiệu quả gì?",
+    "options": [
+      "Chỉ có tiếng gõ đơn điệu",
+      "Làm át tiếng hát của nghệ nhân",
+      "Vừa có giai điệu mềm mại, dẫn dắt vừa có tiết tấu đều đặn, linh thiêng",
+      "Khiến người nghe không phân biệt được nhịp"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 99,
+    "q": "Trong các tên gọi vùng miền của chùm xóc nhạc, tên nào được liệt kê trong tài liệu?",
+    "options": [
+      "Đàn nhị",
+      "Trống cái",
+      "Sáo trúc",
+      "Miạc"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 100,
+    "q": "Ngoài vòng khuyên đồng hoặc sắt, chùm xóc nhạc đôi khi có thêm chi tiết nào?",
+    "options": [
+      "Các quả chuông đồng nhỏ",
+      "Các dây đàn tơ tằm",
+      "Các mảnh gương thủy tinh",
+      "Các lông chim công"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 101,
+    "q": "Khi dậm nhịp bằng ngón chân cái lúc ngồi hát, bộ phận nào của chùm xóc nhạc được dùng?",
+    "options": [
+      "Chiếc dùi gỗ",
+      "Vòng xỏ ngón chân cái nối với chùm khuyên/nhạc",
+      "Chiếc quạt giấy",
+      "Chiếc nhị"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 102,
+    "q": "Trong múa chầu, việc rung/lắc chùm xóc nhạc trên tay phối hợp với yếu tố nào?",
+    "options": [
+      "Việc thổi kèn đồng",
+      "Việc đánh trống cái",
+      "Động tác hình thể, bước chân và nhịp điệu của bài Then",
+      "Việc gảy đàn tranh"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 103,
+    "q": "Đặc điểm nổi bật của âm thanh chùm xóc nhạc là gì?",
+    "options": [
+      "Trầm nặng, ù tai, kéo dài hàng phút",
+      "Nhẹ như tiếng thở",
+      "Khô khốc như tiếng gõ gỗ",
+      "Leng keng, giòn, giữ trường độ và gợi không khí linh thiêng"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 104,
+    "q": "Trong bảng tóm tắt phân loại, Chùm xóc nhạc giữ vai trò gì?",
+    "options": [
+      "Đệm nhịp cốt lõi",
+      "Nhạc cụ hơi phụ trợ",
+      "Nhạc cụ dây chính",
+      "Đạo cụ múa hình thể"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 105,
+    "q": "Nếu thiếu chùm xóc nhạc trong hát Then truyền thống thì điều gì bị ảnh hưởng trực tiếp?",
+    "options": [
+      "Màu sắc trang phục",
+      "Tiết tấu/trường độ đệm nhịp cốt lõi và sắc thái linh thiêng của cặp nhạc cụ chủ đạo",
+      "Tên gọi của bài hát",
+      "Độ cao của bầu trời"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 106,
+    "q": "Tên gọi \"pây mạ\" hoặc \"sáu mạ\" thuộc nhóm nhạc cụ nào?",
+    "options": [
+      "Trống mặt da",
+      "Chũm chọe",
+      "Chùm xóc nhạc",
+      "Sáo trúc"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 107,
+    "q": "Tên gọi \"sáu má rính\" dùng để chỉ nhạc cụ nào?",
+    "options": [
+      "Đàn tính",
+      "Thanh la",
+      "Quạt giấy",
+      "Chùm xóc nhạc"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 108,
+    "q": "Chất liệu phổ biến làm vòng khuyên của chùm xóc nhạc là gì?",
+    "options": [
+      "Đồng hoặc sắt",
+      "Gỗ hoặc tre",
+      "Đất sét hoặc sứ",
+      "Cao su hoặc nhựa"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 109,
+    "q": "Kích thước 15 – 18 mm trong phần chùm xóc nhạc nói về thông số nào?",
+    "options": [
+      "Độ dày thanh gỗ làm đàn",
+      "Đường kính các vòng khuyên bằng đồng hoặc sắt",
+      "Chiều cao của trống cái",
+      "Chiều dài chiếc quạt"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 110,
+    "q": "Trong cả hát Then cổ và hát Then mới, bộ đôi nhạc cụ bắt buộc luôn là gì?",
+    "options": [
+      "Trống và Chiêng",
+      "Sáo và Nhị",
+      "Đàn Tính và Chùm xóc nhạc",
+      "Quạt và Kiếm"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 111,
+    "q": "Tiếng nhạc ngựa mô phỏng bởi chùm xóc nhạc gắn liền với hình tượng nào của Then?",
+    "options": [
+      "Cảnh cày ruộng mùa xuân",
+      "Cảnh dệt vải bên khung cửi",
+      "Cảnh đánh cá trên sông",
+      "Hành trình di chuyển, đi lại của đoàn Then/ngựa thần"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 112,
+    "q": "Khi ngồi hát Then, tư thế đặt chùm xóc nhạc ở chân giúp người hát làm gì?",
+    "options": [
+      "Vừa hát và gảy đàn vừa giữ nhịp đều đặn bằng chân",
+      "Vừa nằm nghỉ vừa hát",
+      "Vừa đi bộ vừa gõ trống",
+      "Vừa thổi sáo vừa múa"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 113,
+    "q": "Khi đứng múa chầu, chuyển động tay cầm chùm xóc nhạc có tác dụng gì?",
+    "options": [
+      "Che mặt người múa",
+      "Tạo âm thanh nhịp nhàng ăn khớp với động tác múa và giữ không khí linh thiêng",
+      "Làm quạt mát cho khán giả",
+      "Thay thế lời ca"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 114,
+    "q": "Chùm xóc nhạc được phân loại là \"nhạc cụ gõ tự thân vang\" vì sao?",
+    "options": [
+      "Vì nó có gắn pin bên trong",
+      "Vì nó dùng hơi thở để thổi",
+      "Vì các vòng khuyên/chuông va vào nhau tự phát ra âm thanh khi rung, lắc hoặc dậm nhịp",
+      "Vì nó có dây đàn căng sẵn"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 115,
+    "q": "Trong bảng phân loại theo không gian diễn xướng, không gian sử dụng của Chùm xóc nhạc là gì?",
+    "options": [
+      "Chỉ lễ hội Lồng Tồng",
+      "Chỉ sân khấu văn nghệ",
+      "Chỉ nghi lễ cấp sắc",
+      "Mọi hình thức (Cổ & Mới)"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 116,
+    "q": "Nhóm nhạc cụ lễ nghi và bộ gõ truyền thống thường được bổ sung trong trường hợp nào?",
+    "options": [
+      "Khi thực hành các nghi lễ lớn (Cấp sắc, Lẩu Then, Cầu an, Giải hạn, Lễ hội Lồng Tồng)",
+      "Khi hát ru con trong nhà",
+      "Khi tập luyện một mình",
+      "Khi đi chợ phiên"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 117,
+    "q": "Trong các nghi lễ lớn, việc bổ sung bộ gõ truyền thống nhằm mục đích gì?",
+    "options": [
+      "Giảm bớt âm lượng buổi lễ",
+      "Tạo uy lực tâm linh và sự rộn ràng",
+      "Làm cho buổi lễ ngắn lại",
+      "Thay thế hoàn toàn đàn Tính"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 118,
+    "q": "Trống (trống cái / trống mặt da) dùng để làm gì trong nghi lễ Then cổ?",
+    "options": [
+      "Chỉ dùng để kê làm ghế ngồi",
+      "Chỉ dùng để đựng lễ vật",
+      "Báo hiệu mở đầu nghi lễ, giữ nhịp lớn trong các đoạn cao trào (vượt ải, qua sông, lễ ngoài trời)",
+      "Chỉ dùng khi không có người hát"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 119,
+    "q": "Trong hành trình Then, các đoạn như \"vượt ải, qua sông\" hoặc \"làm lễ ngoài trời\" thường dùng nhạc cụ nào giữ nhịp lớn?",
+    "options": [
+      "Sáo trúc",
+      "Nhị (đàn cò)",
+      "Quạt giấy",
+      "Trống (trống cái / trống mặt da)"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 120,
+    "q": "Chũm chọe (não bạt) có cấu tạo và cách tạo âm thanh như thế nào?",
+    "options": [
+      "Cặp đĩa đồng va vào nhau tạo âm thanh vang dội",
+      "Hai thanh tre gõ vào nhau",
+      "Một ống đồng thổi bằng hơi",
+      "Một sợi dây kéo bằng vĩ"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 121,
+    "q": "Chũm chọe (não bạt) thường đi kèm với trống trong hoạt động nào?",
+    "options": [
+      "Buổi trò chuyện thân mật trong bếp",
+      "Nghi lễ rước lễ vật hoặc Lễ hội Lồng Tồng để khuấy động không khí cộng đồng",
+      "Buổi học chữ buổi tối",
+      "Lễ tang yên tĩnh"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 122,
+    "q": "Thầy Then/bà Then đôi khi cầm riêng chiếc chuông đồng nhỏ gọi là gì?",
+    "options": [
+      "Não bạt",
+      "Sáu má rính",
+      "Linh đương",
+      "Đàn cò"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 123,
+    "q": "Chiếc chuông đồng nhỏ (linh đương) được thầy Then/bà Then rung lên nhằm mục đích gì?",
+    "options": [
+      "Gọi người ăn cơm trưa",
+      "Báo hiệu trời sắp mưa",
+      "Đếm số lượng khách mời",
+      "\"Triệu thỉnh\" thần linh hoặc báo hiệu chuyển sang một chương/đoạn mới trong hành trình Then"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 124,
+    "q": "Nhạc cụ nào có thể xuất hiện ở một số nhánh Then Nùng hoặc Then Thái để tăng phần trang trọng khi hành lễ?",
+    "options": [
+      "Thanh la / Chiêng nhỏ (tùy vùng)",
+      "Đàn guitar",
+      "Kèn harmonica",
+      "Trống bongo"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 125,
+    "q": "Khi hát Then bước ra khỏi không gian tín ngưỡng để thành nghệ thuật biểu diễn văn nghệ hoặc kết hợp múa chầu, người ta dùng thêm nhóm nào?",
+    "options": [
+      "Chỉ dùng trống trận",
+      "Nhóm đạo cụ tạo âm & nhạc cụ phụ trợ",
+      "Chỉ dùng cồng chiêng lớn",
+      "Không dùng thêm gì"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 126,
+    "q": "Quạt giấy (quạt múa chầu) khi nghệ nhân xòe mạnh, gập hoặc vỗ theo nhịp sẽ tạo ra âm thanh như thế nào?",
+    "options": [
+      "Âm thanh vang dội như sấm",
+      "Tiếng ngân dài như dây đàn",
+      "Âm thanh \"phành phạch\" rất dứt khoát",
+      "Tiếng leng keng như chuông đồng"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 127,
+    "q": "Trong biểu diễn và múa Then, quạt giấy đóng vai trò âm thanh phụ trợ cho nhạc cụ nào?",
+    "options": [
+      "Tiếng trống cái",
+      "Tiếng thanh la",
+      "Tiếng chũm chọe",
+      "Tiếng xóc nhạc"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 128,
+    "q": "Sáo trúc và nhị (đàn cò) thường xuất hiện trong hoàn cảnh nào của hát Then?",
+    "options": [
+      "Các dàn nhạc dân tộc phối khí lại cho tiết mục hát Then sân khấu hóa hiện đại",
+      "Nghi lễ cúng bái bí mật trong rừng sâu",
+      "Hát Then nguyên bản cổ xưa",
+      "Nghi lễ chôn cất tổ tiên"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 129,
+    "q": "Việc đưa sáo trúc, nhị, trống dân tộc vào hòa tấu cùng đàn Tính trên sân khấu hiện đại nhằm mục đích gì?",
+    "options": [
+      "Làm mất đi tiếng đàn Tính",
+      "Làm dày bè trầm và bè cao",
+      "Làm giảm tính nghệ thuật",
+      "Biến hát Then thành cải lương"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 130,
+    "q": "Sáo trúc và nhị (đàn cò) có xuất hiện trong hát Then nguyên bản không?",
+    "options": [
+      "Luôn có trong mọi bài Then cổ",
+      "Là nhạc cụ chính thay thế đàn Tính",
+      "Không có trong hát Then nguyên bản",
+      "Chỉ dùng trong lễ cấp sắc"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 131,
+    "q": "Theo bảng phân loại, nhóm Nghi lễ / Lễ hội gồm những nhạc cụ nào?",
+    "options": [
+      "Đàn Tính, Chùm xóc nhạc",
+      "Quạt múa, Sáo, Nhị",
+      "Đàn bầu, Đàn tranh",
+      "Trống, Chũm chọe, Chuông"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 132,
+    "q": "Vai trò chính của nhóm Trống, Chũm chọe, Chuông trong bảng phân loại là gì?",
+    "options": [
+      "Tạo không khí trang nghiêm, báo hiệu nghi thức, khuấy động hội",
+      "Dẫn giai điệu chính thay đàn Tính",
+      "Chỉ dùng làm quạt mát",
+      "Đệm nhịp bằng chân"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 133,
+    "q": "Không gian sử dụng của nhóm Trống, Chũm chọe, Chuông là gì?",
+    "options": [
+      "Chỉ sân khấu ca nhạc hiện đại",
+      "Nghi lễ Then cổ, Lễ hội Lồng Tồng",
+      "Chỉ phòng thu âm",
+      "Chỉ lớp học nhạc"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 134,
+    "q": "Theo bảng phân loại, nhóm Biểu diễn / Phụ trợ gồm những yếu tố nào?",
+    "options": [
+      "Trống cái, Não bạt, Linh đương",
+      "Tính tẩu, Sáu mạ",
+      "Quạt múa, Sáo, Nhị",
+      "Kiếm, Nhang, Nến"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 135,
+    "q": "Vai trò chính của nhóm Quạt múa, Sáo, Nhị trong bảng phân loại là gì?",
+    "options": [
+      "Triệu thỉnh thần linh trong lễ cổ",
+      "Giữ nhịp đoàn quân vượt ải",
+      "Thay thế người hát",
+      "Tạo điểm nhấn hình thể, âm thanh phụ họa, làm dày hòa âm"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 136,
+    "q": "Không gian sử dụng của nhóm Quạt múa, Sáo, Nhị là gì?",
+    "options": [
+      "Sân khấu văn nghệ, hòa tấu hiện đại",
+      "Nghi lễ giải hạn cổ truyền",
+      "Nghi lễ cấp sắc nghiêm ngặt",
+      "Bàn thờ tổ tiên"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 137,
+    "q": "Nghi lễ nào sau đây được liệt kê trong nhóm nghi lễ lớn của Then?",
+    "options": [
+      "Lễ mừng thọ 60 tuổi",
+      "Lễ Cấp sắc, Lẩu Then, Cầu an, Giải hạn",
+      "Lễ khánh thành trường học",
+      "Lễ khai giảng năm học mới"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 138,
+    "q": "Lễ hội Lồng Tồng gắn liền với không gian hoạt động nào?",
+    "options": [
+      "Lễ hội đua thuyền trên biển",
+      "Lễ hội hóa trang phương Tây",
+      "Lễ hội cộng đồng có thể dùng trống, chũm chọe để khuấy động không khí",
+      "Lễ hội ẩm thực hiện đại"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 139,
+    "q": "Khi chuyển sang \"hát Then đặt lời mới\", không gian diễn xướng thay đổi thế nào?",
+    "options": [
+      "Trở thành nghi lễ cúng bái bắt buộc",
+      "Chỉ diễn ra trong im lặng",
+      "Không còn dùng lời ca",
+      "Bước ra khỏi không gian tín ngưỡng để trở thành nghệ thuật biểu diễn văn nghệ"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 140,
+    "q": "Đâu là tên gọi khác của chũm chọe trong tài liệu?",
+    "options": [
+      "Não bạt",
+      "Linh đương",
+      "Miạc",
+      "Pây mạ"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 141,
+    "q": "Đâu là tên gọi của chiếc chuông đồng nhỏ cầm tay của thầy/bà Then?",
+    "options": [
+      "Não bạt",
+      "Linh đương",
+      "Tính tẩu",
+      "Sáu mạ"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 142,
+    "q": "Nhạc cụ nào thường vang lên ở những đoạn cao trào của đoàn quân Then?",
+    "options": [
+      "Quạt giấy",
+      "Sáo trúc",
+      "Trống (trống cái / trống mặt da)",
+      "Nhị"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 143,
+    "q": "Khi cần báo hiệu chuyển sang một chương hoặc đoạn mới trong hành trình Then, thầy/bà Then có thể làm gì?",
+    "options": [
+      "Xòe quạt giấy mạnh",
+      "Gảy 12 dây đàn",
+      "Thổi sáo trúc",
+      "Rung chiếc chuông đồng nhỏ (linh đương)"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 144,
+    "q": "Trong các nhạc cụ/đạo cụ sau, yếu tố nào vốn là đạo cụ múa nhưng tạo thêm âm thanh gõ?",
+    "options": [
+      "Quạt giấy (quạt múa chầu)",
+      "Trống cái",
+      "Chũm chọe",
+      "Thanh la"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 145,
+    "q": "Âm thanh \"phành phạch\" xuất hiện khi nào?",
+    "options": [
+      "Khi đánh chũm chọe",
+      "Khi nghệ nhân xòe mạnh, gập hoặc vỗ quạt múa chầu theo nhịp",
+      "Khi rung chuông linh đương",
+      "Khi gảy đàn tính"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 146,
+    "q": "Nhạc cụ kéo dây nào được nhắc đến trong dàn nhạc phối khí hiện đại cho hát Then?",
+    "options": [
+      "Đàn bầu",
+      "Đàn nguyệt",
+      "Nhị (đàn cò)",
+      "Đàn tỳ bà"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 147,
+    "q": "Nhạc cụ thổi hơi nào được nhắc đến trong hòa tấu sân khấu hóa hát Then hiện đại?",
+    "options": [
+      "Kèn clarinet",
+      "Kèn trumpet",
+      "Sáo recorder",
+      "Sáo trúc"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 148,
+    "q": "Thanh la / Chiêng nhỏ có tính chất sử dụng như thế nào theo tài liệu?",
+    "options": [
+      "Xuất hiện tùy vùng ở một số nhánh Then Nùng hoặc Then Thái để tăng phần trang trọng khi hành lễ",
+      "Bắt buộc có trong mọi bài Then",
+      "Chỉ dùng khi biểu diễn văn nghệ thiếu nhi",
+      "Dùng thay cho chùm xóc nhạc"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 149,
+    "q": "Khi rước lễ vật trong nghi lễ lớn, cặp nhạc cụ gõ nào thường đi cùng nhau?",
+    "options": [
+      "Sáo trúc và Nhị",
+      "Trống và Chũm chọe (não bạt)",
+      "Quạt giấy và Đàn cò",
+      "Đàn tính và Sáo"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 150,
+    "q": "Sự phân chia nhạc cụ theo không gian diễn xướng cho thấy điều gì về nghệ thuật Then?",
+    "options": [
+      "Sự cứng nhắc, không bao giờ thay đổi",
+      "Chỉ phù hợp với một hoàn cảnh duy nhất",
+      "Tính linh hoạt, thích ứng cao giữa nghi lễ tâm linh truyền thống và biểu diễn nghệ thuật hiện đại",
+      "Không có sự gắn kết với đời sống cộng đồng"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 151,
+    "q": "Trong nghi lễ cầu an hoặc giải hạn, dàn nhạc lễ nghi đóng góp gì?",
+    "options": [
+      "Làm trò hề giải trí",
+      "Thay thế lời khấn của thầy Then",
+      "Làm giảm sự tập trung",
+      "Tăng tính trang nghiêm, uy lực tâm linh và nhịp điệu nghi thức"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 152,
+    "q": "Việc phối khí hiện đại với sáo, nhị, trống dân tộc nhằm mục đích gì?",
+    "options": [
+      "Làm dày bè trầm và bè cao cho phần hòa tấu đàn Tính",
+      "Xóa bỏ nét truyền thống của đàn Tính",
+      "Giảm số lượng nhạc công",
+      "Rút ngắn thời gian biểu diễn xuống dưới 1 phút"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 153,
+    "q": "Trong các nhạc cụ sau, nhạc cụ nào KHÔNG thuộc nhóm \"bộ đôi linh hồn\" bắt buộc?",
+    "options": [
+      "Đàn Tính",
+      "Trống cái",
+      "Chùm xóc nhạc",
+      "Cả A và C đều thuộc nhóm bắt buộc"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 154,
+    "q": "Nhạc cụ nào dùng để \"triệu thỉnh\" thần linh trong hành trình Then?",
+    "options": [
+      "Quạt múa",
+      "Sáo trúc",
+      "Chuông đồng nhỏ (linh đương)",
+      "Nhị"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 155,
+    "q": "Trong múa chầu, động tác múa kết hợp với quạt và xóc nhạc tạo nên nét đẹp gì?",
+    "options": [
+      "Sự rời rạc giữa âm thanh và hình ảnh",
+      "Chỉ chú trọng vào động tác chân",
+      "Không có nhịp điệu",
+      "Sự kết hợp hài hòa giữa hình thể, nhịp điệu và sắc thái văn hóa đặc trưng"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 156,
+    "q": "Thực hành Then của người Tày, Nùng, Thái ở Việt Nam được UNESCO ghi danh là Di sản văn hóa phi vật thể đại diện của nhân loại vào thời gian nào?",
+    "options": [
+      "Ngày 12/12/2019 (rạng sáng ngày 13/12/2019 theo giờ Việt Nam)",
+      "Ngày 12/12/2010",
+      "Ngày 01/01/2020",
+      "Ngày 30/04/2018"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 157,
+    "q": "Sự kiện UNESCO ghi danh Thực hành Then diễn ra tại phiên họp lần thứ mấy?",
+    "options": [
+      "Phiên họp lần thứ 5",
+      "Phiên họp lần thứ 14 của Ủy ban Liên Chính phủ Công ước 2003",
+      "Phiên họp lần thứ 10",
+      "Phiên họp lần thứ 20"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 158,
+    "q": "Địa điểm tổ chức phiên họp UNESCO ghi danh Thực hành Then là ở đâu?",
+    "options": [
+      "Paris, Pháp",
+      "Tokyo, Nhật Bản",
+      "Bogotá, Colombia",
+      "Hà Nội, Việt Nam"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 159,
+    "q": "Di sản được UNESCO ghi danh gọi đầy đủ theo nội dung tài liệu là gì?",
+    "options": [
+      "Đàn Tính của người Kinh",
+      "Lễ hội Lồng Tồng của người Mông",
+      "Múa xòe của người Dao",
+      "Thực hành Then của người Tày, Nùng, Thái ở Việt Nam"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 160,
+    "q": "Các cộng đồng dân tộc chủ thể gắn liền với di sản Thực hành Then được ghi danh là ai?",
+    "options": [
+      "Người Tày, Nùng, Thái ở Việt Nam",
+      "Người Tày, Mông, Dao",
+      "Người Nùng, Sán Chay, Ngái",
+      "Người Thái, Mường, Khơ Mú"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 161,
+    "q": "Cộng đồng thực hành Then tập trung chủ yếu ở những vùng nào của Việt Nam?",
+    "options": [
+      "Chỉ ở đồng bằng sông Cửu Long",
+      "Vùng Đông Bắc, Tây Bắc và một số địa phương khác tại Việt Nam",
+      "Chỉ ở duyên hải miền Trung",
+      "Chỉ ở đảo Phú Quốc"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 162,
+    "q": "Đặc trưng cốt lõi của Thực hành Then là gì?",
+    "options": [
+      "Một môn thể thao đối kháng ngoài trời",
+      "Một nghề thủ công làm đồ gốm",
+      "Nghi lễ tâm linh kết hợp tiếng hát dân tộc, đàn tính (tính tẩu) và các nhạc cụ/đạo cụ",
+      "Một trò chơi dân gian thiếu nhi"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 163,
+    "q": "Những nhạc cụ và đạo cụ nào được nêu trong đặc trưng Thực hành Then?",
+    "options": [
+      "Đàn piano, trống điện, kèn đồng",
+      "Đàn bầu, đàn tranh, sáo dọc",
+      "Trống cơm, phách, thanh la",
+      "Đàn tính (tính tẩu), chùm xóc nhạc, quạt, kiếm…"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 164,
+    "q": "Thực hành Then gắn liền với những mục đích đời sống, tâm linh nào?",
+    "options": [
+      "Cầu an, cầu mùa, chữa bệnh và chúc mừng năm mới",
+      "Chỉ dùng để tổ chức thi đấu thể thao",
+      "Chỉ dùng để quảng cáo sản phẩm",
+      "Chỉ dùng trong lễ tang"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 165,
+    "q": "Công ước 2003 của UNESCO liên quan đến lĩnh vực nào?",
+    "options": [
+      "Bảo vệ di sản thiên nhiên biển",
+      "Bảo vệ di sản văn hóa phi vật thể",
+      "Bảo vệ tầng ozone",
+      "Quyền sở hữu trí tuệ công nghiệp"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 166,
+    "q": "Vì sao rạng sáng ngày 13/12/2019 theo giờ Việt Nam trùng với ngày 12/12/2019 tại sự kiện ghi danh?",
+    "options": [
+      "Do sự cố đường truyền",
+      "Do thay đổi lịch âm",
+      "Do chênh lệch múi giờ giữa Việt Nam và Bogotá, Colombia",
+      "Do kéo dài họp sang ngày hôm sau"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 167,
+    "q": "Việc UNESCO ghi danh Thực hành Then mang ý nghĩa gì đối với di sản của người Tày, Nùng, Thái?",
+    "options": [
+      "Biến di sản thành tài sản riêng của một cá nhân",
+      "Cấm cộng đồng thực hành theo cách truyền thống",
+      "Làm mất đi bản sắc địa phương",
+      "Khẳng định giá trị văn hóa, tâm linh, nghệ thuật đặc sắc của cộng đồng trên bản đồ di sản nhân loại"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 168,
+    "q": "Ngoài hát và đàn tính, đạo cụ nào còn được nhắc đến trong Thực hành Then ở phần ghi danh?",
+    "options": [
+      "Quạt, kiếm, chùm xóc nhạc",
+      "Xe đạp, mũ bảo hiểm",
+      "Dù, ô che nắng",
+      "Kính mắt, đồng hồ"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 169,
+    "q": "Nghi thức cầu mùa trong thực hành Then phản ánh đời sống gắn bó với lĩnh vực nào của cư dân?",
+    "options": [
+      "Hàng không vũ trụ",
+      "Nông nghiệp, trồng trọt, mùa màng",
+      "Ngân hàng tài chính",
+      "Công nghệ thông tin"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 170,
+    "q": "Nghi thức cầu an và chúc mừng năm mới trong thực hành Then hướng tới điều gì?",
+    "options": [
+      "Sự tranh chấp đất đai",
+      "Việc dời bỏ bản làng",
+      "Sự bình an, may mắn, tốt lành cho gia đình và cộng đồng",
+      "Việc ngừng lao động sản xuất"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 171,
+    "q": "Trong thực hành Then, chữa bệnh mang ý nghĩa nào trong đời sống tâm linh truyền thống?",
+    "options": [
+      "Thay thế hoàn toàn bệnh viện hiện đại",
+      "Phẫu thuật ngoại khoa",
+      "Kê đơn thuốc tây",
+      "Cầu mong sức khỏe, xua đi điều không lành theo quan niệm tín ngưỡng dân gian"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 172,
+    "q": "Di sản Thực hành Then thuộc danh sách nào của UNESCO theo tài liệu?",
+    "options": [
+      "Di sản văn hóa phi vật thể đại diện của nhân loại",
+      "Di sản thiên nhiên thế giới",
+      "Di sản tư liệu ký ức thế giới",
+      "Khu dự trữ sinh quyển thế giới"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 173,
+    "q": "Quốc gia nào tổ chức phiên họp lần thứ 14 nơi Thực hành Then của Việt Nam được ghi danh?",
+    "options": [
+      "Thái Lan",
+      "Colombia",
+      "Trung Quốc",
+      "Lào"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 174,
+    "q": "Thành phố nào của Colombia diễn ra sự kiện ghi danh Thực hành Then?",
+    "options": [
+      "Medellín",
+      "Cali",
+      "Bogotá",
+      "Cartagena"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 175,
+    "q": "Năm diễn ra sự kiện UNESCO ghi danh Thực hành Then là năm nào?",
+    "options": [
+      "2015",
+      "2021",
+      "2024",
+      "2019"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 176,
+    "q": "Những dân tộc nào ở Việt Nam cùng được nêu tên trong di sản Thực hành Then được UNESCO ghi danh?",
+    "options": [
+      "Tày, Nùng, Thái",
+      "Tày, Mường, Kinh",
+      "Nùng, H'Mông, Dao",
+      "Thái, Khơ Mú, La Ha"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 177,
+    "q": "Vùng Đông Bắc và Tây Bắc là nơi tập trung chủ yếu của cộng đồng thực hành Then nào?",
+    "options": [
+      "Người Chăm ở Ninh Thuận",
+      "Người Tày, Nùng, Thái ở Việt Nam",
+      "Người Khmer ở Sóc Trăng",
+      "Người Hoa ở Chợ Lớn"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 178,
+    "q": "Yếu tố tiếng hát dân tộc kết hợp với yếu tố nào tạo nên nét đặc trưng của Then?",
+    "options": [
+      "Tiếng động cơ ô tô",
+      "Tiếng còi tàu hỏa",
+      "Đàn tính (tính tẩu), nghi lễ tâm linh và các nhạc cụ/đạo cụ",
+      "Tiếng chuông đồng hồ báo thức"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 179,
+    "q": "Khi tìm hiểu về di sản Thực hành Then của Việt Nam, cần lưu ý điều gì về chủ thể văn hóa?",
+    "options": [
+      "Chỉ thuộc về một người duy nhất",
+      "Không có yếu tố âm nhạc",
+      "Không có nghi lễ tâm linh",
+      "Là di sản của cộng đồng người Tày, Nùng, Thái (không phải của riêng một dân tộc đơn lẻ)"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 180,
+    "q": "Sự kiện ghi danh năm 2019 đã góp phần nâng cao nhận thức về điều gì?",
+    "options": [
+      "Giá trị bảo tồn và phát huy Thực hành Then của người Tày, Nùng, Thái tại Việt Nam",
+      "Việc phá bỏ các nghi lễ truyền thống",
+      "Việc thay thế đàn tính bằng nhạc điện tử",
+      "Việc thu hẹp không gian văn hóa dân tộc"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 181,
+    "q": "Trong văn hóa dân gian của người Tày, Nùng, hát Then thường gắn với nhân vật hành lễ nào?",
+    "options": [
+      "Người thợ rèn",
+      "Ông Then / Bà Then (thầy Then)",
+      "Người lái đò",
+      "Người chăn vịt"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 182,
+    "q": "Trong đời sống văn hóa của người Tày, Nùng, hát Then thường mở đầu bằng việc gì?",
+    "options": [
+      "Tổ chức thi đấu vật",
+      "Phát biểu khai mạc hội nghị",
+      "Khai đàn, dâng lễ, báo cáo và mở đường đi lên mường trời / hành trình Then",
+      "Đọc báo cáo tài chính"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 183,
+    "q": "Lời ca trong hát Then truyền thống của người Tày, Nùng thường sử dụng biện pháp nghệ thuật nào?",
+    "options": [
+      "Ngôn ngữ khô khan, liệt kê số liệu",
+      "Đối thoại bằng tiếng Anh",
+      "Hát rap hiện đại",
+      "Hình ảnh ẩn dụ, so sánh gần gũi với thiên nhiên, núi rừng, ruộng đồng và đời sống"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 184,
+    "q": "Khi người Tày, Nùng hát Then mới (đặt lời mới), nội dung lời ca thường hướng tới điều gì?",
+    "options": [
+      "Ca ngợi quê hương đổi mới, tình yêu lao động, đoàn kết dân tộc, bảo vệ di sản",
+      "Kêu gọi sự sầu não, bi ai",
+      "Xóa bỏ mọi phong tục cũ",
+      "Chỉ nói về chuyện chiến tranh"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 185,
+    "q": "Vì sao tiếng đàn Tính của người Tày, Nùng thường được ví như \"suối nguồn\" của điệu Then?",
+    "options": [
+      "Vì đàn Tính chứa nước bên trong",
+      "Vì giai điệu mộc mạc, sâu lắng, trong trẻo và nâng đỡ trọn vẹn mạch cảm xúc của lời hát",
+      "Vì đàn Tính chỉ chơi bên bờ suối",
+      "Vì dây đàn làm bằng nước"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 186,
+    "q": "Khi chơi đàn Tính đệm cho hát Then, tay gảy và tay bấm trên cần đàn phối hợp thế nào?",
+    "options": [
+      "Cả hai tay đều đập mạnh vào mặt đàn",
+      "Chỉ dùng một ngón tay ấn giữ một chỗ",
+      "Tay phải gảy dây tạo nhịp/giai điệu, tay trái bấm/vuốt trên cần đàn trơn để điều chỉnh cao độ, luyến láy",
+      "Dùng dùi gõ lên trục dây"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 187,
+    "q": "Trong nghi lễ Then của người Tày, Nùng, hành trình của Then thường đi qua các chặng nào?",
+    "options": [
+      "Từ tầng hầm lên tầng thượng",
+      "Từ trong nhà ra ngoài sân",
+      "Từ đồng bằng ra đảo xa",
+      "Từ trần gian/mường đất vượt qua các cửa ải, sông suối lên mường trời"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 188,
+    "q": "Ngoài đàn Tính và chùm xóc nhạc, trong các nghi lễ Then của người Tày, Nùng đôi khi có thêm đạo cụ nào?",
+    "options": [
+      "Quạt, kiếm (hoặc chuông nhỏ, trống, não bạt tùy nghi thức)",
+      "Vợt cầu lông, bóng đá",
+      "Máy tính bảng, loa bluetooth",
+      "Cờ lê, tua vít"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 189,
+    "q": "Trong văn hóa cộng đồng Tày, Nùng, đàn Tính không chỉ là nhạc cụ nghi lễ mà còn hiện diện ở đâu?",
+    "options": [
+      "Chỉ trong kho lưu trữ bảo tàng",
+      "Trong sinh hoạt văn hóa, giao lưu, tiếp khách, hội xuân và biểu diễn nghệ thuật quần chúng",
+      "Chỉ trong phòng thí nghiệm",
+      "Chỉ ở các cửa hàng nhạc cụ phương Tây"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 190,
+    "q": "Điệu hát Then của người Tày, Nùng mang sắc thái chung như thế nào?",
+    "options": [
+      "Chỉ ồn ào, náo nhiệt",
+      "Chỉ u ám, tang thương",
+      "Vừa trang nghiêm, linh thiêng trong nghi lễ, vừa mềm mại, tha thiết, trữ tình trong lời ca",
+      "Hoàn toàn vô cảm"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 191,
+    "q": "Người nghệ nhân chơi đàn Tính và hát Then của người Tày, Nùng thường cần rèn luyện yếu tố nào?",
+    "options": [
+      "Biết lái ô tô tải",
+      "Biết sửa chữa đồng hồ cơ",
+      "Biết thổi thủy tinh",
+      "Thuộc lời Then, làm chủ nhịp điệu, cảm thụ âm nhạc và kỹ thuật gảy đàn"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 192,
+    "q": "Trong truyền dạy hát Then và đàn Tính cho thế hệ trẻ Tày, Nùng hiện nay, yếu tố nào rất quan trọng?",
+    "options": [
+      "Sự truyền dạy trực tiếp từ nghệ nhân, mở câu lạc bộ và đưa vào sinh hoạt văn hóa cộng đồng",
+      "Cấm trẻ em tiếp xúc với nhạc cụ truyền thống",
+      "Chỉ đọc sách mà không nghe, không thực hành",
+      "Thay thế hoàn toàn tiếng dân tộc bằng tiếng nước ngoài"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 193,
+    "q": "Khi nghe một bài hát Then có đàn Tính đệm, điểm dễ nhận biết nhất là gì?",
+    "options": [
+      "Tiếng đàn piano dồn dập",
+      "Tiếng đàn tính mộc mạc, vang thanh thoát dẫn dắt cùng tiếng xóc nhạc leng keng đều nhịp",
+      "Tiếng trống điện tử mạnh",
+      "Tiếng kèn đồng chói tai"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 194,
+    "q": "Trong không gian văn hóa của người Tày, Nùng, đàn Tính thường được treo hoặc cất giữ ra sao để bảo quản?",
+    "options": [
+      "Ngâm trong nước mưa",
+      "Phơi trực tiếp dưới nắng gắt quanh năm",
+      "Treo ở nơi khô ráo, thoáng mát, tránh ẩm mốc hoặc va đập mạnh để giữ độ bền của bầu và gỗ",
+      "Đè vật nặng lên mặt đàn"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 195,
+    "q": "Tại sao đàn Tính lại có sức sống bền bỉ trong đời sống người Tày, Nùng qua nhiều thế hệ?",
+    "options": [
+      "Vì là nhạc cụ sản xuất hàng loạt bằng nhựa",
+      "Vì không cần người chơi",
+      "Vì chỉ xuất hiện một lần mỗi thập kỷ",
+      "Vì gắn chặt với tín ngưỡng, phong tục, sinh hoạt cộng đồng và khả năng sáng tạo lời mới phù hợp thời đại"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 196,
+    "q": "Khi biểu diễn văn nghệ, \"hát Then đặt lời mới\" của người Tày, Nùng giúp gì cho di sản?",
+    "options": [
+      "Giúp di sản gần gũi hơn với công chúng rộng rãi và phản ánh sinh động đời sống đương đại",
+      "Làm mất đi hoàn toàn hát Then cổ",
+      "Khiến người nghe không hiểu nội dung",
+      "Làm giảm giá trị nghệ thuật"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 197,
+    "q": "Trong các điệu Then của người Tày, Nùng, sự kết hợp giữa lời ca, đàn Tính và động tác múa/lễ tạo nên điều gì?",
+    "options": [
+      "Các yếu tố rời rạc, không liên quan nhau",
+      "Một tổng thể nghệ thuật – văn hóa – tâm linh giàu bản sắc",
+      "Một tiết mục thể dục đồng diễn",
+      "Một bài giảng lý thuyết khô khan"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 198,
+    "q": "Khi giới thiệu đàn Tính của người Tày, Nùng với bạn bè quốc tế, nên nhấn mạnh điều gì?",
+    "options": [
+      "Đây là cây đàn guitar điện của phương Tây",
+      "Đây là nhạc cụ chỉ dùng để đánh trận",
+      "Nguồn gốc chế tác từ quả bầu và tơ tằm, vai trò cốt lõi trong Thực hành Then được UNESCO ghi danh năm 2019",
+      "Đây là loại trống lớn làm bằng đồng"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 199,
+    "q": "Việc kết hợp đàn Tính với các nhạc cụ dân tộc khác trên sân khấu hiện đại cần lưu ý điều gì?",
+    "options": [
+      "Làm mất hẳn tiếng đàn Tính",
+      "Bỏ qua nhịp điệu của bài Then",
+      "Thay đổi tên gọi thành nhạc cụ khác",
+      "Giữ được âm sắc đặc trưng và vai trò dẫn dắt của đàn Tính thay vì lấn át bản sắc gốc"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 200,
+    "q": "Giá trị lớn nhất của bộ đôi hát Then – đàn Tính đối với đồng bào dân tộc Tày, Nùng là gì?",
+    "options": [
+      "Là sợi dây kết nối tâm linh, lưu giữ ký ức, bản sắc văn hóa và gắn kết cộng đồng qua các thế hệ",
+      "Chỉ là vật trang trí trong nhà",
+      "Chỉ dùng để tiêu khiển tạm thời",
+      "Không có ý nghĩa gì trong đời sống xã hội"
+    ],
+    "answer": 0
+  }
+]
