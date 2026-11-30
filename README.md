@@ -10,9 +10,9 @@ Giao diện HTML/CSS/JS là custom component của Streamlit; Python xử lý đ
 
 ## Xem trước giao diện không cần Streamlit
 ```
-python -m http.server 8000 --directory frontend
+python -m http.server 8000
 ```
-Mở http://localhost:8000. Chọn Đăng nhập → Trải nghiệm bản demo. Dữ liệu demo lưu trong localStorage, không phải dữ liệu thi chính thức. Video gốc nằm trong frontend/assets/crv.mp4. Bộ 200 câu hỏi lấy từ Word của nhóm.
+Mở http://localhost:8000/frontend/. Chọn Đăng nhập → Trải nghiệm bản demo. Dữ liệu demo lưu trong localStorage, không phải dữ liệu thi chính thức. Các video nằm trong thư mục `static/`. Streamlit phục vụ chúng qua `app/static/`. Bộ 200 câu hỏi lấy từ Word của nhóm.
 
 ## Google và deploy
 1. Tạo repository GitHub và tải các file dự án lên (không tải secrets.toml hoặc thenquest.db).

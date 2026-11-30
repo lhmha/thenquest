@@ -4,4 +4,5 @@ backgroundColor="#f5fbff"
 secondaryBackgroundColor="#e0f2fe"
 textColor="#12324b"
 [server]
+enableStaticServing=true
 maxMessageSize=100
