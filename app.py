@@ -21,6 +21,11 @@ def db():
    c.execute('UPDATE attempts SET score=score/2')
    c.execute("UPDATE ledger SET points=100 WHERE event IN ('video:media1','video:media2','video:media3','video:media4','video:media5','video:crv') AND points=50")
   c.execute('CREATE TABLE IF NOT EXISTS video_history(uid TEXT, video_id INTEGER, stamp TEXT, PRIMARY KEY(uid,video_id))')
+  c.execute('CREATE TABLE IF NOT EXISTS sample_results(person INTEGER,name TEXT,class TEXT,round INTEGER,score INTEGER,PRIMARY KEY(person,round))')
+  if c.execute("INSERT OR IGNORE INTO migrations VALUES('sample_leaderboard_v1')").rowcount:
+   sample_names=[('Phan Hoàng Long','9A'),('Phan Hoàng Lâm','9B'),('Mỹ Hạ','9C')]
+   sample_scores=[[100,95,75],[85,90,100],[95,75,85],[70,100,90],[90,85,95],[100,80,65],[75,65,100],[85,95,80],[95,90,85],[90,85,95]]
+   c.executemany('INSERT OR REPLACE INTO sample_results VALUES(?,?,?,?,?)',[(j,name,cls,n,sc[j]) for j,(name,cls) in enumerate(sample_names) for n,sc in enumerate(sample_scores,1)])
   c.commit()
   yield c;c.commit()
  except: c.rollback();raise
@@ -55,6 +60,11 @@ with db() as c:
   ranks.append(dict(name=r['name'],class_=r['class'],score=r['score'],count=r['count'],round=0,seconds=0,mine=r['uid']==uid))
  for r in c.execute('''SELECT u.uid,u.name,u.class,a.round,a.score,MIN(a.seconds) seconds FROM attempts a JOIN users u ON a.uid=u.uid JOIN (SELECT uid,round,MAX(score) best FROM attempts GROUP BY uid,round) b ON b.uid=a.uid AND b.round=a.round AND b.best=a.score WHERE u.uid LIKE 'google:%' OR u.uid=? GROUP BY a.uid,a.round''',(uid,)):
   ranks.append(dict(name=r['name'],class_=r['class'],score=r['score'],round=r['round'],seconds=r['seconds'],mine=r['uid']==uid))
+ if os.getenv('THEN_SAMPLE_DATA','1')=='1':
+  for r in c.execute('SELECT name,class,SUM(score) score,COUNT(*) count FROM sample_results GROUP BY person'):
+   ranks.append(dict(name=r['name']+' (Demo)',class_=r['class'],score=r['score'],count=r['count'],round=0,seconds=0,mine=False))
+  for r in c.execute('SELECT name,class,round,score FROM sample_results'):
+   ranks.append(dict(name=r['name']+' (Demo)',class_=r['class'],score=r['score'],round=r['round'],seconds=None,mine=False))
  for r in ranks:r['class']=r.pop('class_')
 quiz=st.session_state.get('quiz');pubquiz=None
 if quiz:pubquiz={**{k:v for k,v in quiz.items() if k!='ids'},'questions':[{k:v for k,v in BANK[i].items() if k!='answer'} for i in quiz['ids']]}
