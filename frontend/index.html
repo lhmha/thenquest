@@ -36,7 +36,7 @@ body=`<div class="wrap video-wrap">${title('▶ Không gian văn hóa CRV','CRV 
 <p class="muted" id="video-error" role="status" hidden>Video chưa tải được. Hãy thử tải lại trang.</p>
 <div style="margin-top:12px"><div class="row between"><b>Tiến trình xem video</b><b id="vp">${percent}%</b></div><div class="bar" id="video-progress" role="progressbar" aria-label="Tiến trình xem video" aria-valuenow="${percent}"><i id="vb" style="width:${percent}%"></i></div></div></div></div>
 <div class="notice">🎁 ${claimed?'Bạn đã nhận 100 điểm cho video này!':'Xem hết video +100 điểm'}</div>
-<div style="text-align:center"><button id="claim" class="yellow" onclick="claimVideo()" ${claimed||percent<100?'disabled':''}>Nhận 100 điểm</button></div></div>`;
+</div>`;
 }
 
 else if(page==='rewards'){body=`<div class="wrap"><div class="row between">${title('🎁 Đổi quà','Sử dụng điểm tích lũy để đổi các phần quà mang đậm bản sắc văn hóa.')}<div class="metric" style="min-width:230px">Điểm hiện có<b>⭐ ${fmt(state.points)} điểm</b></div></div><div class="row" style="margin-top:22px">${['Tất cả','Đồ lưu niệm','Văn phòng phẩm'].map(c=>button(c,`cat='${c}';render()`,cat===c?'blue':'outline')).join('')}</div><div class="rewards">${G.filter(g=>cat==='Tất cả'||cat===g[3]).map(g=>`<div class="panel reward"><img src="assets/${g[2]}" alt="${g[0]}"><h3>${g[0]}</h3><p>⭐ ${fmt(g[1])} điểm</p>${button(state.points>=g[1]?'Đổi quà':'Chưa đủ điểm',`redeem('${g[0]}',${g[1]})`,'blue',state.logged&&state.points<g[1])}</div>`).join('')}</div><p class="muted">Phần quà và mức điểm minh họa; nhận quà trực tiếp theo hướng dẫn của nhóm tổ chức.</p></div>`}
@@ -51,7 +51,7 @@ function start(n){if(!state.logged){go('login');return}act('start',{round:n})}fu
   const play=document.getElementById('video-play'),mute=document.getElementById('video-mute');
   const clock=document.getElementById('video-time'),error=document.getElementById('video-error');
   const percentText=document.getElementById('vp'),bar=document.getElementById('vb');
-  const meter=document.getElementById('video-progress'),claim=document.getElementById('claim');
+  const meter=document.getElementById('video-progress');
   const tile=root.querySelector('.video-tile[aria-pressed="true"] small');
   let acceptedTime=0;
   const formatTime=seconds=>Math.floor(seconds/60)+':'+String(Math.floor(seconds%60)).padStart(2,'0');
@@ -61,7 +61,7 @@ function start(n){if(!state.logged){go('login');return}act('start',{round:n})}fu
     bar.style.width=percent+'%';
     meter.setAttribute('aria-valuenow',percent);
     if(!videoClaimed(id))tile.textContent=percent+'%';
-    claim.disabled=videoClaimed(id)||!progress.finished||pendingVideos.has(id);
+
     if(progress.duration)clock.textContent=formatTime(acceptedTime)+' / '+formatTime(progress.duration);
   }
   player.addEventListener('loadedmetadata',()=>{
