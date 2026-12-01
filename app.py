@@ -20,6 +20,7 @@ def db():
   if c.execute("INSERT OR IGNORE INTO migrations VALUES('scoring_v2')").rowcount:
    c.execute('UPDATE attempts SET score=score/2')
    c.execute("UPDATE ledger SET points=100 WHERE event IN ('video:media1','video:media2','video:media3','video:media4','video:media5','video:crv') AND points=50")
+  c.execute('CREATE TABLE IF NOT EXISTS video_history(uid TEXT, video_id INTEGER, stamp TEXT, PRIMARY KEY(uid,video_id))')
   c.commit()
   yield c;c.commit()
  except: c.rollback();raise
@@ -46,6 +47,7 @@ with db() as c:
  total=c.execute('SELECT COALESCE(SUM(points),0) FROM ledger WHERE uid=? AND points>0',(uid,)).fetchone()[0] if uid else 0
  video_events={r[0] for r in c.execute("SELECT event FROM ledger WHERE uid=? AND event LIKE 'video:%'",(uid,))} if uid else set()
  watched_videos=[n for n in range(1,6) if f'video:media{n}' in video_events]
+ video_history=[dict(r) for r in c.execute("SELECT CAST(substr(l.event,12) AS INTEGER) video_id,l.points,COALESCE(h.stamp,'') stamp FROM ledger l LEFT JOIN video_history h ON h.uid=l.uid AND h.video_id=CAST(substr(l.event,12) AS INTEGER) WHERE l.uid=? AND l.event IN ('video:media1','video:media2','video:media3','video:media4','video:media5') ORDER BY l.rowid DESC",(uid,))] if uid else []
  video=bool(watched_videos) or 'video:crv' in video_events
  ranks=[]
  # Exclude anonymous demo accounts from the official leaderboard.
@@ -56,7 +58,7 @@ with db() as c:
  for r in ranks:r['class']=r.pop('class_')
 quiz=st.session_state.get('quiz');pubquiz=None
 if quiz:pubquiz={**{k:v for k,v in quiz.items() if k!='ids'},'questions':[{k:v for k,v in BANK[i].items() if k!='answer'} for i in quiz['ids']]}
-state=dict(name=user['name'] if user else 'Khách',logged=bool(uid),points=balance,total=total,attempts=attempts,gifts=gifts,ranks=ranks,opened=OPEN,quiz=pubquiz,result=st.session_state.get('result'),video=video,watchedVideos=watched_videos,mode='streamlit',auth=auth,nextPage=st.session_state.pop('nextPage',None));state['class']=user['class'] if user else ''
+state=dict(name=user['name'] if user else 'Khách',logged=bool(uid),points=balance,total=total,attempts=attempts,gifts=gifts,ranks=ranks,opened=OPEN,quiz=pubquiz,result=st.session_state.get('result'),video=video,watchedVideos=watched_videos,videoHistory=video_history,accountKey=uid,mode='streamlit',auth=auth,nextPage=st.session_state.pop('nextPage',None));state['class']=user['class'] if user else ''
 component=components.declare_component('thenquest_ui',path=str(P/'frontend'))
 event=component(state=state,key='thenquest',default=None)
 if not event or event.get('nonce')==st.session_state.get('last_event'):st.stop()
@@ -96,7 +98,9 @@ elif action=='video':
  # Browser playback completion is a convenience check, not fraud-proof proof of watching.
  video_id=event.get('videoId')
  if type(video_id) is not int or video_id not in range(1,6):st.stop()
- with db() as c:c.execute('INSERT OR IGNORE INTO ledger VALUES(?,?,?)',(uid,f'video:media{video_id}',100))
+ with db() as c:
+  cur=c.execute('INSERT OR IGNORE INTO ledger VALUES(?,?,?)',(uid,f'video:media{video_id}',100))
+  if cur.rowcount:c.execute("INSERT OR IGNORE INTO video_history VALUES(?,?,datetime('now','+7 hours'))",(uid,video_id))
 elif action=='redeem' and event.get('gift') in GIFTS:
  gift=event['gift'];cost=GIFTS[gift]
  with db() as c:
