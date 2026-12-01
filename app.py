@@ -37,7 +37,9 @@ with db() as c:
  gifts=[dict(r) for r in c.execute('SELECT gift,cost,stamp FROM gifts WHERE uid=? ORDER BY rowid DESC',(uid,))] if uid else []
  balance=points(c,uid) if uid else 0
  total=c.execute('SELECT COALESCE(SUM(points),0) FROM ledger WHERE uid=? AND points>0',(uid,)).fetchone()[0] if uid else 0
- video=bool(c.execute('SELECT 1 FROM ledger WHERE uid=? AND event="video:crv"',(uid,)).fetchone()) if uid else False
+ video_events={r[0] for r in c.execute("SELECT event FROM ledger WHERE uid=? AND event LIKE 'video:%'",(uid,))} if uid else set()
+ watched_videos=[n for n in range(1,6) if f'video:media{n}' in video_events]
+ video=bool(watched_videos) or 'video:crv' in video_events
  ranks=[]
  # Exclude anonymous demo accounts from the official leaderboard.
  for r in c.execute('''SELECT u.uid,u.name,u.class, SUM(b.score) score,COUNT(*) count FROM users u JOIN (SELECT uid,round,MAX(score) score FROM attempts GROUP BY uid,round) b ON b.uid=u.uid WHERE u.uid LIKE 'google:%' OR u.uid=? GROUP BY u.uid''',(uid,)):
@@ -47,7 +49,7 @@ with db() as c:
  for r in ranks:r['class']=r.pop('class_')
 quiz=st.session_state.get('quiz');pubquiz=None
 if quiz:pubquiz={**{k:v for k,v in quiz.items() if k!='ids'},'questions':[{k:v for k,v in BANK[i].items() if k!='answer'} for i in quiz['ids']]}
-state=dict(name=user['name'] if user else 'Khách',logged=bool(uid),points=balance,total=total,attempts=attempts,gifts=gifts,ranks=ranks,opened=OPEN,quiz=pubquiz,result=st.session_state.get('result'),video=video,mode='streamlit',auth=auth,nextPage=st.session_state.pop('nextPage',None));state['class']=user['class'] if user else ''
+state=dict(name=user['name'] if user else 'Khách',logged=bool(uid),points=balance,total=total,attempts=attempts,gifts=gifts,ranks=ranks,opened=OPEN,quiz=pubquiz,result=st.session_state.get('result'),video=video,watchedVideos=watched_videos,mode='streamlit',auth=auth,nextPage=st.session_state.pop('nextPage',None));state['class']=user['class'] if user else ''
 component=components.declare_component('thenquest_ui',path=str(P/'frontend'))
 event=component(state=state,key='thenquest',default=None)
 if not event or event.get('nonce')==st.session_state.get('last_event'):st.stop()
@@ -85,7 +87,9 @@ elif action=='submit' and quiz and event.get('token')==quiz['token']:
  st.session_state.result=dict(round=quiz['round'],score=score,delta=delta,review=[dict(BANK[k],chosen=answers.get(str(j))) for j,k in enumerate(quiz['ids'])]);st.session_state.pop('quiz',None);st.session_state.nextPage='result'
 elif action=='video':
  # Browser playback completion is a convenience check, not fraud-proof proof of watching.
- with db() as c:c.execute('INSERT OR IGNORE INTO ledger VALUES(?,?,?)',(uid,'video:crv',50))
+ video_id=event.get('videoId')
+ if type(video_id) is not int or video_id not in range(1,6):st.stop()
+ with db() as c:c.execute('INSERT OR IGNORE INTO ledger VALUES(?,?,?)',(uid,f'video:media{video_id}',50))
 elif action=='redeem' and event.get('gift') in GIFTS:
  gift=event['gift'];cost=GIFTS[gift]
  with db() as c:
