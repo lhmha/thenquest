@@ -1,5 +1,5 @@
 """ThenQuest Streamlit server; browser component renders the approved UI."""
-import json, os, random, sqlite3, time, uuid
+import json, os, random, sqlite3, time, uuid, re
 from pathlib import Path
 from contextlib import contextmanager
 import streamlit as st
@@ -26,6 +26,10 @@ def db():
    sample_names=[('Phan Hoàng Long','9A'),('Phan Hoàng Lâm','9B'),('Mỹ Hạ','9C')]
    sample_scores=[[100,95,75],[85,90,100],[95,75,85],[70,100,90],[90,85,95],[100,80,65],[75,65,100],[85,95,80],[95,90,85],[90,85,95]]
    c.executemany('INSERT OR REPLACE INTO sample_results VALUES(?,?,?,?,?)',[(j,name,cls,n,sc[j]) for j,(name,cls) in enumerate(sample_names) for n,sc in enumerate(sample_scores,1)])
+  if c.execute("INSERT OR IGNORE INTO migrations VALUES('profile_fields_v1')").rowcount:
+   cols={r[1] for r in c.execute('PRAGMA table_info(users)')}
+   for col in ('phone','email'):
+    if col not in cols:c.execute(f"ALTER TABLE users ADD COLUMN {col} TEXT DEFAULT ''")
   c.commit()
   yield c;c.commit()
  except: c.rollback();raise
@@ -45,7 +49,7 @@ if uid:
 if st.session_state.get('last_uid')!=uid:
  st.session_state.pop('quiz',None);st.session_state.pop('result',None);st.session_state.last_uid=uid
 with db() as c:
- user=c.execute('SELECT name,class FROM users WHERE uid=?',(uid,)).fetchone() if uid else None
+ user=c.execute('SELECT name,class,phone,email FROM users WHERE uid=?',(uid,)).fetchone() if uid else None
  attempts=[dict(r) for r in c.execute('SELECT round,score,seconds FROM attempts WHERE uid=? ORDER BY rowid',(uid,))] if uid else []
  gifts=[dict(r) for r in c.execute('SELECT gift,cost,stamp FROM gifts WHERE uid=? ORDER BY rowid DESC',(uid,))] if uid else []
  balance=points(c,uid) if uid else 0
@@ -66,9 +70,11 @@ with db() as c:
   for r in c.execute('SELECT name,class,round,score FROM sample_results'):
    ranks.append(dict(name=r['name']+' (Demo)',class_=r['class'],score=r['score'],round=r['round'],seconds=None,mine=False))
  for r in ranks:r['class']=r.pop('class_')
+needs_profile=bool(logged and user and (not user['name'].strip() or not user['class'].strip()))
 quiz=st.session_state.get('quiz');pubquiz=None
 if quiz:pubquiz={**{k:v for k,v in quiz.items() if k!='ids'},'questions':[{k:v for k,v in BANK[i].items() if k!='answer'} for i in quiz['ids']]}
 state=dict(name=user['name'] if user else 'Khách',logged=bool(uid),points=balance,total=total,attempts=attempts,gifts=gifts,ranks=ranks,opened=OPEN,quiz=pubquiz,result=st.session_state.get('result'),video=video,watchedVideos=watched_videos,videoHistory=video_history,accountKey=uid,mode='streamlit',auth=auth,nextPage=st.session_state.pop('nextPage',None));state['class']=user['class'] if user else ''
+state.update(needsProfile=needs_profile,phone=(user['phone'] or '') if user else '',email=(user['email'] or '') if user else '',profileError=st.session_state.pop('profileError',''))
 component=components.declare_component('thenquest_ui',path=str(P/'frontend'))
 event=component(state=state,key='thenquest',default=None)
 if not event or event.get('nonce')==st.session_state.get('last_event'):st.stop()
@@ -84,8 +90,16 @@ if action=='logout':
  if logged:st.logout()
  st.rerun()
 if not uid:st.stop()
+if needs_profile and action!='profile':st.stop()
 if action=='profile':
- with db() as c:c.execute('UPDATE users SET name=?,class=? WHERE uid=?',(str(event.get('name','')).strip()[:60] or default_name,str(event.get('class','')).strip()[:20],uid))
+ name=str(event.get('name','')).strip()[:60];cls=str(event.get('class','')).strip()[:20]
+ phone=str(event.get('phone','')).strip()[:30];email=str(event.get('email','')).strip()[:254]
+ error='' if name and cls else 'Vui lòng nhập họ tên và lớp.'
+ if not error and email and not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+',email):error='Email không hợp lệ.'
+ if not error and phone and not re.fullmatch(r'[+0-9 ()\-]{7,30}',phone):error='Số điện thoại không hợp lệ.'
+ if error:st.session_state.profileError=error;st.rerun()
+ with db() as c:c.execute('UPDATE users SET name=?,class=?,phone=?,email=? WHERE uid=?',(name,cls,phone,email,uid))
+ if needs_profile:st.session_state.nextPage='home'
 elif action=='start':
  n=int(event.get('round',0))
  if 1<=n<=OPEN:
