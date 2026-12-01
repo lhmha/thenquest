@@ -30,7 +30,7 @@ else if(page==='result'&&state.result){let r=state.result;body=`<div class="wrap
 else if(page==='video'){
 const percent=videoPercent(selectedVideo),claimed=videoClaimed(selectedVideo);
 body=`<div class="wrap video-wrap">${title('▶ Không gian văn hóa CRV','CRV Cultural Space: Vietnamese Heritage')}
-<div class="video-tiles" role="group" aria-label="Chọn video">${videos.map(id=>`<button class="video-tile" type="button" aria-pressed="${id===selectedVideo}" onclick="selectVideo(${id})">▷ Video ${id} · +100 điểm<small>${videoClaimed(id)?'Đã nhận điểm':videoPercent(id)+'%'}</small></button>`).join('')}</div>
+<div class="video-tiles" role="group" aria-label="Chọn video">${videos.map(id=>`<button class="video-tile" type="button" aria-pressed="${id===selectedVideo}" onclick="selectVideo(${id})">▷ Video ${id}<small>${videoClaimed(id)?'Đã nhận điểm':videoPercent(id)+'%'}</small></button>`).join('')}</div>
 <div class="grid2" style="grid-template-columns:minmax(0,1fr)"><div class="panel"><h2 class="sub">Video ${selectedVideo}</h2><video id="vid" playsinline preload="metadata" disablepictureinpicture disableremoteplayback src="${videoBase}Media${selectedVideo}.mp4"></video>
 <div class="row video-controls"><button id="video-play" class="blue" type="button">Phát</button><button id="video-mute" class="outline" type="button" aria-pressed="false">Tắt tiếng</button><span id="video-time">0:00</span></div>
 <p class="muted" id="video-error" role="status" hidden>Video chưa tải được. Hãy thử tải lại trang.</p>
