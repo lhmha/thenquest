@@ -75,6 +75,7 @@ quiz=st.session_state.get('quiz');pubquiz=None
 if quiz:pubquiz={**{k:v for k,v in quiz.items() if k!='ids'},'questions':[{k:v for k,v in BANK[i].items() if k!='answer'} for i in quiz['ids']]}
 state=dict(name=user['name'] if user else 'Khách',logged=bool(uid),points=balance,total=total,attempts=attempts,gifts=gifts,ranks=ranks,opened=OPEN,quiz=pubquiz,result=st.session_state.get('result'),video=video,watchedVideos=watched_videos,videoHistory=video_history,accountKey=uid,mode='streamlit',auth=auth,nextPage=st.session_state.pop('nextPage',None));state['class']=user['class'] if user else ''
 state.update(needsProfile=needs_profile,phone=(user['phone'] or '') if user else '',email=(user['email'] or '') if user else '',profileError=st.session_state.pop('profileError',''))
+state['introWide']=(P/'frontend'/'assets'/'intro-wide.webp').is_file()
 component=components.declare_component('thenquest_ui',path=str(P/'frontend'))
 event=component(state=state,key='thenquest',default=None)
 if not event or event.get('nonce')==st.session_state.get('last_event'):st.stop()
