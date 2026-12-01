@@ -28,10 +28,10 @@ else if(page==='video'){
 const percent=videoPercent(selectedVideo),claimed=videoClaimed(selectedVideo);
 body=`<div class="wrap">${title('▶ Không gian văn hóa CRV','CRV Cultural Space: Vietnamese Heritage')}
 <div class="video-tiles" role="group" aria-label="Chọn video">${videos.map(id=>`<button class="video-tile" type="button" aria-pressed="${id===selectedVideo}" onclick="selectVideo(${id})">▷ Video ${id} · +100 điểm<small>${videoClaimed(id)?'Đã nhận điểm':videoPercent(id)+'%'}</small></button>`).join('')}</div>
-<div class="grid2"><div class="panel"><h2 class="sub">Video ${selectedVideo}</h2><video id="vid" playsinline preload="metadata" disablepictureinpicture disableremoteplayback src="${videoBase}Media${selectedVideo}.mp4"></video>
+<div class="grid2" style="grid-template-columns:minmax(0,1fr)"><div class="panel"><h2 class="sub">Video ${selectedVideo}</h2><video id="vid" playsinline preload="metadata" disablepictureinpicture disableremoteplayback src="${videoBase}Media${selectedVideo}.mp4"></video>
 <div class="row video-controls"><button id="video-play" class="blue" type="button">Phát</button><button id="video-mute" class="outline" type="button" aria-pressed="false">Tắt tiếng</button><span id="video-time">0:00</span></div>
 <p class="muted" id="video-error" role="status" hidden>Video chưa tải được. Hãy thử tải lại trang.</p></div>
-<div class="panel"><h2 class="sub">Giới thiệu / About the videos</h2><p class="muted">Các video CRV (Culture – Roots – Vietnam) giới thiệu nghệ thuật Hát Then – Đàn Tính và những nỗ lực bảo tồn, lan tỏa di sản trong thời đại số.</p></div></div>
+</div>
 <div class="panel" style="margin-top:16px"><div class="row between"><b>Tiến trình xem video</b><b id="vp">${percent}%</b></div><div class="bar" id="video-progress" role="progressbar" aria-label="Tiến trình xem video" aria-valuenow="${percent}"><i id="vb" style="width:${percent}%"></i></div></div>
 <div class="notice">🎁 ${claimed?'Bạn đã nhận 100 điểm cho video này!':'Xem hết video +100 điểm'}</div>
 <div style="text-align:center"><button id="claim" class="yellow" onclick="claimVideo()" ${claimed||percent<100?'disabled':''}>Nhận 100 điểm</button></div></div>`;
