@@ -7,14 +7,21 @@ import streamlit.components.v1 as components
 P=Path(__file__).resolve().parent
 BANK={q['id']:q for q in json.loads((P/'questions.json').read_text(encoding='utf-8'))}
 GIFTS={'Móc khóa thổ cẩm':300,'Sổ tay ThenQuest':1000,'Khuy cài áo ThenQuest':500}
-OPEN=max(1,min(10,int(os.getenv('OPEN_ROUNDS','1'))))
+OPEN=10
 st.set_page_config(page_title='ThenQuest | Học điều hay, giữ bản sắc',page_icon='🎵',layout='wide',initial_sidebar_state='collapsed')
 st.markdown('''<style>[data-testid="stHeader"], [data-testid="stToolbar"], [data-testid="stSidebar"], footer{display:none!important}.block-container{padding:0!important;max-width:100%!important}iframe{border:0!important;width:100%!important}.stApp{background:#edf7ff}</style>''',unsafe_allow_html=True)
 @contextmanager
 def db():
  c=sqlite3.connect(os.getenv('THEN_DB',str(P/'thenquest.db')),timeout=20);c.row_factory=sqlite3.Row
  try:
-  c.executescript('''CREATE TABLE IF NOT EXISTS users(uid TEXT PRIMARY KEY,name TEXT,class TEXT DEFAULT '');CREATE TABLE IF NOT EXISTS attempts(token TEXT PRIMARY KEY,uid TEXT,round INTEGER,score INTEGER,seconds INTEGER,ids TEXT);CREATE TABLE IF NOT EXISTS ledger(uid TEXT,event TEXT,points INTEGER,PRIMARY KEY(uid,event));CREATE TABLE IF NOT EXISTS gifts(token TEXT PRIMARY KEY,uid TEXT,gift TEXT,cost INTEGER,stamp TEXT);''');yield c;c.commit()
+  c.executescript('''CREATE TABLE IF NOT EXISTS users(uid TEXT PRIMARY KEY,name TEXT,class TEXT DEFAULT '');CREATE TABLE IF NOT EXISTS attempts(token TEXT PRIMARY KEY,uid TEXT,round INTEGER,score INTEGER,seconds INTEGER,ids TEXT);CREATE TABLE IF NOT EXISTS ledger(uid TEXT,event TEXT,points INTEGER,PRIMARY KEY(uid,event));CREATE TABLE IF NOT EXISTS gifts(token TEXT PRIMARY KEY,uid TEXT,gift TEXT,cost INTEGER,stamp TEXT);''')
+  c.execute('CREATE TABLE IF NOT EXISTS migrations(name TEXT PRIMARY KEY)')
+  c.execute('BEGIN IMMEDIATE')
+  if c.execute("INSERT OR IGNORE INTO migrations VALUES('scoring_v2')").rowcount:
+   c.execute('UPDATE attempts SET score=score/2')
+   c.execute("UPDATE ledger SET points=100 WHERE event IN ('video:media1','video:media2','video:media3','video:media4','video:media5','video:crv') AND points=50")
+  c.commit()
+  yield c;c.commit()
  except: c.rollback();raise
  finally:c.close()
 def points(c,u):return c.execute('SELECT COALESCE(SUM(points),0) FROM ledger WHERE uid=?',(u,)).fetchone()[0]
@@ -78,7 +85,7 @@ elif action=='submit' and quiz and event.get('token')==quiz['token']:
  # Answers graded against server-side source. Never trust client-provided score.
  answers=event.get('answers',{});expired=time.time()*1000>quiz['deadline']+15000
  if expired:answers={}
- score=10*sum(answers.get(str(j))==BANK[k]['answer'] for j,k in enumerate(quiz['ids']));seconds=min(1200,max(0,1200-int((quiz['deadline']-time.time()*1000)/1000)))
+ score=5*sum(answers.get(str(j))==BANK[k]['answer'] for j,k in enumerate(quiz['ids']));seconds=min(1200,max(0,1200-int((quiz['deadline']-time.time()*1000)/1000)))
  with db() as c:
   c.execute('BEGIN IMMEDIATE');best=c.execute('SELECT COALESCE(MAX(score),0) FROM attempts WHERE uid=? AND round=?',(uid,quiz['round'])).fetchone()[0];delta=max(0,score-best)
   cur=c.execute('INSERT OR IGNORE INTO attempts VALUES(?,?,?,?,?,?)',(quiz['token'],uid,quiz['round'],score,seconds,json.dumps(quiz['ids'])))
@@ -89,7 +96,7 @@ elif action=='video':
  # Browser playback completion is a convenience check, not fraud-proof proof of watching.
  video_id=event.get('videoId')
  if type(video_id) is not int or video_id not in range(1,6):st.stop()
- with db() as c:c.execute('INSERT OR IGNORE INTO ledger VALUES(?,?,?)',(uid,f'video:media{video_id}',50))
+ with db() as c:c.execute('INSERT OR IGNORE INTO ledger VALUES(?,?,?)',(uid,f'video:media{video_id}',100))
 elif action=='redeem' and event.get('gift') in GIFTS:
  gift=event['gift'];cost=GIFTS[gift]
  with db() as c:
