@@ -1,0 +1,488 @@
+{
+  "1": {
+    "questions": [
+      {
+        "text": [
+          "Hai bạn học sinh dẫn chương trình cho kênh CRV – Culture Roots Vietnam trong video là ai?",
+          "Who are the two student hosts of the CRV – Culture Roots Vietnam channel in the video?"
+        ],
+        "options": [
+          [
+            "Nguyễn Bình Thảo Nguyên và Phan Hoàng Long",
+            "Nguyễn Bình Thảo Nguyên and Phan Hoàng Long"
+          ],
+          [
+            "Trần Minh Anh và Lê Hoàng Nam",
+            "Trần Minh Anh and Lê Hoàng Nam"
+          ],
+          [
+            "Nguyễn Thị Lan và Phạm Văn Hùng",
+            "Nguyễn Thị Lan and Phạm Văn Hùng"
+          ],
+          [
+            "Hoàng Thảo Vy và Đặng Quốc Bảo",
+            "Hoàng Thảo Vy and Đặng Quốc Bảo"
+          ]
+        ],
+        "answer": 0
+      },
+      {
+        "text": [
+          "Xã Đạ Tẻ thuộc tỉnh nào của Việt Nam?",
+          "Which province of Vietnam does Đạ Tẻ commune belong to?"
+        ],
+        "options": [
+          [
+            "Tỉnh Cao Bằng",
+            "Cao Bằng Province"
+          ],
+          [
+            "Tỉnh Lạng Sơn",
+            "Lạng Sơn Province"
+          ],
+          [
+            "Tỉnh Lâm Đồng",
+            "Lâm Đồng Province"
+          ],
+          [
+            "Tỉnh Đắk Lắk",
+            "Đắk Lắk Province"
+          ]
+        ],
+        "answer": 2
+      },
+      {
+        "text": [
+          "Theo nội dung video, xã Đạ Tẻ được hình thành từ việc hợp nhất bao nhiêu khu vực nhỏ lại với nhau?",
+          "According to the video, how many smaller areas were merged together to form Đạ Tẻ?"
+        ],
+        "options": [
+          [
+            "2 khu vực nhỏ",
+            "2 small areas"
+          ],
+          [
+            "3 khu vực nhỏ",
+            "3 small areas"
+          ],
+          [
+            "4 khu vực nhỏ",
+            "4 small areas"
+          ],
+          [
+            "5 khu vực nhỏ",
+            "5 small areas"
+          ]
+        ],
+        "answer": 1
+      },
+      {
+        "text": [
+          "Ngoài thiên nhiên tươi đẹp, điều gì khiến Đạ Tẻ trở thành điểm đến hấp dẫn cho những ai yêu thích không gian sống yên bình?",
+          "Besides beautiful nature, what makes Đạ Tẻ an attractive destination for people who prefer a peaceful living space?"
+        ],
+        "options": [
+          [
+            "Các trung tâm thương mại sầm uất",
+            "Bustling shopping malls"
+          ],
+          [
+            "Bầu không khí trong lành, mát mẻ và tương lai tươi sáng phía trước",
+            "Fresh, cool air and a bright future ahead"
+          ],
+          [
+            "Hệ thống tàu điện ngầm hiện đại",
+            "Modern subway systems"
+          ],
+          [
+            "Những bãi biển cát trắng trải dài",
+            "Long white-sand beaches"
+          ]
+        ],
+        "answer": 1
+      },
+      {
+        "text": [
+          "Có bao nhiêu dân tộc thiểu số cùng chung sống trong không gian văn hóa tại Đạ Tẻ?",
+          "How many ethnic minority groups live together in the cultural living space of Đạ Tẻ?"
+        ],
+        "options": [
+          [
+            "Hơn 5 dân tộc thiểu số",
+            "More than 5 ethnic minority groups"
+          ],
+          [
+            "Hơn 8 dân tộc thiểu số",
+            "More than 8 ethnic minority groups"
+          ],
+          [
+            "Hơn 12 dân tộc thiểu số",
+            "More than 12 ethnic minority groups"
+          ],
+          [
+            "Hơn 20 dân tộc thiểu số",
+            "More than 20 ethnic minority groups"
+          ]
+        ],
+        "answer": 2
+      },
+      {
+        "text": [
+          "Số lượng người dân tộc Tày và Nùng ở Đạ Tẻ là bao nhiêu và chiếm tỷ lệ khoảng bao nhiêu phần trăm dân số xã?",
+          "What is the population of Tày and Nùng people in Đạ Tẻ, and what percentage of the commune population do they account for?"
+        ],
+        "options": [
+          [
+            "8.628 người, chiếm khoảng 28,1%",
+            "8,628 people, accounting for about 28.1%"
+          ],
+          [
+            "3.000 người, chiếm khoảng 15,5%",
+            "3,000 people, accounting for about 15.5%"
+          ],
+          [
+            "5.420 người, chiếm khoảng 20,0%",
+            "5,420 people, accounting for about 20.0%"
+          ],
+          [
+            "10.200 người, chiếm khoảng 35,4%",
+            "10,200 people, accounting for about 35.4%"
+          ]
+        ],
+        "answer": 0
+      },
+      {
+        "text": [
+          "Tại trường học, thầy cô khuyến khích học sinh sử dụng những kỹ năng nào để giới thiệu văn hóa địa phương ra thế giới?",
+          "At school, what skills are students encouraged to use to introduce local culture to friends around the world?"
+        ],
+        "options": [
+          [
+            "Kỹ năng vẽ tranh và điêu khắc",
+            "Painting and sculpting skills"
+          ],
+          [
+            "Kỹ năng số và sử dụng song ngữ Việt – Anh",
+            "Digital skills and speaking two languages, Vietnamese and English"
+          ],
+          [
+            "Kỹ năng nấu ăn truyền thống",
+            "Traditional cooking skills"
+          ],
+          [
+            "Kỹ năng thể thao và võ thuật",
+            "Sports and martial arts skills"
+          ]
+        ],
+        "answer": 1
+      },
+      {
+        "text": [
+          "Trong đời sống văn hóa của người Tày và Nùng, Hát Then được mô tả là gì?",
+          "In the cultural life of the Tày and Nùng people, how is Then singing described?"
+        ],
+        "options": [
+          [
+            "Một điệu múa lễ hội chỉ biểu diễn vào dịp Tết",
+            "A festival dance performed only during Tết"
+          ],
+          [
+            "Một loại hình nghệ thuật dân gian gắn bó sâu sắc với lối sống, tín ngưỡng và văn hóa tâm linh",
+            "A kind of folk art deeply rooted in the way of life, religious beliefs, and spiritual culture"
+          ],
+          [
+            "Một loại nhạc cụ gõ làm từ tre nứa",
+            "A percussion instrument made of bamboo"
+          ],
+          [
+            "Một trò chơi dân gian của trẻ em vùng cao",
+            "A traditional folk game for highland children"
+          ]
+        ],
+        "answer": 1
+      },
+      {
+        "text": [
+          "Đàn Tính được xem là gì của người Tày và Nùng và đóng vai trò như thế nào?",
+          "What is Đàn Tính considered for the Tày and Nùng people, and what role does it play?"
+        ],
+        "options": [
+          [
+            "Là linh hồn của người Tày và Nùng, đóng vai trò kết nối con người với thế giới tâm linh",
+            "It is considered the soul of the Tày and Nùng people, connecting people with the spiritual world"
+          ],
+          [
+            "Là biểu tượng của sự giàu có và quyền lực",
+            "It is a symbol of wealth and power"
+          ],
+          [
+            "Là nhạc cụ chỉ dùng trong các buổi họp chợ",
+            "It is an instrument used only at local markets"
+          ],
+          [
+            "Là vật trang trí trong nhà truyền thống",
+            "It is a decorative item in traditional houses"
+          ]
+        ],
+        "answer": 0
+      },
+      {
+        "text": [
+          "Thông qua việc quảng bá Hát Then và Đàn Tính bằng tiếng Việt và tiếng Anh, các bạn học sinh học được điều gì?",
+          "Through promoting Then singing and Đàn Tính in Vietnamese and English, what do the students learn to do together?"
+        ],
+        "options": [
+          [
+            "Học cách kiếm thêm thu nhập từ du lịch",
+            "Learn how to earn extra income from tourism"
+          ],
+          [
+            "Học cách yêu thương, trân trọng và bảo vệ nền văn hóa của mình",
+            "Learn to love, respect, and protect their culture together"
+          ],
+          [
+            "Học cách sáng tác các bài hát nhạc trẻ hiện đại",
+            "Learn to compose modern pop songs"
+          ],
+          [
+            "Học cách tổ chức các chuyến du lịch nước ngoài",
+            "Learn to organize overseas tours"
+          ]
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "3": {
+    "questions": [
+      {
+        "text": [
+          "Theo lời chia sẻ của các nghệ nhân, Hát Then và Đàn Tính là loại hình nghệ thuật có ý nghĩa như thế nào?",
+          "According to the artisans, what is the significance of Then singing and the tính lute?"
+        ],
+        "options": [
+          [
+            "Là một loại hình giải trí hiện đại dành riêng cho giới trẻ.",
+            "It is a modern form of entertainment exclusively for young people."
+          ],
+          [
+            "Là loại hình nghệ thuật kết nối giữa con người và thế giới tâm linh, do cha ông để lại.",
+            "It is an art form connecting people with the spiritual world, passed down by ancestors."
+          ],
+          [
+            "Là một môn học bắt buộc trong chương trình giáo dục phổ thông.",
+            "It is a mandatory subject in the general education curriculum."
+          ],
+          [
+            "Là loại hình nghệ thuật chỉ mới xuất hiện gần đây tại Đạ Tẻ.",
+            "It is an art form that has only recently appeared in Đạ Tẻ."
+          ]
+        ],
+        "answer": 1
+      },
+      {
+        "text": [
+          "Tên của câu lạc bộ/nhóm nghệ nhân Hát Then được nhắc đến trong bài phát biểu là gì?",
+          "What is the name of the Then singing club/group mentioned in the speech?"
+        ],
+        "options": [
+          [
+            "Nhóm Then Đạ Tẻ",
+            "Đạ Tẻ Then Group"
+          ],
+          [
+            "Câu lạc bộ Đàn Tính Lâm Đồng",
+            "Lâm Đồng Tính Lute Club"
+          ],
+          [
+            "Tổ Then Tố Lan",
+            "Tố Lan Then Club"
+          ],
+          [
+            "Đoàn Nghệ thuật Dân tộc",
+            "Ethnic Arts Troupe"
+          ]
+        ],
+        "answer": 2
+      },
+      {
+        "text": [
+          "Các bác, các cô mong muốn đối tượng nào sẽ đóng vai trò phụng sự lớn nhất trong việc học tập và tiếp nối truyền thống?",
+          "Who do the elders hope will play the most important role in learning and carrying on the tradition?"
+        ],
+        "options": [
+          [
+            "Các cháu học sinh",
+            "The students"
+          ],
+          [
+            "Các du khách nước ngoài",
+            "Foreign tourists"
+          ],
+          [
+            "Các nhà nghiên cứu lịch sử",
+            "History researchers"
+          ],
+          [
+            "Các doanh nghiệp địa phương",
+            "Local businesses"
+          ]
+        ],
+        "answer": 0
+      },
+      {
+        "text": [
+          "Các nghệ nhân kỳ vọng thế hệ trẻ sẽ ứng dụng yếu tố nào của thời đại mới để thu hút nhiều người biết đến nghệ thuật Hát Then?",
+          "What element of the new era do the artisans expect the younger generation to apply to attract more people to Then art?"
+        ],
+        "options": [
+          [
+            "Thương mại hóa các buổi biểu diễn",
+            "Commercializing performances"
+          ],
+          [
+            "Công nghệ cao và công nghệ hiện đại",
+            "Advanced and modern technology"
+          ],
+          [
+            "Thay đổi hoàn toàn giai điệu truyền thống",
+            "Completely changing traditional melodies"
+          ],
+          [
+            "Tổ chức các cuộc thi quốc tế",
+            "Organizing international competitions"
+          ]
+        ],
+        "answer": 1
+      },
+      {
+        "text": [
+          "Điều mong muốn lớn nhất của người cô/bác dành cho các cháu học sinh ở phần cuối bài phát biểu là gì?",
+          "What is the elder's greatest wish for the students at the end of the speech?"
+        ],
+        "options": [
+          [
+            "Các cháu sẽ trở thành những ca sĩ nổi tiếng toàn quốc.",
+            "That the students will become nationally famous singers."
+          ],
+          [
+            "Các cháu sẽ luôn yêu thích bộ môn này và học hỏi để không làm mai một truyền thống.",
+            "That the students will always love this art form and keep learning so the tradition never fades away."
+          ],
+          [
+            "Các cháu sẽ tự sáng tác nhạc cụ mới thay thế đàn tính.",
+            "That the students will invent new instruments to replace the tính lute."
+          ],
+          [
+            "Các cháu sẽ mở thêm nhiều câu lạc bộ ở các tỉnh khác.",
+            "That the students will open more clubs in other provinces."
+          ]
+        ],
+        "answer": 1
+      },
+      {
+        "text": [
+          "Hát Then và Đàn Tính đã được duy trì từ lâu đời tại quê hương Đạ Tẻ.",
+          "Then singing and tính lute music have been kept alive in Đạ Tẻ for a long time."
+        ],
+        "options": [
+          [
+            "Đúng",
+            "True"
+          ],
+          [
+            "Sai",
+            "False"
+          ]
+        ],
+        "answer": 0
+      },
+      {
+        "text": [
+          "Các nghệ nhân trong tổ Then Tố Lan không có thời gian để hướng dẫn học sinh tập luyện.",
+          "The artisans in the Tố Lan Then club do not have time to guide students in practice."
+        ],
+        "options": [
+          [
+            "Đúng",
+            "True"
+          ],
+          [
+            "Sai",
+            "False"
+          ]
+        ],
+        "answer": 1
+      },
+      {
+        "text": [
+          "Các bác, các cô sẵn sàng hỗ trợ thầy cô và học sinh trong khả năng của mình để duy trì nghệ thuật cho tương lai.",
+          "The elders are ready to support teachers and students as much as they can to keep the tradition alive for future generations."
+        ],
+        "options": [
+          [
+            "Đúng",
+            "True"
+          ],
+          [
+            "Sai",
+            "False"
+          ]
+        ],
+        "answer": 0
+      },
+      {
+        "text": [
+          "Bài phát biểu khuyên học sinh nên từ bỏ công nghệ hiện đại để giữ gìn văn hóa dân tộc.",
+          "The speech advises students to abandon modern technology in order to preserve ethnic culture."
+        ],
+        "options": [
+          [
+            "Đúng",
+            "True"
+          ],
+          [
+            "Sai",
+            "False"
+          ]
+        ],
+        "answer": 1
+      },
+      {
+        "text": [
+          "Các nghệ nhân gửi lời cảm ơn đến các thầy cô và các cháu học sinh đã đến tham dự buổi giao lưu.",
+          "The artisans expressed their gratitude to the teachers and students for coming to join them."
+        ],
+        "options": [
+          [
+            "Đúng",
+            "True"
+          ],
+          [
+            "Sai",
+            "False"
+          ]
+        ],
+        "answer": 0
+      }
+    ],
+    "discussion": [
+      [
+        "Vì sao các nghệ nhân cho rằng nghệ thuật Hát Then, Đàn Tính cần phải được gìn giữ và không thể để mai một?",
+        "Why do the artisans believe that Then singing and the tính lute must be preserved and never forgotten?"
+      ],
+      [
+        "Vai trò của nhà trường, thầy cô và học sinh được nhắc đến như thế nào trong việc tiếp nối di sản văn hóa của Tổ Then Tố Lan?",
+        "How are the roles of the school, teachers, and students described in continuing the cultural heritage of the Tố Lan Then club?"
+      ],
+      [
+        "Theo em, học sinh ngày nay có thể thực hiện những dự án công nghệ cao nào (ví dụ: video số, mạng xã hội, thực tế ảo, lưu trữ âm thanh...) để lan tỏa Hát Then - Đàn Tính tại Đạ Tẻ đến nhiều người hơn?",
+        "In your opinion, what kind of modern technology projects (e.g., digital videos, social media, virtual reality, audio archiving) can students carry out today to spread Then singing and tính lute music in Đạ Tẻ to more people?"
+      ],
+      [
+        "Em cảm nhận được tình cảm và tâm huyết gì của các ông, các bà, các cô qua lời nhắn nhủ dành cho thế hệ trẻ?",
+        "What feelings and dedication from the elders do you sense through their message to the younger generation?"
+      ]
+    ]
+  }
+}

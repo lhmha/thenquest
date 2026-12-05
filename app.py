@@ -7,6 +7,8 @@ import streamlit as st
 import streamlit.components.v1 as components
 P=Path(__file__).resolve().parent
 BANK={q['id']:q for q in json.loads((P/'questions.json').read_text(encoding='utf-8'))}
+VIDEO_QUESTIONS=json.loads((P/'video_questions.json').read_text(encoding='utf-8'))
+VIDEO_PROMPTS={video_id:dict(content,questions=[{k:v for k,v in q.items() if k!='answer'} for q in content['questions']]) for video_id,content in VIDEO_QUESTIONS.items()}
 GIFTS={'Móc khóa thổ cẩm':300,'Sổ tay ThenQuest':1000,'Khuy cài áo ThenQuest':500}
 OPEN=10
 st.set_page_config(page_title='ThenQuest | Học điều hay, giữ bản sắc',page_icon='🎵',layout='wide',initial_sidebar_state='collapsed')
@@ -83,6 +85,7 @@ with db() as c:
  total=c.execute('SELECT COALESCE(SUM(points),0) FROM ledger WHERE uid=? AND points>0',(uid,)).fetchone()[0] if uid else 0
  video_events={r[0] for r in c.execute("SELECT event FROM ledger WHERE uid=? AND event LIKE 'video:%'",(uid,))} if uid else set()
  watched_videos=[n for n in range(1,6) if f'video:media{n}' in video_events]
+ answered_video_questions=[r[0].removeprefix('video-answer:') for r in c.execute("SELECT event FROM ledger WHERE uid=? AND event LIKE 'video-answer:%'",(uid,))] if uid else []
  video_history=[dict(r) for r in c.execute("SELECT CAST(substr(l.event,12) AS INTEGER) video_id,l.points,COALESCE(h.stamp,'') stamp FROM ledger l LEFT JOIN video_history h ON h.uid=l.uid AND h.video_id=CAST(substr(l.event,12) AS INTEGER) WHERE l.uid=? AND l.event IN ('video:media1','video:media2','video:media3','video:media4','video:media5') ORDER BY l.rowid DESC",(uid,))] if uid else []
  video=bool(watched_videos) or 'video:crv' in video_events
  ranks=[]
@@ -103,6 +106,7 @@ quiz=st.session_state.get('quiz');pubquiz=None
 if quiz:pubquiz={**{k:v for k,v in quiz.items() if k!='ids'},'questions':[{k:v for k,v in BANK[i].items() if k!='answer'} for i in quiz['ids']]}
 state=dict(name=user['name'] if user else 'Khách',logged=bool(uid),points=balance,total=total,attempts=attempts,gifts=gifts,ranks=ranks,periodRanks=period_ranks,periodLabels=period_labels,opened=OPEN,quiz=pubquiz,result=st.session_state.get('result'),video=video,watchedVideos=watched_videos,videoHistory=video_history,accountKey=uid,mode='streamlit',auth=auth,nextPage=st.session_state.pop('nextPage',None));state['class']=user['class'] if user else ''
 state.update(needsProfile=needs_profile,phone=(user['phone'] or '') if user else '',email=(user['email'] or '') if user else '',profileError=st.session_state.pop('profileError',''))
+state.update(videoQuestions=VIDEO_PROMPTS,answeredVideoQuestions=answered_video_questions,videoAnswerResult=st.session_state.pop('videoAnswerResult',None))
 state['introWide']=(P/'frontend'/'assets'/'intro-wide.webp').is_file()
 component=components.declare_component('thenquest_ui',path=str(P/'frontend'))
 event=component(state=state,key='thenquest',default=None)
@@ -154,5 +158,19 @@ elif action=='video':
  with db() as c:
   cur=c.execute('INSERT OR IGNORE INTO ledger VALUES(?,?,?)',(uid,f'video:media{video_id}',100))
   if cur.rowcount:c.execute("INSERT OR IGNORE INTO video_history VALUES(?,?,datetime('now','+7 hours'))",(uid,video_id))
+elif action=='video_answer':
+ video_id=event.get('videoId');question=event.get('question');choice=event.get('choice')
+ if not all(type(value) is int for value in (video_id,question,choice)):st.stop()
+ questions=VIDEO_QUESTIONS.get(str(video_id),{}).get('questions',[])
+ if not 0<=question<len(questions) or not 0<=choice<len(questions[question]['options']):st.stop()
+ key=f'{video_id}:{question}'
+ with db() as c:
+  watched=c.execute('SELECT 1 FROM ledger WHERE uid=? AND event=?',(uid,f'video:media{video_id}')).fetchone()
+  if not watched:st.stop()
+  correct=choice==questions[question]['answer']
+  awarded=0
+  if correct:
+   awarded=100*c.execute('INSERT OR IGNORE INTO ledger VALUES(?,?,?)',(uid,f'video-answer:{key}',100)).rowcount
+ st.session_state.videoAnswerResult=dict(key=key,correct=correct,awarded=awarded)
 # Legacy redemption records remain readable; new redemptions are disabled.
 st.rerun()
