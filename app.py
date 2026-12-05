@@ -1,5 +1,6 @@
 """ThenQuest Streamlit server; browser component renders the approved UI."""
 import json, os, random, sqlite3, time, uuid, re
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from contextlib import contextmanager
 import streamlit as st
@@ -30,10 +31,36 @@ def db():
    cols={r[1] for r in c.execute('PRAGMA table_info(users)')}
    for col in ('phone','email'):
     if col not in cols:c.execute(f"ALTER TABLE users ADD COLUMN {col} TEXT DEFAULT ''")
+  if 'completed_at' not in {r[1] for r in c.execute('PRAGMA table_info(attempts)')}:
+   c.execute('ALTER TABLE attempts ADD COLUMN completed_at TEXT')
   c.commit()
   yield c;c.commit()
  except: c.rollback();raise
  finally:c.close()
+def period_rankings(c,uid):
+ now=datetime.now(timezone(timedelta(hours=7)))
+ day=now.replace(hour=0,minute=0,second=0,microsecond=0)
+ week=day-timedelta(days=day.weekday())
+ month=day.replace(day=1)
+ next_month=(month.replace(day=28)+timedelta(days=4)).replace(day=1)
+ result={};labels={}
+ for key,start,end in [('week',week,week+timedelta(days=7)),('month',month,next_month),('previousWeek',week-timedelta(days=7),week),('previousMonth',(month-timedelta(days=1)).replace(day=1),month)]:
+  labels[key]=start.strftime('%d/%m/%Y')+' – '+(end-timedelta(days=1)).strftime('%d/%m/%Y')
+  best={}
+  for r in c.execute("""SELECT a.uid,u.name,u.class,a.round,a.score,a.seconds,a.completed_at FROM attempts a JOIN users u ON u.uid=a.uid WHERE a.completed_at>=? AND a.completed_at<? AND u.uid LIKE 'google:%'""",(start.isoformat(timespec='seconds'),end.isoformat(timespec='seconds'))):
+   k=(r['uid'],r['round']);v=dict(r)
+   if k not in best or (-v['score'],v['seconds'],v['completed_at'])<(-best[k]['score'],best[k]['seconds'],best[k]['completed_at']):best[k]=v
+  totals={};rows=[]
+  for (u,n),v in best.items():
+   rows.append(dict(name=v['name'],class_=v['class'],score=v['score'],round=n,seconds=v['seconds'],mine=u==uid,completedAt=v['completed_at'],tieKey=u))
+   t=totals.setdefault(u,dict(name=v['name'],class_=v['class'],score=0,count=0,round=0,seconds=0,mine=u==uid,completedAt='',tieKey=u))
+   t['score']+=v['score'];t['count']+=1;t['seconds']+=v['seconds'];t['completedAt']=max(t['completedAt'],v['completed_at'])
+  rows+=list(totals.values())
+  rows.sort(key=lambda v:(-v['score'],v['seconds'],v['completedAt'],v['tieKey']))
+  for v in rows:
+   v['class']=v.pop('class_');v.pop('tieKey')
+  result[key]=rows
+ return result,labels
 def points(c,u):return c.execute('SELECT COALESCE(SUM(points),0) FROM ledger WHERE uid=?',(u,)).fetchone()[0]
 try:
  cfg=st.secrets['auth']; auth=all(bool(cfg.get(k)) and not str(cfg[k]).startswith(('YOUR_', 'REPLACE_')) for k in ('client_id','client_secret','cookie_secret','redirect_uri')) and str(cfg['client_id']).endswith('.apps.googleusercontent.com') and 'YOUR-APP' not in str(cfg['redirect_uri'])
@@ -70,10 +97,11 @@ with db() as c:
   for r in c.execute('SELECT name,class,round,score FROM sample_results'):
    ranks.append(dict(name=r['name']+' (Demo)',class_=r['class'],score=r['score'],round=r['round'],seconds=None,mine=False))
  for r in ranks:r['class']=r.pop('class_')
+ period_ranks,period_labels=period_rankings(c,uid)
 needs_profile=bool(logged and user and (not user['name'].strip() or not user['class'].strip()))
 quiz=st.session_state.get('quiz');pubquiz=None
 if quiz:pubquiz={**{k:v for k,v in quiz.items() if k!='ids'},'questions':[{k:v for k,v in BANK[i].items() if k!='answer'} for i in quiz['ids']]}
-state=dict(name=user['name'] if user else 'Khách',logged=bool(uid),points=balance,total=total,attempts=attempts,gifts=gifts,ranks=ranks,opened=OPEN,quiz=pubquiz,result=st.session_state.get('result'),video=video,watchedVideos=watched_videos,videoHistory=video_history,accountKey=uid,mode='streamlit',auth=auth,nextPage=st.session_state.pop('nextPage',None));state['class']=user['class'] if user else ''
+state=dict(name=user['name'] if user else 'Khách',logged=bool(uid),points=balance,total=total,attempts=attempts,gifts=gifts,ranks=ranks,periodRanks=period_ranks,periodLabels=period_labels,opened=OPEN,quiz=pubquiz,result=st.session_state.get('result'),video=video,watchedVideos=watched_videos,videoHistory=video_history,accountKey=uid,mode='streamlit',auth=auth,nextPage=st.session_state.pop('nextPage',None));state['class']=user['class'] if user else ''
 state.update(needsProfile=needs_profile,phone=(user['phone'] or '') if user else '',email=(user['email'] or '') if user else '',profileError=st.session_state.pop('profileError',''))
 state['introWide']=(P/'frontend'/'assets'/'intro-wide.webp').is_file()
 component=components.declare_component('thenquest_ui',path=str(P/'frontend'))
@@ -115,7 +143,7 @@ elif action=='submit' and quiz and event.get('token')==quiz['token']:
  score=5*sum(answers.get(str(j))==BANK[k]['answer'] for j,k in enumerate(quiz['ids']));seconds=min(1200,max(0,1200-int((quiz['deadline']-time.time()*1000)/1000)))
  with db() as c:
   c.execute('BEGIN IMMEDIATE');best=c.execute('SELECT COALESCE(MAX(score),0) FROM attempts WHERE uid=? AND round=?',(uid,quiz['round'])).fetchone()[0];delta=max(0,score-best)
-  cur=c.execute('INSERT OR IGNORE INTO attempts VALUES(?,?,?,?,?,?)',(quiz['token'],uid,quiz['round'],score,seconds,json.dumps(quiz['ids'])))
+  cur=c.execute('INSERT OR IGNORE INTO attempts(token,uid,round,score,seconds,ids,completed_at) VALUES(?,?,?,?,?,?,?)',(quiz['token'],uid,quiz['round'],score,seconds,json.dumps(quiz['ids']),datetime.now(timezone(timedelta(hours=7))).isoformat(timespec='seconds')))
   if cur.rowcount:c.execute('INSERT INTO ledger VALUES(?,?,?)',(uid,'attempt:'+quiz['token'],delta))
   else:delta=0
  st.session_state.result=dict(round=quiz['round'],score=score,delta=delta,review=[dict(BANK[k],chosen=answers.get(str(j))) for j,k in enumerate(quiz['ids'])]);st.session_state.pop('quiz',None);st.session_state.nextPage='result'
@@ -126,10 +154,5 @@ elif action=='video':
  with db() as c:
   cur=c.execute('INSERT OR IGNORE INTO ledger VALUES(?,?,?)',(uid,f'video:media{video_id}',100))
   if cur.rowcount:c.execute("INSERT OR IGNORE INTO video_history VALUES(?,?,datetime('now','+7 hours'))",(uid,video_id))
-elif action=='redeem' and event.get('gift') in GIFTS:
- gift=event['gift'];cost=GIFTS[gift]
- with db() as c:
-  c.execute('BEGIN IMMEDIATE')
-  if points(c,uid)>=cost:
-   token=uuid.uuid4().hex;c.execute('INSERT INTO ledger VALUES(?,?,?)',(uid,'gift:'+token,-cost));c.execute('INSERT INTO gifts VALUES(?,?,?,?,?)',(token,uid,gift,cost,time.strftime('%d/%m/%Y')))
+# Legacy redemption records remain readable; new redemptions are disabled.
 st.rerun()
