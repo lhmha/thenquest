@@ -2,18 +2,32 @@
   {
     "id": 1,
     "q": "Tính tẩu (hay tinh tẩu) còn được gọi bằng những tên nào khác?",
+    "qEn": "What are other names for Tính tẩu (or tinh tẩu)?",
     "options": [
       "Đàn Nguyệt hoặc đàn Tam",
       "Đàn Tính hoặc đàn Tẩu",
       "Đàn Bầu hoặc đàn Tranh",
       "Đàn Nhị hoặc đàn Sáo"
     ],
+    "optionsEn": [
+      "Đàn Nguyệt or đàn Tam",
+      "Đàn Tính or đàn Tẩu",
+      "Đàn Bầu or đàn Tranh",
+      "Đàn Nhị or đàn Sáo"
+    ],
     "answer": 1
   },
   {
     "id": 2,
     "q": "Tên Hán-Việt của đàn Tính tẩu là gì?",
+    "qEn": "What is the Sino-Vietnamese name of the Tính tẩu lute?",
     "options": [
+      "Địa cầm",
+      "Phong cầm",
+      "Thiên cầm",
+      "Thủy cầm"
+    ],
+    "optionsEn": [
       "Địa cầm",
       "Phong cầm",
       "Thiên cầm",
@@ -24,18 +38,32 @@
   {
     "id": 3,
     "q": "Tính tẩu là nhạc cụ truyền thống của những cộng đồng dân tộc nào được nhắc đến trong tài liệu?",
+    "qEn": "Tính tẩu is a traditional musical instrument of which ethnic groups mentioned in the text?",
     "options": [
       "Người Kinh, Hoa, Chăm ở Việt Nam",
       "Người Mông, Dao, Hà Nhì ở Tây Bắc",
       "Người Ê Đê, Gia Rai, Ba Na ở Tây Nguyên",
       "Người Choang ở Trung Quốc, người Tày, Nùng, Thái ở Việt Nam (cùng một số vùng ở Lào, Thái Lan)"
     ],
+    "optionsEn": [
+      "Kinh, Hoa, and Chăm people in Vietnam",
+      "Mông, Dao, and Hà Nhì people in the Northwest",
+      "Ê Đê, Gia Rai, and Ba Na people in the Central Highlands",
+      "Zhuang people in China; Tày, Nùng, and Thái people in Vietnam (and some areas in Laos and Thailand)"
+    ],
     "answer": 3
   },
   {
     "id": 4,
     "q": "Trong tiếng Tày, từ \"tính\" đọc chệch từ chữ Hán nào?",
+    "qEn": "In the Tày language, which Chinese character does the word \"tính\" come from?",
     "options": [
+      "天 (tiān)",
+      "地 (dì)",
+      "山 (shān)",
+      "水 (shuǐ)"
+    ],
+    "optionsEn": [
       "天 (tiān)",
       "地 (dì)",
       "山 (shān)",
@@ -46,172 +74,284 @@
   {
     "id": 5,
     "q": "Chữ 天 (tiān) trong tiếng Hán có nghĩa là gì?",
+    "qEn": "What does the Chinese character 天 (tiān) mean?",
     "options": [
       "Đất",
       "Trời",
       "Nước",
       "Lửa"
     ],
+    "optionsEn": [
+      "Earth",
+      "Sky / Heaven",
+      "Water",
+      "Fire"
+    ],
     "answer": 1
   },
   {
     "id": 6,
     "q": "Trong tiếng Tày, từ \"tẩu\" có nghĩa là gì?",
+    "qEn": "In the Tày language, what does the word \"tẩu\" mean?",
     "options": [
       "Dây đàn",
       "Cần đàn",
       "Bầu (quả bầu)",
       "Mặt đàn"
     ],
+    "optionsEn": [
+      "Instrument string",
+      "Neck of the instrument",
+      "Gourd (calabash)",
+      "Soundboard / front face"
+    ],
     "answer": 2
   },
   {
     "id": 7,
     "q": "Dịch sát nghĩa ra tiếng Việt, \"tính tẩu\" có nghĩa là gì?",
+    "qEn": "Translated closely into Vietnamese, what does \"tính tẩu\" mean?",
     "options": [
       "Đàn trời",
       "Đàn bầu",
       "Đàn tiên",
       "Đàn then"
     ],
+    "optionsEn": [
+      "Sky lute (Đàn trời)",
+      "Gourd lute (Đàn bầu)",
+      "Fairy lute (Đàn tiên)",
+      "Đàn then (Then lute)"
+    ],
     "answer": 3
   },
   {
     "id": 8,
     "q": "Vì sao nhiều người gọi tính tẩu là đàn tính để tránh nhầm lẫn?",
+    "qEn": "Why do many people call tính tẩu \"đàn tính\" to avoid confusion?",
     "options": [
       "Để khỏi nhầm với đàn bầu của người miền xuôi",
       "Vì đàn không có bầu vang",
       "Vì đàn chỉ dùng cho trẻ em",
       "Vì đàn do người Kinh chế tác"
     ],
+    "optionsEn": [
+      "So people do not confuse it with the đàn bầu (monochord) of lowland people",
+      "Because the instrument has no soundbox",
+      "Because it is only for children",
+      "Because Kinh people make it"
+    ],
     "answer": 0
   },
   {
     "id": 9,
     "q": "Dịch \"tính tẩu\" thành \"đàn bầu\" là đúng hay sai?",
+    "qEn": "Is translating \"tính tẩu\" as \"đàn bầu\" right or wrong?",
     "options": [
       "Đúng hoàn toàn",
       "Sai, vì dễ gây nhầm lẫn với đàn bầu của người miền xuôi",
       "Chỉ đúng khi biểu diễn trên sân khấu",
       "Chỉ đúng ở vùng Tây Bắc"
     ],
+    "optionsEn": [
+      "Completely right",
+      "Wrong, because it easily causes confusion with the lowland đàn bầu",
+      "Only right on stage",
+      "Only right in the Northwest"
+    ],
     "answer": 1
   },
   {
     "id": 10,
     "q": "Cách hiểu đúng nhất về \"đàn tính\" là gì?",
+    "qEn": "What is the best way to understand \"đàn tính\"?",
     "options": [
       "Là một loại sáo trúc của người Tày",
       "Là một loại trống cái trong lễ hội",
       "Là cách gọi tắt của đàn tính tẩu",
       "Là tên gọi khác của chùm xóc nhạc"
     ],
+    "optionsEn": [
+      "It is a bamboo flute of the Tày people",
+      "It is a big drum in festivals",
+      "It is a short name for đàn tính tẩu",
+      "It is another name for the rattle bells"
+    ],
     "answer": 2
   },
   {
     "id": 11,
     "q": "Đối với dân tộc Choang ở Trung Quốc và người Tày ở Việt Nam, đàn tính là nhạc cụ chính dùng để làm gì?",
+    "qEn": "For the Zhuang people in China and the Tày people in Vietnam, what is the main use of đàn tính?",
     "options": [
       "Chỉ dùng để đánh báo giờ",
       "Chỉ dùng trong tang lễ",
       "Chỉ dùng để trang trí nhà sàn",
       "Độc tấu, đệm hát và chơi giai điệu múa"
     ],
+    "optionsEn": [
+      "Only to tell the time",
+      "Only at funerals",
+      "Only to decorate stilt houses",
+      "Solo playing, singing accompaniment, and playing dance melodies"
+    ],
     "answer": 3
   },
   {
     "id": 12,
     "q": "Khi đệm hát, đàn tính thường chơi giai điệu nào?",
+    "qEn": "When accompanying singing, what melody does đàn tính usually play?",
     "options": [
       "Giai điệu của lời ca",
       "Nhạc giao hưởng phương Tây",
       "Giai điệu hoàn toàn tách rời lời ca",
       "Tiếng động vật kêu"
     ],
+    "optionsEn": [
+      "The melody of the song lyrics",
+      "Western symphony music",
+      "A melody totally separate from the words",
+      "Animal sounds"
+    ],
     "answer": 0
   },
   {
     "id": 13,
     "q": "Trong nhạc múa thiên cầm của dân tộc Choang có đặc điểm gì?",
+    "qEn": "What is special about Thiên cầm dance music of the Zhuang people?",
     "options": [
       "Không có bài bản cố định",
       "Có những bài bản riêng",
       "Chỉ dùng trống thay đàn",
       "Chỉ biểu diễn vào ban đêm"
     ],
+    "optionsEn": [
+      "It has no set pieces",
+      "It has its own set pieces/repertoire",
+      "It only uses drums instead of the lute",
+      "It is only played at night"
+    ],
     "answer": 1
   },
   {
     "id": 14,
     "q": "Trong nghi lễ cổ, cây đàn Tính được ví như hình ảnh gì?",
+    "qEn": "In old rituals, what is the Tính lute compared to?",
     "options": [
       "Chiếc thuyền vượt biển lớn",
       "Cây cầu nối các bản làng",
       "Con ngựa thần đưa ông Then/bà Then đi khắp mường trời, mường đất",
       "Ngọn đèn soi đường ban đêm"
     ],
+    "optionsEn": [
+      "A boat crossing a big sea",
+      "A bridge connecting villages",
+      "A magic horse taking the Then master/priest across sky and earth villages (mường)",
+      "A lamp lighting up the night"
+    ],
     "answer": 2
   },
   {
     "id": 15,
     "q": "Đàn Tính giữ vai trò gì trong hát Then?",
+    "qEn": "What role does Đàn Tính play in Then singing?",
     "options": [
       "Chỉ giữ nhịp phụ",
       "Chỉ dùng làm đạo cụ cầm tay khi múa",
       "Không giữ vai trò hòa âm",
       "Dẫn dắt giai điệu, hòa âm và là \"giọng hát thứ hai\" nâng đỡ lời ca"
     ],
+    "optionsEn": [
+      "Only keeping a small side beat",
+      "Only a hand prop during dance",
+      "No role in harmony",
+      "Leading the melody, harmonizing, and acting as a \"second voice\" supporting the singing"
+    ],
     "answer": 3
   },
   {
     "id": 16,
     "q": "Vì sao đàn Tính được coi là \"giọng hát thứ hai\" trong hát Then?",
+    "qEn": "Why is Đàn Tính called a \"second voice\" in Then singing?",
     "options": [
       "Vì tiếng đàn hòa quyện, dẫn dắt và nâng đỡ lời ca của người hát",
       "Vì đàn có thể phát ra tiếng nói của con người",
       "Vì luôn có hai người chơi cùng lúc",
       "Vì đàn chỉ vang lên khi người hát dừng lại"
     ],
+    "optionsEn": [
+      "Because its sound blends with, leads, and supports the singer's voice",
+      "Because the instrument can speak human words",
+      "Because two people always play it at the same time",
+      "Because it only sounds when the singer stops"
+    ],
     "answer": 0
   },
   {
     "id": 17,
     "q": "Mối liên hệ giữa hát Then và đàn Tính là gì?",
+    "qEn": "What is the relationship between Then singing and Đàn Tính?",
     "options": [
       "Hai loại hình nghệ thuật hoàn toàn độc lập",
       "Gắn bó mật thiết, không thể tách rời trong thực hành Then",
       "Hát Then không bao giờ dùng đàn Tính",
       "Đàn Tính chỉ dùng cho múa, không dùng cho hát"
     ],
+    "optionsEn": [
+      "Two completely separate art forms",
+      "Closely connected and cannot be separated in Then practice",
+      "Then singing never uses Đàn Tính",
+      "Đàn Tính is only for dancing, not singing"
+    ],
     "answer": 1
   },
   {
     "id": 18,
     "q": "Trong thực hành Then, \"mường trời\" và \"mường đất\" gợi nhắc điều gì?",
+    "qEn": "In Then practice, what do \"mường trời\" (sky mường) and \"mường đất\" (earth mường) remind us of?",
     "options": [
       "Hai tỉnh miền núi phía Bắc",
       "Hai loại nhạc cụ gõ",
       "Không gian tâm linh và không gian trần gian trong hành trình Then",
       "Hai mùa trong năm"
     ],
+    "optionsEn": [
+      "Two northern provinces",
+      "Two percussion instruments",
+      "Spiritual space and earthly space in the Then journey",
+      "Two seasons of the year"
+    ],
     "answer": 2
   },
   {
     "id": 19,
     "q": "Tên gọi \"thiên cầm\" mang sắc thái ý nghĩa nào?",
+    "qEn": "What feeling or meaning does the name \"thiên cầm\" carry?",
     "options": [
       "Gắn với nghề đánh bắt cá",
       "Gắn với nghề dệt thổ cẩm",
       "Gắn với nghề rèn nông cụ",
       "Gắn với bầu trời, sự linh thiêng và kết nối cõi trên"
     ],
+    "optionsEn": [
+      "Fishing",
+      "Brocade weaving",
+      "Making farming tools",
+      "The sky, sacredness, and connecting with the upper world"
+    ],
     "answer": 3
   },
   {
     "id": 20,
     "q": "Khi nhắc đến đàn Tính của người Tày, Nùng, cần phân biệt rõ với loại đàn nào của người Kinh ở miền xuôi?",
+    "qEn": "When talking about Đàn Tính of the Tày and Nùng people, which lowland Kinh instrument must we clearly tell it apart from?",
     "options": [
+      "Đàn bầu",
+      "Đàn tỳ bà",
+      "Đàn nhị",
+      "Đàn tranh"
+    ],
+    "optionsEn": [
       "Đàn bầu",
       "Đàn tỳ bà",
       "Đàn nhị",
@@ -222,777 +362,1274 @@
   {
     "id": 21,
     "q": "Chữ \"tẩu\" trong tiếng Tày chỉ bộ phận nào gắn liền với nguồn gốc nhạc cụ?",
+    "qEn": "In the Tày language, which part connected to the instrument's origin does \"tẩu\" mean?",
     "options": [
       "Cành tre",
       "Quả bầu",
       "Miếng đồng",
       "Da trâu"
     ],
+    "optionsEn": [
+      "Bamboo branch",
+      "Gourd",
+      "Piece of bronze",
+      "Buffalo skin"
+    ],
     "answer": 1
   },
   {
     "id": 22,
     "q": "Ngoài người Tày và người Nùng, dân tộc nào ở Việt Nam cũng gắn liền với thực hành Then và đàn tính?",
+    "qEn": "Besides the Tày and Nùng people, which other ethnic group in Vietnam is closely linked to Then practice and đàn tính?",
     "options": [
       "Người Khmer",
       "Người Cơ Ho",
       "Người Thái",
       "Người Chứt"
     ],
+    "optionsEn": [
+      "Khmer",
+      "Cơ Ho",
+      "Thái",
+      "Chứt"
+    ],
     "answer": 2
   },
   {
     "id": 23,
     "q": "Đàn tính xuất hiện trong những không gian diễn xướng nào?",
+    "qEn": "Where does đàn tính appear in performances?",
     "options": [
       "Chỉ trong nghi lễ cổ",
       "Chỉ trên sân khấu hiện đại",
       "Chỉ trong gia đình khi có tang",
       "Cả hình thức cổ (nghi lễ) và hình thức mới (biểu diễn, văn nghệ)"
     ],
+    "optionsEn": [
+      "Only in old rituals",
+      "Only on modern stages",
+      "Only in families during funerals",
+      "Both old forms (rituals) and new forms (stage shows, cultural performances)"
+    ],
     "answer": 3
   },
   {
     "id": 24,
     "q": "Trong truyền thuyết dân gian, âm thanh đàn tính có sức tác động mạnh mẽ đến đâu?",
+    "qEn": "In folk legends, how strong is the effect of the đàn tính sound?",
     "options": [
       "Tới cả con người, loài vật và cỏ cây",
       "Chỉ tới người chơi đàn",
       "Chỉ tới chim muông trên trời",
       "Chỉ tới cá dưới suối"
     ],
+    "optionsEn": [
+      "It reaches people, animals, and plants",
+      "Only the player",
+      "Only birds in the sky",
+      "Only fish in the stream"
+    ],
     "answer": 0
   },
   {
     "id": 25,
     "q": "Tại sao gọi đàn tính là nhạc cụ cốt lõi của hát Then?",
+    "qEn": "Why is đàn tính called the core instrument of Then singing?",
     "options": [
       "Vì nó to nhất trong dàn nhạc lễ nghi",
       "Vì nó dẫn giai điệu, đệm hát và là biểu tượng linh thiêng của Then",
       "Vì nó làm hoàn toàn bằng kim loại",
       "Vì chỉ nghệ nhân nam mới được chạm vào"
     ],
+    "optionsEn": [
+      "Because it is the biggest in the ritual band",
+      "Because it leads the melody, accompanies singing, and is a sacred symbol of Then",
+      "Because it is made completely of metal",
+      "Because only male artists can touch it"
+    ],
     "answer": 1
   },
   {
     "id": 26,
     "q": "Trong tiếng Tày, việc gọi \"tính\" là đàn xuất phát từ cách hiểu nào?",
+    "qEn": "In the Tày language, how did calling \"tính\" a lute start?",
     "options": [
       "Người Tày mượn tiếng Anh",
       "Người Tày dịch từ tiếng Pháp",
       "Người Tày cố dịch chữ \"thiên\" thành đàn, kết hợp với \"tẩu\" là bầu thành đàn then",
       "Người Tày gọi theo tên người thợ làm đàn"
     ],
+    "optionsEn": [
+      "They borrowed an English word",
+      "They translated from French",
+      "They tried to translate \"thiên\" as lute and joined it with \"tẩu\" (gourd) to make đàn then",
+      "They named it after the maker"
+    ],
     "answer": 2
   },
   {
     "id": 27,
     "q": "Điểm giống nhau giữa người Choang (Trung Quốc) và người Tày (Việt Nam) trong việc sử dụng đàn tính là gì?",
+    "qEn": "What do the Zhuang people (China) and Tày people (Vietnam) share in using đàn tính?",
     "options": [
       "Đều cấm phụ nữ chơi đàn tính",
       "Đều chỉ dùng đàn tính trong lễ cưới",
       "Đều làm bầu đàn bằng gốm",
       "Đều coi đây là nhạc cụ chính để độc tấu, đệm hát và múa"
     ],
+    "optionsEn": [
+      "Both ban women from playing it",
+      "Both use it only at weddings",
+      "Both make the soundbox from clay",
+      "Both treat it as a main instrument for solo playing, accompanying songs, and dancing"
+    ],
     "answer": 3
   },
   {
     "id": 28,
     "q": "Khi biểu diễn văn nghệ hiện đại, đàn tính có thể kết hợp với nhạc cụ nào để làm dày hòa âm?",
+    "qEn": "In modern cultural shows, which instruments can join đàn tính to make the harmony fuller?",
     "options": [
       "Sáo trúc, nhị (đàn cò), trống dân tộc",
       "Piano điện, trống jazz",
       "Guitar điện, kèn saxophone",
       "Đàn organ, trống điện tử"
     ],
+    "optionsEn": [
+      "Bamboo flute (sáo trúc), two-stringed fiddle (nhị), traditional drum",
+      "Electric piano, drum kit",
+      "Electric guitar, saxophone",
+      "Electronic organ, electronic drums"
+    ],
     "answer": 0
   },
   {
     "id": 29,
     "q": "Trong hát Then truyền thống, đàn tính đệm hát theo cách nào?",
+    "qEn": "In traditional Then singing, how does đàn tính accompany the voice?",
     "options": [
       "Chơi nhạc dạo kéo dài suốt bài mà không theo lời",
       "Thường chơi giai điệu của lời ca",
       "Chỉ gảy một nốt duy nhất",
       "Chỉ đánh nhịp chân"
     ],
+    "optionsEn": [
+      "Long music breaks that do not follow the words",
+      "Usually playing the melody of the song lyrics",
+      "Plucking just one note",
+      "Only tapping a foot"
+    ],
     "answer": 1
   },
   {
     "id": 30,
     "q": "Hiểu đúng nguồn gốc tên gọi \"tính tẩu\" giúp tránh sai lầm nào?",
+    "qEn": "Knowing the true origin of \"tính tẩu\" helps avoid which mistake?",
     "options": [
       "Tránh nhầm với cây sáo",
       "Tránh nhầm với cái chiêng",
       "Tránh dịch nhầm thành \"đàn bầu\" của người miền xuôi",
       "Tránh nhầm với chiếc quạt"
     ],
+    "optionsEn": [
+      "Confusing it with a flute",
+      "Confusing it with a gong",
+      "Mistakenly calling it the lowland \"đàn bầu\"",
+      "Confusing it with a fan"
+    ],
     "answer": 2
   },
   {
     "id": 31,
     "q": "Nhân vật chính trong truyền thuyết nguồn gốc cây đàn tính của người Tày là ai?",
+    "qEn": "Who is the main character in the Tày legend about the origin of đàn tính?",
     "options": [
       "Một vị tướng quân đi mở cõi",
       "Một cô gái dệt vải bên suối",
       "Một vị vua cai quản mường trời",
       "Một chàng trai nghèo không lấy được vợ"
     ],
+    "optionsEn": [
+      "A general opening new land",
+      "A girl weaving cloth by a stream",
+      "A king ruling the sky mường",
+      "A poor young man who could not get married"
+    ],
     "answer": 3
   },
   {
     "id": 32,
     "q": "Điều gì khiến chàng trai trong truyền thuyết buồn phiền khi ra suối?",
+    "qEn": "What made the young man in the legend sad when he went to the stream?",
     "options": [
       "Nhìn xuống nước thấy khuôn mặt mình đã trở nên già nua",
       "Làm rơi mất cuốc cày xuống suối",
       "Bị nước cuốn trôi áo mới",
       "Thấy suối cạn nước vào mùa mưa"
     ],
+    "optionsEn": [
+      "He saw his reflection in the water and noticed his face had grown old",
+      "He dropped his hoe into the stream",
+      "Water washed away his new shirt",
+      "The stream dried up in the rainy season"
+    ],
     "answer": 0
   },
   {
     "id": 33,
     "q": "Khi cô đơn và buồn phiền, chàng trai ao ước có được thứ gì để tâm giao?",
+    "qEn": "When feeling lonely and sad, what did the young man wish for as a close friend/companion?",
     "options": [
       "Một con ngựa trắng",
       "Một cây đàn",
       "Một ngôi nhà lớn",
       "Một thanh gươm báu"
     ],
+    "optionsEn": [
+      "A white horse",
+      "A musical instrument (lute)",
+      "A big house",
+      "A magic sword"
+    ],
     "answer": 1
   },
   {
     "id": 34,
     "q": "Chàng trai đã lên trời xin ban cho những vật gì?",
+    "qEn": "What did the young man go up to the sky to ask for?",
     "options": [
       "Vàng bạc và ngọc ngà",
       "Hạt lúa giống và trâu cày",
       "Hạt quả bầu và giống cây dâu để nuôi tằm",
       "Rượu ngon và thịt lợn"
     ],
+    "optionsEn": [
+      "Gold, silver, and gems",
+      "Rice seeds and a plow buffalo",
+      "Gourd seeds and mulberry cuttings to raise silkworms",
+      "Good wine and pork"
+    ],
     "answer": 2
   },
   {
     "id": 35,
     "q": "Nguyên liệu chính chàng trai dùng để chế tác cây đàn tính là gì?",
+    "qEn": "What were the main materials the young man used to make đàn tính?",
     "options": [
       "Gỗ lim và dây đồng",
       "Tre già và dây cước",
       "Vỏ dừa và dây nilon",
       "Quả bầu nậm và tơ tằm"
     ],
+    "optionsEn": [
+      "Lim wood and copper wire",
+      "Old bamboo and nylon line",
+      "Coconut shell and plastic string",
+      "A nậm gourd and silk threads"
+    ],
     "answer": 3
   },
   {
     "id": 36,
     "q": "Ban đầu, cây đàn tính do chàng trai chế tác có bao nhiêu dây?",
+    "qEn": "At first, how many strings did the đàn tính made by the young man have?",
     "options": [
       "12 dây",
       "3 dây",
       "7 dây",
       "5 dây"
     ],
+    "optionsEn": [
+      "12 strings",
+      "3 strings",
+      "7 strings",
+      "5 strings"
+    ],
     "answer": 0
   },
   {
     "id": 37,
     "q": "Vì sao tiếng đàn 12 dây ban đầu lại khiến vạn vật sầu não?",
+    "qEn": "Why did the first 12-string lute make everything feel sorrowful?",
     "options": [
       "Vì dây đàn làm bằng đồng quá chói tai",
       "Vì mỗi khi gẩy đàn, tâm sự u buồn của chàng hóa vào âm thanh",
       "Vì chàng trai đánh đàn vào lúc nửa đêm",
       "Vì bầu đàn bị nứt"
     ],
+    "optionsEn": [
+      "Because bronze strings sounded too harsh",
+      "Because every time he plucked it, his sad feelings went into the music",
+      "Because he played at midnight",
+      "Because the gourd had a crack"
+    ],
     "answer": 1
   },
   {
     "id": 38,
     "q": "Khi nghe tiếng đàn u buồn của chàng trai, con người và vạn vật phản ứng ra sao?",
+    "qEn": "How did people and nature react when they heard his sad lute music?",
     "options": [
       "Chim chóc bay đến hót theo",
       "Mưa gió lập tức tạnh hẳn",
       "Người và vật nao lòng chẳng buồn ăn, cỏ cây buồn mà héo úa",
       "Muông thú nhảy múa vui vẻ"
     ],
+    "optionsEn": [
+      "Birds flew over and sang along",
+      "Rain and wind stopped right away",
+      "People and animals lost appetite from sadness, and plants wilted with grief",
+      "Wild animals danced happily"
+    ],
     "answer": 2
   },
   {
     "id": 39,
     "q": "Ai đã can thiệp vì lo lắng nếu chàng trai cứ đàn như vậy thì vạn vật sẽ chết hết?",
+    "qEn": "Who stepped in because they worried everything would die if he kept playing like that?",
     "options": [
       "Thần Sấm",
       "Hà Bá",
       "Thổ Địa",
       "Bụt"
     ],
+    "optionsEn": [
+      "Thunder God",
+      "River God",
+      "Land God",
+      "Bụt (a benevolent fairy/spirit)"
+    ],
     "answer": 3
   },
   {
     "id": 40,
     "q": "Bụt đã yêu cầu người chế tác đàn làm gì?",
+    "qEn": "What did Bụt tell the lute maker to do?",
     "options": [
       "Bỏ bớt đi 9 dây, chỉ giữ lại 3 dây",
       "Thêm vào 12 dây nữa",
       "Đốt bỏ cây đàn",
       "Chuyển đàn xuống đáy suối"
     ],
+    "optionsEn": [
+      "Remove 9 strings and keep only 3",
+      "Add 12 more strings",
+      "Burn the lute",
+      "Drop the lute to the bottom of the stream"
+    ],
     "answer": 0
   },
   {
     "id": 41,
     "q": "Sau khi chỉ còn 3 dây như cây đàn tính ngày nay, âm thanh của đàn thay đổi thế nào?",
+    "qEn": "After keeping only 3 strings like đàn tính today, how did the sound change?",
     "options": [
       "Không phát ra tiếng kêu nữa",
       "Không còn âm thanh sầu não mà chỉ còn âm rộn ràng, tươi vui, trầm bổng",
       "Chỉ còn tiếng trầm đục",
       "Chỉ vang lên khi có gió thổi"
     ],
+    "optionsEn": [
+      "It made no sound anymore",
+      "No more sad sound—only lively, cheerful, and rising-and-falling tones",
+      "Only dull low sounds",
+      "It only rang when the wind blew"
+    ],
     "answer": 1
   },
   {
     "id": 42,
     "q": "Con số dây đàn tính hiện nay theo truyền thuyết là bao nhiêu?",
+    "qEn": "According to the legend, how many strings does đàn tính have today?",
     "options": [
       "4 dây",
       "6 dây",
       "3 dây",
       "12 dây"
     ],
+    "optionsEn": [
+      "4 strings",
+      "6 strings",
+      "3 strings",
+      "12 strings"
+    ],
     "answer": 2
   },
   {
     "id": 43,
     "q": "Số dây đàn bị bỏ bớt theo lời Bụt là bao nhiêu?",
+    "qEn": "How many strings were removed following Bụt's advice?",
     "options": [
       "3 dây",
       "6 dây",
       "12 dây",
       "9 dây"
     ],
+    "optionsEn": [
+      "3 strings",
+      "6 strings",
+      "12 strings",
+      "9 strings"
+    ],
     "answer": 3
   },
   {
     "id": 44,
     "q": "Tại sao chàng trai lại xin giống cây dâu để nuôi tằm?",
+    "qEn": "Why did the young man ask for mulberry cuttings to raise silkworms?",
     "options": [
       "Để có tơ tằm làm nguyên liệu chế tác đàn tính",
       "Để dệt chăn bán lấy tiền",
       "Để làm thức ăn cho trâu",
       "Để lợp mái nhà"
     ],
+    "optionsEn": [
+      "To get silk thread for making đàn tính",
+      "To weave blankets and sell them",
+      "To feed buffaloes",
+      "To roof a house"
+    ],
     "answer": 0
   },
   {
     "id": 45,
     "q": "Qua truyền thuyết, cây đàn tính ra đời từ nhu cầu tinh thần nào của con người?",
+    "qEn": "According to the legend, what human emotional need gave birth to đàn tính?",
     "options": [
       "Nhu cầu khoe của cải",
       "Nhu cầu sẻ chia, tâm giao khi cô đơn, buồn tủi",
       "Nhu cầu báo động khi có giặc",
       "Nhu cầu thi đấu thể thao"
     ],
+    "optionsEn": [
+      "Showing off wealth",
+      "Sharing feelings and finding comfort when lonely and sad",
+      "Warning of enemies",
+      "Sports competitions"
+    ],
     "answer": 1
   },
   {
     "id": 46,
     "q": "Sự thay đổi từ 12 dây xuống 3 dây trong truyền thuyết mang ý nghĩa biểu tượng gì?",
+    "qEn": "What symbolic meaning does changing from 12 strings to 3 strings have in the legend?",
     "options": [
       "Sự giảm sút chất lượng nhạc cụ",
       "Sự lãng quên nguồn cội",
       "Chuyển hóa nỗi buồn cá nhân thành niềm vui, sức sống hài hòa với thiên nhiên",
       "Sự chấm dứt các nghi lễ"
     ],
+    "optionsEn": [
+      "Lower instrument quality",
+      "Forgetting one's roots",
+      "Turning personal sadness into joy and life in harmony with nature",
+      "Ending rituals"
+    ],
     "answer": 2
   },
   {
     "id": 47,
     "q": "Trong truyền thuyết, hình ảnh \"cỏ cây buồn mà héo úa\" thể hiện điều gì?",
+    "qEn": "In the legend, what does \"plants wilted with grief\" show?",
     "options": [
       "Cây cối không chịu được nắng",
       "Đất đai bị nhiễm mặn",
       "Sâu bệnh phá hoại mùa màng",
       "Sự gắn kết chặt chẽ giữa tâm trạng con người và thế giới tự nhiên"
     ],
+    "optionsEn": [
+      "Plants could not handle sunlight",
+      "Salty soil",
+      "Pests harming crops",
+      "A close bond between human feelings and the natural world"
+    ],
     "answer": 3
   },
   {
     "id": 48,
     "q": "Quả bầu được dùng trong truyền thuyết có tên gọi cụ thể là gì?",
+    "qEn": "What is the exact name of the gourd used in the legend?",
     "options": [
       "Quả bầu nậm",
       "Quả bầu hồ lô",
       "Quả bầu sao",
       "Quả bầu dài"
     ],
+    "optionsEn": [
+      "Bầu nậm gourd",
+      "Bottle gourd (bầu hồ lô)",
+      "Star gourd (bầu sao)",
+      "Long gourd"
+    ],
     "answer": 0
   },
   {
     "id": 49,
     "q": "Trước khi lên trời xin giống, chàng trai sống trong hoàn cảnh thế nào?",
+    "qEn": "Before going up to the sky to ask for seeds, what was the young man's life like?",
     "options": [
       "Giàu có bậc nhất bản",
       "Nghèo khó, chưa lấy được vợ, tuổi ngày một lớn",
       "Là thầy cúng nổi tiếng",
       "Là thợ rèn lâu năm"
     ],
+    "optionsEn": [
+      "Richest in the village",
+      "Poor, unmarried, and growing older",
+      "A famous shaman",
+      "An old blacksmith"
+    ],
     "answer": 1
   },
   {
     "id": 50,
     "q": "Âm sắc của đàn tính sau khi được Bụt điều chỉnh dây được mô tả bằng các từ nào?",
+    "qEn": "Which words describe the tone of đàn tính after Bụt adjusted the strings?",
     "options": [
       "Buồn bã, ai oán, thê lương",
       "Chói tai, gắt gỏng, khô khan",
       "Rộn ràng, tươi vui, trầm bổng",
       "Nhỏ nhẹ, rời rạc, đứt quãng"
     ],
+    "optionsEn": [
+      "Sad, mournful, gloomy",
+      "Harsh, sharp, dry",
+      "Lively, cheerful, rising and falling smoothly",
+      "Quiet, broken, disconnected"
+    ],
     "answer": 2
   },
   {
     "id": 51,
     "q": "Truyền thuyết về đàn tính thuộc kho tàng văn hóa của dân tộc nào?",
+    "qEn": "Which ethnic group's cultural heritage does the legend of đàn tính belong to?",
     "options": [
       "Dân tộc Ê Đê",
       "Dân tộc Chăm",
       "Dân tộc Hoa",
       "Dân tộc Tày"
     ],
+    "optionsEn": [
+      "Ê Đê",
+      "Chăm",
+      "Hoa",
+      "Tày"
+    ],
     "answer": 3
   },
   {
     "id": 52,
     "q": "Vì sao Bụt lo lắng khi tiếng đàn 12 dây vang lên quá buồn?",
+    "qEn": "Why was Bụt worried when the 12-string lute sounded too sad?",
     "options": [
       "Lo vạn vật sẽ chết hết vì u buồn",
       "Lo mất ngủ",
       "Lo hỏng dây đàn",
       "Lo chim chóc không về tổ"
     ],
+    "optionsEn": [
+      "Afraid all living things would die from sorrow",
+      "Afraid of losing sleep",
+      "Afraid of breaking strings",
+      "Afraid birds would not return to their nests"
+    ],
     "answer": 0
   },
   {
     "id": 53,
     "q": "Chi tiết chàng trai nhìn xuống suối thấy mặt già nua thể hiện sự trôi chảy của yếu tố nào?",
+    "qEn": "The detail of the young man seeing an old face in the stream shows the passing of what?",
     "options": [
       "Dòng điện",
       "Thời gian",
       "Ánh sáng",
       "Không gian vũ trụ"
     ],
+    "optionsEn": [
+      "Electric current",
+      "Time",
+      "Light",
+      "Cosmic space"
+    ],
     "answer": 1
   },
   {
     "id": 54,
     "q": "Tơ tằm trong truyền thuyết gắn với loại cây nào?",
+    "qEn": "In the legend, silk is connected to which plant?",
     "options": [
       "Cây tre",
       "Cây thông",
       "Cây dâu",
       "Cây bàng"
     ],
+    "optionsEn": [
+      "Bamboo",
+      "Pine",
+      "Mulberry tree",
+      "Indian almond tree (bàng)"
+    ],
     "answer": 2
   },
   {
     "id": 55,
     "q": "Nhờ đâu cây đàn tính trở thành nhạc cụ mang âm hưởng tươi vui, gắn bó với đời sống cộng đồng?",
+    "qEn": "How did đàn tính become a cheerful instrument connected to community life?",
     "options": [
       "Nhờ thay bầu bằng sắt",
       "Nhờ dùng dây nilon",
       "Nhờ không gảy đàn nữa",
       "Nhờ sự điều chỉnh bớt dây theo lời Bụt từ 12 dây còn 3 dây"
     ],
+    "optionsEn": [
+      "Replacing the gourd with iron",
+      "Using plastic strings",
+      "Never plucking it again",
+      "Reducing the strings from 12 to 3 as Bụt advised"
+    ],
     "answer": 3
   },
   {
     "id": 56,
     "q": "Bầu vang (bộ phận tăng âm) của đàn tính được làm từ bộ phận nào?",
+    "qEn": "What is the soundbox (amplifier part) of đàn tính made from?",
     "options": [
       "Nửa quả bầu khô (cắt ngang)",
       "Một khối gỗ đặc",
       "Nửa quả bí ngô tươi",
       "Ống tre già"
     ],
+    "optionsEn": [
+      "Half of a dried gourd (cut across)",
+      "One solid block of wood",
+      "Half of a fresh pumpkin",
+      "An old bamboo tube"
+    ],
     "answer": 0
   },
   {
     "id": 57,
     "q": "Đường kính phổ biến của bầu vang đàn tính là bao nhiêu?",
+    "qEn": "What is the common diameter of the đàn tính gourd soundbox?",
     "options": [
       "Từ 5 đến 8 cm",
       "Thường từ 15 đến 25 cm",
       "Từ 40 đến 60 cm",
       "Từ 70 đến 100 cm"
     ],
+    "optionsEn": [
+      "5 to 8 cm",
+      "Usually 15 to 25 cm",
+      "40 to 60 cm",
+      "70 to 100 cm"
+    ],
     "answer": 1
   },
   {
     "id": 58,
     "q": "Để có độ vang và âm sắc chuẩn, người làm đàn thường chọn loại quả bầu như thế nào?",
+    "qEn": "To get good resonance and clear tone, what kind of gourd do makers usually choose?",
     "options": [
       "Quả bầu méo và mỏng vỏ",
       "Quả bầu còn xanh và non",
       "Quả bầu tròn và dày đều",
       "Quả bầu bị sâu đục"
     ],
+    "optionsEn": [
+      "Crooked with thin skin",
+      "Unripe and green",
+      "Round with even thickness",
+      "Damaged by insects"
+    ],
     "answer": 2
   },
   {
     "id": 59,
     "q": "Mặt đàn tính thường được làm bằng loại gỗ nào?",
+    "qEn": "What kind of wood is usually used for the front face (soundboard) of đàn tính?",
     "options": [
       "Gỗ thông",
       "Gỗ bạch đàn",
       "Gỗ xà cừ",
       "Gỗ cây ngô đồng"
     ],
+    "optionsEn": [
+      "Pine wood",
+      "Eucalyptus wood",
+      "Xà cừ wood",
+      "Ngô đồng wood"
+    ],
     "answer": 3
   },
   {
     "id": 60,
     "q": "Độ dày phổ biến của mặt đàn làm bằng gỗ cây ngô đồng là khoảng bao nhiêu?",
+    "qEn": "About how thick is a đàn tính soundboard made of ngô đồng wood?",
     "options": [
       "Khoảng 3 mm",
       "Khoảng 20 mm",
       "Khoảng 50 mm",
       "Khoảng 0,5 mm"
     ],
+    "optionsEn": [
+      "About 3 mm",
+      "About 20 mm",
+      "About 50 mm",
+      "About 0.5 mm"
+    ],
     "answer": 0
   },
   {
     "id": 61,
     "q": "Trên mặt đàn tính thường khoét bao nhiêu lỗ thoát âm và có hình gì?",
+    "qEn": "How many sound holes are usually cut on the soundboard of đàn tính, and what shape are they?",
     "options": [
       "1 lỗ hình vuông",
       "2 lỗ hình hoa thị",
       "4 lỗ hình tam giác",
       "Không có lỗ thoát âm"
     ],
+    "optionsEn": [
+      "1 square hole",
+      "2 rosette (flower-like) holes",
+      "4 triangle holes",
+      "No sound holes"
+    ],
     "answer": 1
   },
   {
     "id": 62,
     "q": "Trước kia, 2 lỗ hoa thị trên đàn tính thường được khoét ở vị trí nào?",
+    "qEn": "In the past, where were the 2 rosette holes on đàn tính usually cut?",
     "options": [
       "Ở đầu cần đàn",
       "Ở trục lên dây",
       "Ở phía sau bầu đàn",
       "Ở ngựa đàn"
     ],
+    "optionsEn": [
+      "At the top of the neck",
+      "At the tuning pegs",
+      "At the back of the gourd soundbox",
+      "At the bridge"
+    ],
     "answer": 2
   },
   {
     "id": 63,
     "q": "Ngựa đàn của đàn tính nằm ở đâu và có đặc điểm gì?",
+    "qEn": "Where is the bridge of đàn tính placed, and what is it like?",
     "options": [
       "Rất lớn, nằm ở cuối cần đàn",
       "Nằm bên trong bầu vang",
       "Nằm ở đầu lưỡi liềm",
       "Tương đối nhỏ, nằm trên mặt đàn"
     ],
+    "optionsEn": [
+      "Very large, at the end of the neck",
+      "Inside the soundbox",
+      "At the tip of the crescent shape",
+      "Relatively small, on the soundboard"
+    ],
     "answer": 3
   },
   {
     "id": 64,
     "q": "Cần đàn tính thường làm bằng loại gỗ nào?",
+    "qEn": "Which wood is commonly used for the neck of đàn tính?",
     "options": [
       "Gỗ dâu hoặc gỗ thừng mục",
       "Gỗ sưa hoặc gỗ trắc",
       "Gỗ cao su hoặc gỗ keo",
       "Gỗ mít hoặc gỗ xoan"
     ],
+    "optionsEn": [
+      "Mulberry (dâu) or thừng mục wood",
+      "Sưa or trắc wood",
+      "Rubber or acacia wood",
+      "Jackfruit (mít) or xoan wood"
+    ],
     "answer": 0
   },
   {
     "id": 65,
     "q": "Đặc điểm hình dáng và trọng lượng của cần đàn tính là gì?",
+    "qEn": "What are the shape and weight of the đàn tính neck?",
     "options": [
       "Nặng và cong hình chữ S",
       "Nhẹ và thẳng",
       "Rỗng ruột và ngắn ngủn",
       "Dẹt như mái chèo"
     ],
+    "optionsEn": [
+      "Heavy and S-shaped",
+      "Light and straight",
+      "Hollow and very short",
+      "Flat like an oar"
+    ],
     "answer": 1
   },
   {
     "id": 66,
     "q": "Chiều dài cần đàn tính thường được đo bằng đơn vị dân gian nào?",
+    "qEn": "By traditional folk measurement, how long is the neck of đàn tính?",
     "options": [
       "Khoảng 2 sải tay",
       "Khoảng 1 gang tay",
       "Khoảng 9 nắm tay của người chơi đàn",
       "Khoảng 20 bước chân"
     ],
+    "optionsEn": [
+      "About 2 arm spans",
+      "About 1 handspan",
+      "About 9 fist-widths of the player",
+      "About 20 paces"
+    ],
     "answer": 2
   },
   {
     "id": 67,
     "q": "Theo kinh nghiệm dân gian, chiều dài cần đàn tính đo theo nắm tay của người chơi có ý nghĩa gì?",
+    "qEn": "According to folk experience, what does measuring the neck by the player's fists mean?",
     "options": [
       "Càng dài thì tiếng càng nhỏ",
       "Chỉ để phân biệt đàn đắt và đàn rẻ",
       "Không liên quan gì tới giọng hát",
       "Số đo cỡ nào thì hợp với cỡ giọng hát của người có số đo ấy"
     ],
+    "optionsEn": [
+      "Longer means quieter",
+      "Only to tell expensive from cheap lutes",
+      "No link to singing voice",
+      "The player's fist size matches their singing voice range"
+    ],
     "answer": 3
   },
   {
     "id": 68,
     "q": "Phần dưới của cần đàn tính được gắn vào bầu vang như thế nào?",
+    "qEn": "How is the lower end of the đàn tính neck attached to the soundbox?",
     "options": [
       "Xuyên qua bầu vang",
       "Dán keo bên ngoài bầu vang",
       "Buộc dây quanh bầu vang",
       "Treo lơ lửng trên miệng bầu"
     ],
+    "optionsEn": [
+      "Passing right through the soundbox",
+      "Glued on the outside of the gourd",
+      "Tied around the gourd with string",
+      "Hanging above the opening"
+    ],
     "answer": 0
   },
   {
     "id": 69,
     "q": "Phần trên cùng của cần đàn (đầu đàn) thường được uốn cong tạo hình gì?",
+    "qEn": "What shape is the top end of the neck (peghead) often carved or curved into?",
     "options": [
       "Hình quả táo hoặc quả lê",
       "Hình lưỡi liềm hoặc đầu rồng, đầu phượng…",
       "Hình chiếc lá chuối",
       "Hình ngôi sao năm cánh"
     ],
+    "optionsEn": [
+      "Apple or pear",
+      "Crescent moon, dragon head, or phoenix head…",
+      "Banana leaf",
+      "Five-pointed star"
+    ],
     "answer": 1
   },
   {
     "id": 70,
     "q": "Mặt cần đàn tính có đặc điểm gì khác so với đàn tam?",
+    "qEn": "How is the fingerboard of đàn tính different from đàn tam?",
     "options": [
       "Có nhiều phím nổi bằng kim loại",
       "Có gắn gương soi",
       "Trơn, không có phím như đàn tam",
       "Có khắc chữ Hán nổi"
     ],
+    "optionsEn": [
+      "It has metal frets",
+      "It has a small mirror",
+      "It is smooth and fretless, unlike đàn tam",
+      "It has raised Chinese characters"
+    ],
     "answer": 2
   },
   {
     "id": 71,
     "q": "Trên đầu cần đàn tính thường có bao nhiêu trục dây?",
+    "qEn": "How many tuning pegs are usually on the peghead of đàn tính?",
     "options": [
       "6 hoặc 8 trục dây",
       "10 hoặc 12 trục dây",
       "Không có trục dây",
       "2 hoặc 3 trục dây"
     ],
+    "optionsEn": [
+      "6 or 8 pegs",
+      "10 or 12 pegs",
+      "No pegs",
+      "2 or 3 pegs"
+    ],
     "answer": 3
   },
   {
     "id": 72,
     "q": "Vai trò của bầu vang trong cấu tạo đàn tính là gì?",
+    "qEn": "What is the role of the soundbox in đàn tính?",
     "options": [
       "Là bộ phận tăng âm",
       "Là bộ phận giữ nhịp chân",
       "Là bộ phận gõ chuông",
       "Là bộ phận xòe quạt"
     ],
+    "optionsEn": [
+      "Amplifying the sound",
+      "Tapping the beat with a foot",
+      "Ringing a bell",
+      "Opening a fan"
+    ],
     "answer": 0
   },
   {
     "id": 73,
     "q": "Quả bầu làm bầu vang cần được xử lý thế nào trước khi chế tác?",
+    "qEn": "How must the gourd be prepared before making a soundbox?",
     "options": [
       "Luộc chín rồi bổ đôi",
       "Phơi/làm khô và cắt ngang lấy nửa quả",
       "Ngâm nước muối 1 năm",
       "Phủ sơn dầu bên trong"
     ],
+    "optionsEn": [
+      "Boiled and split in half",
+      "Dried and cut across to take half the gourd",
+      "Soaked in salt water for a year",
+      "Painted with oil inside"
+    ],
     "answer": 1
   },
   {
     "id": 74,
     "q": "Kích cỡ bầu vang của đàn tính thay đổi phụ thuộc vào yếu tố nào?",
+    "qEn": "What does the size of the đàn tính soundbox depend on?",
     "options": [
       "Màu áo của người hát",
       "Số lượng khán giả",
       "Quả bầu lớn nhỏ",
       "Tên bản nhạc"
     ],
+    "optionsEn": [
+      "The singer's shirt color",
+      "Number of audience members",
+      "Whether the gourd is large or small",
+      "Name of the song"
+    ],
     "answer": 2
   },
   {
     "id": 75,
     "q": "Vì sao mặt đàn dùng gỗ ngô đồng xẻ mỏng khoảng 3 mm?",
+    "qEn": "Why is the ngô đồng wood soundboard cut thin (about 3 mm)?",
     "options": [
       "Vì gỗ ngô đồng rất cứng như đá",
       "Để chống thấm nước tuyệt đối",
       "Để làm nặng phần đầu đàn",
       "Để hỗ trợ độ rung và truyền âm thanh hiệu quả"
     ],
+    "optionsEn": [
+      "Because it is as hard as stone",
+      "To be completely waterproof",
+      "To make the top heavy",
+      "To help vibration and carry sound well"
+    ],
     "answer": 3
   },
   {
     "id": 76,
     "q": "Sự thay đổi vị trí 2 lỗ hoa thị từ phía sau bầu đàn ra mặt đàn nhằm mục đích gì?",
+    "qEn": "Why did the 2 rosette holes move from the back of the soundbox to the front soundboard?",
     "options": [
       "Để thoát âm trực tiếp, rõ ràng hơn từ mặt đàn",
       "Để tiết kiệm gỗ",
       "Để giấu bụi bẩn",
       "Để giảm chiều dài cần đàn"
     ],
+    "optionsEn": [
+      "To let sound come out directly and more clearly from the front",
+      "To save wood",
+      "To hide dust",
+      "To shorten the neck"
+    ],
     "answer": 0
   },
   {
     "id": 77,
     "q": "Bộ phận nào của đàn tính nâng đỡ dây đàn trên mặt đàn?",
+    "qEn": "Which part of đàn tính holds the strings up above the soundboard?",
     "options": [
       "Quả bầu nậm",
       "Ngựa đàn",
       "Chùm xóc nhạc",
       "Lỗ hoa thị"
     ],
+    "optionsEn": [
+      "Nậm gourd",
+      "Bridge (ngựa đàn)",
+      "Rattle bells",
+      "Rosette holes"
+    ],
     "answer": 1
   },
   {
     "id": 78,
     "q": "Gỗ dâu và gỗ thừng mục có ưu điểm gì khi làm cần đàn tính?",
+    "qEn": "What advantage do mulberry (dâu) and thừng mục wood have for the neck?",
     "options": [
       "Rất giòn và dễ gãy",
       "Chìm trong nước",
       "Nhẹ, thẳng và phù hợp chế tác truyền thống",
       "Có mùi tanh"
     ],
+    "optionsEn": [
+      "Very brittle and easy to break",
+      "Sinks in water",
+      "Light, straight, and good for traditional making",
+      "Smells fishy"
+    ],
     "answer": 2
   },
   {
     "id": 79,
     "q": "Hốc luồn dây ở đầu đàn tính phục vụ cho bộ phận nào?",
+    "qEn": "What are the string holes/slots at the top of the neck for?",
     "options": [
       "Chiếc chuông đồng",
       "Dải lụa trang trí",
       "Quạt giấy",
       "Các trục dây"
     ],
+    "optionsEn": [
+      "A bronze bell",
+      "A silk ribbon",
+      "A paper fan",
+      "The tuning pegs"
+    ],
     "answer": 3
   },
   {
     "id": 80,
     "q": "Khi so sánh cấu tạo bầu vang và cần đàn, điểm nối giữa chúng là gì?",
+    "qEn": "Comparing the soundbox and neck, how are they joined?",
     "options": [
       "Phần dưới cần đàn xuyên qua bầu vang",
       "Nối bằng bản lề kim loại",
       "Nối bằng ống cao su",
       "Không nối với nhau"
     ],
+    "optionsEn": [
+      "The lower neck goes through the soundbox",
+      "Joined with a metal hinge",
+      "Joined with a rubber tube",
+      "Not joined"
+    ],
     "answer": 0
   },
   {
     "id": 81,
     "q": "Đường kính 15 – 25 cm áp dụng cho bộ phận nào của đàn tính?",
+    "qEn": "Which part of đàn tính has a diameter of 15 – 25 cm?",
     "options": [
       "Chiều dài cần đàn",
       "Bầu vang",
       "Độ dày mặt đàn",
       "Đường kính vòng xóc nhạc"
     ],
+    "optionsEn": [
+      "Neck length",
+      "Gourd soundbox",
+      "Soundboard thickness",
+      "Rattle ring diameter"
+    ],
     "answer": 1
   },
   {
     "id": 82,
     "q": "Khoảng 3 mm áp dụng cho thông số nào của đàn tính?",
+    "qEn": "Which measurement is about 3 mm?",
     "options": [
       "Đường kính bầu vang",
       "Chiều dài cần đàn",
       "Độ dày mặt đàn bằng gỗ cây ngô đồng",
       "Đường kính vòng khuyên đồng"
     ],
+    "optionsEn": [
+      "Soundbox diameter",
+      "Neck length",
+      "Thickness of the ngô đồng wood soundboard",
+      "Diameter of a bronze ring"
+    ],
     "answer": 2
   },
   {
     "id": 83,
     "q": "Khoảng 9 nắm tay áp dụng cho bộ phận nào của đàn tính?",
+    "qEn": "Which part of đàn tính is about 9 fist-widths long?",
     "options": [
       "Đường kính lỗ hoa thị",
       "Số lượng trục dây",
       "Số lượng lỗ thoát âm",
       "Chiều dài cần đàn"
     ],
+    "optionsEn": [
+      "Rosette hole diameter",
+      "Number of tuning pegs",
+      "Number of sound holes",
+      "Neck length"
+    ],
     "answer": 3
   },
   {
     "id": 84,
     "q": "Nghệ thuật tạo hình đầu rồng, đầu phượng hoặc lưỡi liềm ở đỉnh cần đàn thể hiện điều gì?",
+    "qEn": "What do dragon, phoenix, or crescent shapes at the top of the neck show?",
     "options": [
       "Óc thẩm mỹ, sự khéo léo và yếu tố biểu tượng văn hóa của nghệ nhân",
       "Sự ngẫu nhiên khi cưa gỗ",
       "Quy định bắt buộc của máy móc",
       "Tính năng dùng để gõ trống"
     ],
+    "optionsEn": [
+      "The maker's beauty sense, skill, and cultural symbols",
+      "Random saw cuts",
+      "Machine rules",
+      "A drumstick feature"
+    ],
     "answer": 0
   },
   {
     "id": 85,
     "q": "Mặt cần đàn trơn không có phím đòi hỏi người chơi đàn tính phải làm gì?",
+    "qEn": "Because the fretless neck is smooth, what must a đàn tính player do?",
     "options": [
       "Bấm vào các phím kim loại",
       "Kiểm soát cao độ và ngón bấm linh hoạt bằng cảm âm, kinh nghiệm",
       "Dùng dùi gõ vào cần đàn",
       "Thổi hơi qua cần đàn"
     ],
+    "optionsEn": [
+      "Press metal frets",
+      "Control pitch and finger slides flexibly using ear and experience",
+      "Hit the neck with a stick",
+      "Blow air through the neck"
+    ],
     "answer": 1
   },
   {
     "id": 86,
     "q": "Trong mọi hình thức hát Then, cặp nhạc cụ nào luôn đi cùng nhau như \"bộ đôi linh hồn\"?",
+    "qEn": "In every form of Then singing, which two instruments always go together like a \"soul pair\"?",
     "options": [
       "Trống cái và Chũm chọe",
       "Sáo trúc và Nhị",
       "Đàn Tính và Chùm xóc nhạc",
       "Thanh la và Chiêng nhỏ"
     ],
+    "optionsEn": [
+      "Big drum and cymbals",
+      "Bamboo flute and nhị",
+      "Đàn Tính and rattle bells (Chùm xóc nhạc)",
+      "Flat gong and small gong"
+    ],
     "answer": 2
   },
   {
     "id": 87,
     "q": "Chùm xóc nhạc còn có những tên gọi phổ biến nào khác?",
+    "qEn": "What are other common names for rattle bells (Chùm xóc nhạc)?",
     "options": [
       "Trống cơm hoặc đàn đáy",
       "Kèn bầu hoặc sáo dọc",
       "Đàn tỳ bà hoặc đàn tranh",
       "Cỗ nhạc hoặc cỗ ngựa"
     ],
+    "optionsEn": [
+      "Rice drum (trống cơm) or bottom lute (đàn đáy)",
+      "Gourd oboe (kèn bầu) or vertical flute",
+      "Tỳ bà or tranh",
+      "Cỗ nhạc or cỗ ngựa"
+    ],
     "answer": 3
   },
   {
     "id": 88,
     "q": "Chùm xóc nhạc thuộc nhóm nhạc cụ nào?",
+    "qEn": "Which group of musical instruments do rattle bells belong to?",
     "options": [
       "Nhạc cụ gõ tự thân vang",
       "Nhạc cụ hơi",
       "Nhạc cụ dây kéo",
       "Nhạc cụ phím bấm"
     ],
+    "optionsEn": [
+      "Self-sounding percussion (idiophones)",
+      "Wind instruments",
+      "Bowed string instruments",
+      "Keyboard instruments"
+    ],
     "answer": 0
   },
   {
     "id": 89,
     "q": "Người Tày, Nùng gọi chùm xóc nhạc theo vùng bằng những tên nào?",
+    "qEn": "What are some local Tày and Nùng names for rattle bells?",
     "options": [
       "Đàn bầu, đàn nguyệt, đàn kìm",
       "Miạc, pây mạ, sáu mạ, sáu má rính",
       "Cồng chiêng, trống chiến",
       "Sáo mông, khèn bè"
     ],
+    "optionsEn": [
+      "Đàn bầu, đàn nguyệt, đàn kìm",
+      "Miạc, pây mạ, sáu mạ, sáu má rính",
+      "Gongs, war drums",
+      "Mông flute, panpipe"
+    ],
     "answer": 1
   },
   {
     "id": 90,
     "q": "Cấu tạo của chùm xóc nhạc gồm những gì?",
+    "qEn": "What are rattle bells made of?",
     "options": [
       "Một miếng da căng trên khung gỗ lớn",
       "Một ống tre khoét lỗ bấm",
       "Nhiều vòng khuyên bằng đồng hoặc sắt xâu thành chùm hoặc gắn lên vòng tròn/thanh gỗ nhỏ, đôi khi có thêm quả chuông đồng nhỏ",
       "Một dây kim loại căng trên hộp gỗ"
     ],
+    "optionsEn": [
+      "Skin stretched over a big wooden frame",
+      "Bamboo tube with finger holes",
+      "Many bronze or iron rings strung together or on a ring/small stick, sometimes with a small bronze bell",
+      "One metal wire on a wooden box"
+    ],
     "answer": 2
   },
   {
     "id": 91,
     "q": "Đường kính phổ biến của các vòng khuyên bằng đồng hoặc sắt trên chùm xóc nhạc là bao nhiêu?",
+    "qEn": "What is the common diameter of the bronze or iron rings on rattle bells?",
     "options": [
+      "50 – 80 mm",
+      "100 – 150 mm",
+      "2 – 5 mm",
+      "15 – 18 mm"
+    ],
+    "optionsEn": [
       "50 – 80 mm",
       "100 – 150 mm",
       "2 – 5 mm",
@@ -1003,87 +1640,143 @@
   {
     "id": 92,
     "q": "Khi ngồi hát, nghệ nhân thường sử dụng chùm xóc nhạc bằng cách nào?",
+    "qEn": "When sitting to sing, how do artists usually use rattle bells?",
     "options": [
       "Xỏ vào ngón chân cái để dậm nhịp",
       "Kẹp vào nách",
       "Đội trên đỉnh đầu",
       "Ngậm trong miệng"
     ],
+    "optionsEn": [
+      "Slip onto the big toe to tap the beat",
+      "Tuck under an arm",
+      "Wear on top of the head",
+      "Hold in the mouth"
+    ],
     "answer": 0
   },
   {
     "id": 93,
     "q": "Khi đứng múa chầu, nghệ nhân thường sử dụng chùm xóc nhạc bằng cách nào?",
+    "qEn": "When standing for ritual dance (múa chầu), how do artists usually use rattle bells?",
     "options": [
       "Đặt cố định trên sàn nhà",
       "Cầm trên tay rung/lắc",
       "Treo lên trần nhà",
       "Đá mạnh về phía trước"
     ],
+    "optionsEn": [
+      "Place fixed on the floor",
+      "Hold in the hand and shake/jingle",
+      "Hang from the ceiling",
+      "Kick forward hard"
+    ],
     "answer": 1
   },
   {
     "id": 94,
     "q": "Âm thanh \"leng keng\" của chùm xóc nhạc mô phỏng âm thanh gì?",
+    "qEn": "What sound does the \"leng keng\" jingle of rattle bells imitate?",
     "options": [
       "Tiếng thác nước đổ",
       "Tiếng sấm rền",
       "Tiếng lục lạc ngựa",
       "Tiếng gió thổi qua rừng"
     ],
+    "optionsEn": [
+      "Waterfall",
+      "Thunder",
+      "Horse bells",
+      "Wind in the forest"
+    ],
     "answer": 2
   },
   {
     "id": 95,
     "q": "Chùm xóc nhạc có vai trò gì trong diễn xướng Then?",
+    "qEn": "What is the role of rattle bells in Then performance?",
     "options": [
       "Chỉ dùng để trang trí trang phục",
       "Chỉ dùng khi kết thúc buổi lễ",
       "Thay thế hoàn toàn tiếng hát",
       "Giữ trường độ/tiết tấu, dẫn nhịp múa và tạo không khí linh thiêng"
     ],
+    "optionsEn": [
+      "Only costume decoration",
+      "Only at the end of a ceremony",
+      "Replacing singing completely",
+      "Keeping rhythm/duration, leading dance beats, and creating a sacred mood"
+    ],
     "answer": 3
   },
   {
     "id": 96,
     "q": "Vì sao chùm xóc nhạc cũng được gọi là \"cỗ ngựa\"?",
+    "qEn": "Why are rattle bells also called \"cỗ ngựa\" (horse set)?",
     "options": [
       "Vì tiếng rung leng keng gợi tiếng lục lạc ngựa trên hành trình Then",
       "Vì nó có hình con ngựa bằng đá",
       "Vì nó nặng bằng một con ngựa",
       "Vì chỉ dùng trong hội đua ngựa"
     ],
+    "optionsEn": [
+      "Because their jingling sounds like horse bells on the Then journey",
+      "Because they are shaped like a stone horse",
+      "Because they weigh as much as a horse",
+      "Because they are only used at horse races"
+    ],
     "answer": 0
   },
   {
     "id": 97,
     "q": "Bộ đôi Đàn Tính – Chùm xóc nhạc xuất hiện ở những hình thức hát Then nào?",
+    "qEn": "In which kinds of Then singing does the Đàn Tính – rattle bells pair appear?",
     "options": [
       "Chỉ ở hát Then mới",
       "Mọi hình thức hát Then (cổ và mới)",
       "Chỉ ở hát Then cổ",
       "Chỉ ở lễ hội ngoài trời"
     ],
+    "optionsEn": [
+      "Only new Then singing",
+      "All forms of Then singing (old and new)",
+      "Only old Then singing",
+      "Only outdoor festivals"
+    ],
     "answer": 1
   },
   {
     "id": 98,
     "q": "Sự kết hợp giữa giai điệu đàn Tính và tiếng xóc nhạc tạo nên hiệu quả gì?",
+    "qEn": "What effect does combining Đàn Tính melodies with rattle bells create?",
     "options": [
       "Chỉ có tiếng gõ đơn điệu",
       "Làm át tiếng hát của nghệ nhân",
       "Vừa có giai điệu mềm mại, dẫn dắt vừa có tiết tấu đều đặn, linh thiêng",
       "Khiến người nghe không phân biệt được nhịp"
     ],
+    "optionsEn": [
+      "Only dull tapping",
+      "Drowning out the singer",
+      "Both smooth, leading melodies and steady, sacred rhythm",
+      "Making it hard to hear the beat"
+    ],
     "answer": 2
   },
   {
     "id": 99,
     "q": "Trong các tên gọi vùng miền của chùm xóc nhạc, tên nào được liệt kê trong tài liệu?",
+    "qEn": "Which regional name for rattle bells is listed in the text?",
     "options": [
       "Đàn nhị",
       "Trống cái",
       "Sáo trúc",
+      "Miạc"
+    ],
+    "optionsEn": [
+      "Đàn nhị",
+      "Big drum",
+      "Bamboo flute",
       "Miạc"
     ],
     "answer": 3
@@ -1091,249 +1784,410 @@
   {
     "id": 100,
     "q": "Ngoài vòng khuyên đồng hoặc sắt, chùm xóc nhạc đôi khi có thêm chi tiết nào?",
+    "qEn": "Besides bronze or iron rings, what else may rattle bells have?",
     "options": [
       "Các quả chuông đồng nhỏ",
       "Các dây đàn tơ tằm",
       "Các mảnh gương thủy tinh",
       "Các lông chim công"
     ],
+    "optionsEn": [
+      "Small bronze bells",
+      "Silk lute strings",
+      "Pieces of glass mirror",
+      "Peacock feathers"
+    ],
     "answer": 0
   },
   {
     "id": 101,
     "q": "Khi dậm nhịp bằng ngón chân cái lúc ngồi hát, bộ phận nào của chùm xóc nhạc được dùng?",
+    "qEn": "When tapping the beat with the big toe while sitting and singing, which part is used?",
     "options": [
       "Chiếc dùi gỗ",
       "Vòng xỏ ngón chân cái nối với chùm khuyên/nhạc",
       "Chiếc quạt giấy",
       "Chiếc nhị"
     ],
+    "optionsEn": [
+      "Wooden stick",
+      "The big-toe loop attached to the rings/bells",
+      "Paper fan",
+      "Nhị fiddle"
+    ],
     "answer": 1
   },
   {
     "id": 102,
     "q": "Trong múa chầu, việc rung/lắc chùm xóc nhạc trên tay phối hợp với yếu tố nào?",
+    "qEn": "In múa chầu dance, shaking rattle bells in hand matches with what?",
     "options": [
       "Việc thổi kèn đồng",
       "Việc đánh trống cái",
       "Động tác hình thể, bước chân và nhịp điệu của bài Then",
       "Việc gảy đàn tranh"
     ],
+    "optionsEn": [
+      "Blowing a brass horn",
+      "Hitting a big drum",
+      "Body moves, footsteps, and the rhythm of the Then song",
+      "Plucking đàn tranh"
+    ],
     "answer": 2
   },
   {
     "id": 103,
     "q": "Đặc điểm nổi bật của âm thanh chùm xóc nhạc là gì?",
+    "qEn": "What is a key feature of the rattle bells' sound?",
     "options": [
       "Trầm nặng, ù tai, kéo dài hàng phút",
       "Nhẹ như tiếng thở",
       "Khô khốc như tiếng gõ gỗ",
       "Leng keng, giòn, giữ trường độ và gợi không khí linh thiêng"
     ],
+    "optionsEn": [
+      "Heavy, booming, lasting minutes",
+      "Soft like breathing",
+      "Dry like knocking wood",
+      "Crisp jingling (leng keng) that keeps rhythm and feels sacred"
+    ],
     "answer": 3
   },
   {
     "id": 104,
     "q": "Trong bảng tóm tắt phân loại, Chùm xóc nhạc giữ vai trò gì?",
+    "qEn": "In the summary table, what role do rattle bells have?",
     "options": [
       "Đệm nhịp cốt lõi",
       "Nhạc cụ hơi phụ trợ",
       "Nhạc cụ dây chính",
       "Đạo cụ múa hình thể"
     ],
+    "optionsEn": [
+      "Core rhythmic accompaniment",
+      "Supporting wind instrument",
+      "Main string instrument",
+      "Body dance prop"
+    ],
     "answer": 0
   },
   {
     "id": 105,
     "q": "Nếu thiếu chùm xóc nhạc trong hát Then truyền thống thì điều gì bị ảnh hưởng trực tiếp?",
+    "qEn": "If rattle bells are missing in traditional Then singing, what is directly affected?",
     "options": [
       "Màu sắc trang phục",
       "Tiết tấu/trường độ đệm nhịp cốt lõi và sắc thái linh thiêng của cặp nhạc cụ chủ đạo",
       "Tên gọi của bài hát",
       "Độ cao của bầu trời"
     ],
+    "optionsEn": [
+      "Costume colors",
+      "Core rhythm/beat keeping and the sacred feel of the main instrument pair",
+      "Song titles",
+      "Height of the sky"
+    ],
     "answer": 1
   },
   {
     "id": 106,
     "q": "Tên gọi \"pây mạ\" hoặc \"sáu mạ\" thuộc nhóm nhạc cụ nào?",
+    "qEn": "Which instrument is called \"pây mạ\" or \"sáu mạ\"?",
     "options": [
       "Trống mặt da",
       "Chũm chọe",
       "Chùm xóc nhạc",
       "Sáo trúc"
     ],
+    "optionsEn": [
+      "Skin drum",
+      "Cymbals",
+      "Rattle bells (Chùm xóc nhạc)",
+      "Bamboo flute"
+    ],
     "answer": 2
   },
   {
     "id": 107,
     "q": "Tên gọi \"sáu má rính\" dùng để chỉ nhạc cụ nào?",
+    "qEn": "Which instrument is called \"sáu má rính\"?",
     "options": [
       "Đàn tính",
       "Thanh la",
       "Quạt giấy",
       "Chùm xóc nhạc"
     ],
+    "optionsEn": [
+      "Đàn tính",
+      "Flat gong",
+      "Paper fan",
+      "Rattle bells (Chùm xóc nhạc)"
+    ],
     "answer": 3
   },
   {
     "id": 108,
     "q": "Chất liệu phổ biến làm vòng khuyên của chùm xóc nhạc là gì?",
+    "qEn": "What materials commonly make the rings of rattle bells?",
     "options": [
       "Đồng hoặc sắt",
       "Gỗ hoặc tre",
       "Đất sét hoặc sứ",
       "Cao su hoặc nhựa"
     ],
+    "optionsEn": [
+      "Bronze or iron",
+      "Wood or bamboo",
+      "Clay or porcelain",
+      "Rubber or plastic"
+    ],
     "answer": 0
   },
   {
     "id": 109,
     "q": "Kích thước 15 – 18 mm trong phần chùm xóc nhạc nói về thông số nào?",
+    "qEn": "In the rattle bells section, what does 15 – 18 mm measure?",
     "options": [
       "Độ dày thanh gỗ làm đàn",
       "Đường kính các vòng khuyên bằng đồng hoặc sắt",
       "Chiều cao của trống cái",
       "Chiều dài chiếc quạt"
     ],
+    "optionsEn": [
+      "Thickness of a wooden bar",
+      "Diameter of the bronze or iron rings",
+      "Height of a big drum",
+      "Length of a fan"
+    ],
     "answer": 1
   },
   {
     "id": 110,
     "q": "Trong cả hát Then cổ và hát Then mới, bộ đôi nhạc cụ bắt buộc luôn là gì?",
+    "qEn": "In both old and new Then singing, what is always the required pair of instruments?",
     "options": [
       "Trống và Chiêng",
       "Sáo và Nhị",
       "Đàn Tính và Chùm xóc nhạc",
       "Quạt và Kiếm"
     ],
+    "optionsEn": [
+      "Drum and gong",
+      "Flute and nhị",
+      "Đàn Tính and rattle bells",
+      "Fan and sword"
+    ],
     "answer": 2
   },
   {
     "id": 111,
     "q": "Tiếng nhạc ngựa mô phỏng bởi chùm xóc nhạc gắn liền với hình tượng nào của Then?",
+    "qEn": "The horse-bell sound of rattle bells connects to which Then image?",
     "options": [
       "Cảnh cày ruộng mùa xuân",
       "Cảnh dệt vải bên khung cửi",
       "Cảnh đánh cá trên sông",
       "Hành trình di chuyển, đi lại của đoàn Then/ngựa thần"
     ],
+    "optionsEn": [
+      "Plowing fields in spring",
+      "Weaving by a loom",
+      "Fishing on a river",
+      "Travel and movement of the Then group / magic horse"
+    ],
     "answer": 3
   },
   {
     "id": 112,
     "q": "Khi ngồi hát Then, tư thế đặt chùm xóc nhạc ở chân giúp người hát làm gì?",
+    "qEn": "When sitting to sing Then, putting rattle bells on the foot helps the singer do what?",
     "options": [
       "Vừa hát và gảy đàn vừa giữ nhịp đều đặn bằng chân",
       "Vừa nằm nghỉ vừa hát",
       "Vừa đi bộ vừa gõ trống",
       "Vừa thổi sáo vừa múa"
     ],
+    "optionsEn": [
+      "Sing, pluck the lute, and keep a steady foot beat at the same time",
+      "Lie down and sing",
+      "Walk around and beat a drum",
+      "Play a flute and dance"
+    ],
     "answer": 0
   },
   {
     "id": 113,
     "q": "Khi đứng múa chầu, chuyển động tay cầm chùm xóc nhạc có tác dụng gì?",
+    "qEn": "When standing for múa chầu, moving the hand holding rattle bells does what?",
     "options": [
       "Che mặt người múa",
       "Tạo âm thanh nhịp nhàng ăn khớp với động tác múa và giữ không khí linh thiêng",
       "Làm quạt mát cho khán giả",
       "Thay thế lời ca"
     ],
+    "optionsEn": [
+      "Covers the dancer's face",
+      "Makes rhythmic sounds matching dance moves and keeps a sacred mood",
+      "Fans the audience",
+      "Replaces song lyrics"
+    ],
     "answer": 1
   },
   {
     "id": 114,
     "q": "Chùm xóc nhạc được phân loại là \"nhạc cụ gõ tự thân vang\" vì sao?",
+    "qEn": "Why are rattle bells called a \"self-sounding percussion instrument\"?",
     "options": [
       "Vì nó có gắn pin bên trong",
       "Vì nó dùng hơi thở để thổi",
       "Vì các vòng khuyên/chuông va vào nhau tự phát ra âm thanh khi rung, lắc hoặc dậm nhịp",
       "Vì nó có dây đàn căng sẵn"
     ],
+    "optionsEn": [
+      "They have a battery inside",
+      "They are blown with breath",
+      "The rings/bells hit each other and make sound when shaken or tapped",
+      "They have stretched strings"
+    ],
     "answer": 2
   },
   {
     "id": 115,
     "q": "Trong bảng phân loại theo không gian diễn xướng, không gian sử dụng của Chùm xóc nhạc là gì?",
+    "qEn": "In the performance-space table, when are rattle bells used?",
     "options": [
       "Chỉ lễ hội Lồng Tồng",
       "Chỉ sân khấu văn nghệ",
       "Chỉ nghi lễ cấp sắc",
       "Mọi hình thức (Cổ & Mới)"
     ],
+    "optionsEn": [
+      "Only at Lồng Tồng festival",
+      "Only on cultural stages",
+      "Only at Cấp sắc rituals",
+      "All forms (Old & New)"
+    ],
     "answer": 3
   },
   {
     "id": 116,
     "q": "Nhóm nhạc cụ lễ nghi và bộ gõ truyền thống thường được bổ sung trong trường hợp nào?",
+    "qEn": "When are ritual instruments and traditional percussion usually added?",
     "options": [
       "Khi thực hành các nghi lễ lớn (Cấp sắc, Lẩu Then, Cầu an, Giải hạn, Lễ hội Lồng Tồng)",
       "Khi hát ru con trong nhà",
       "Khi tập luyện một mình",
       "Khi đi chợ phiên"
     ],
+    "optionsEn": [
+      "During big rituals (Cấp sắc, Lẩu Then, Cầu an, Giải hạn, Lồng Tồng festival)",
+      "Singing a lullaby at home",
+      "Practicing alone",
+      "Going to a market"
+    ],
     "answer": 0
   },
   {
     "id": 117,
     "q": "Trong các nghi lễ lớn, việc bổ sung bộ gõ truyền thống nhằm mục đích gì?",
+    "qEn": "In big rituals, why is traditional percussion added?",
     "options": [
       "Giảm bớt âm lượng buổi lễ",
       "Tạo uy lực tâm linh và sự rộn ràng",
       "Làm cho buổi lễ ngắn lại",
       "Thay thế hoàn toàn đàn Tính"
     ],
+    "optionsEn": [
+      "To lower the volume",
+      "To create spiritual power and lively energy",
+      "To shorten the ceremony",
+      "To replace Đàn Tính completely"
+    ],
     "answer": 1
   },
   {
     "id": 118,
     "q": "Trống (trống cái / trống mặt da) dùng để làm gì trong nghi lễ Then cổ?",
+    "qEn": "How is a drum (big drum / skin drum) used in old Then rituals?",
     "options": [
       "Chỉ dùng để kê làm ghế ngồi",
       "Chỉ dùng để đựng lễ vật",
       "Báo hiệu mở đầu nghi lễ, giữ nhịp lớn trong các đoạn cao trào (vượt ải, qua sông, lễ ngoài trời)",
       "Chỉ dùng khi không có người hát"
     ],
+    "optionsEn": [
+      "Only as a seat",
+      "Only to hold offerings",
+      "Announcing the start and keeping strong beats in big moments (crossing passes/rivers, outdoor rites)",
+      "Only when nobody sings"
+    ],
     "answer": 2
   },
   {
     "id": 119,
     "q": "Trong hành trình Then, các đoạn như \"vượt ải, qua sông\" hoặc \"làm lễ ngoài trời\" thường dùng nhạc cụ nào giữ nhịp lớn?",
+    "qEn": "In the Then journey, which instrument keeps strong beats during \"crossing passes or rivers\" or \"outdoor rites\"?",
     "options": [
       "Sáo trúc",
       "Nhị (đàn cò)",
       "Quạt giấy",
       "Trống (trống cái / trống mặt da)"
     ],
+    "optionsEn": [
+      "Bamboo flute",
+      "Nhị fiddle",
+      "Paper fan",
+      "Drum (big drum / skin drum)"
+    ],
     "answer": 3
   },
   {
     "id": 120,
     "q": "Chũm chọe (não bạt) có cấu tạo và cách tạo âm thanh như thế nào?",
+    "qEn": "What are cymbals (chũm chọe / não bạt) made of, and how do they make sound?",
     "options": [
       "Cặp đĩa đồng va vào nhau tạo âm thanh vang dội",
       "Hai thanh tre gõ vào nhau",
       "Một ống đồng thổi bằng hơi",
       "Một sợi dây kéo bằng vĩ"
     ],
+    "optionsEn": [
+      "A pair of bronze discs hit together to make a loud sound",
+      "Two bamboo sticks knocked together",
+      "A bronze tube blown by mouth",
+      "A string played with a bow"
+    ],
     "answer": 0
   },
   {
     "id": 121,
     "q": "Chũm chọe (não bạt) thường đi kèm với trống trong hoạt động nào?",
+    "qEn": "When do cymbals (chũm chọe / não bạt) usually go with a drum?",
     "options": [
       "Buổi trò chuyện thân mật trong bếp",
       "Nghi lễ rước lễ vật hoặc Lễ hội Lồng Tồng để khuấy động không khí cộng đồng",
       "Buổi học chữ buổi tối",
       "Lễ tang yên tĩnh"
     ],
+    "optionsEn": [
+      "Friendly kitchen chat",
+      "Offering processions or the Lồng Tồng festival to liven up the crowd",
+      "Evening reading class",
+      "Quiet funeral"
+    ],
     "answer": 1
   },
   {
     "id": 122,
     "q": "Thầy Then/bà Then đôi khi cầm riêng chiếc chuông đồng nhỏ gọi là gì?",
+    "qEn": "What is the small hand-held bronze bell sometimes carried by a Then master/priest called?",
     "options": [
+      "Não bạt",
+      "Sáu má rính",
+      "Linh đương",
+      "Đàn cò"
+    ],
+    "optionsEn": [
       "Não bạt",
       "Sáu má rính",
       "Linh đương",
@@ -1344,194 +2198,320 @@
   {
     "id": 123,
     "q": "Chiếc chuông đồng nhỏ (linh đương) được thầy Then/bà Then rung lên nhằm mục đích gì?",
+    "qEn": "Why does the Then master/priest ring the small bronze bell (linh đương)?",
     "options": [
       "Gọi người ăn cơm trưa",
       "Báo hiệu trời sắp mưa",
       "Đếm số lượng khách mời",
       "\"Triệu thỉnh\" thần linh hoặc báo hiệu chuyển sang một chương/đoạn mới trong hành trình Then"
     ],
+    "optionsEn": [
+      "Calling people for lunch",
+      "Warning of rain",
+      "Counting guests",
+      "Inviting spirits or signaling a new chapter/part in the Then journey"
+    ],
     "answer": 3
   },
   {
     "id": 124,
     "q": "Nhạc cụ nào có thể xuất hiện ở một số nhánh Then Nùng hoặc Then Thái để tăng phần trang trọng khi hành lễ?",
+    "qEn": "Which instrument may appear in some Nùng or Thái Then branches to add solemnity during rites?",
     "options": [
       "Thanh la / Chiêng nhỏ (tùy vùng)",
       "Đàn guitar",
       "Kèn harmonica",
       "Trống bongo"
     ],
+    "optionsEn": [
+      "Flat gong / small gong (depending on area)",
+      "Guitar",
+      "Harmonica",
+      "Bongo drum"
+    ],
     "answer": 0
   },
   {
     "id": 125,
     "q": "Khi hát Then bước ra khỏi không gian tín ngưỡng để thành nghệ thuật biểu diễn văn nghệ hoặc kết hợp múa chầu, người ta dùng thêm nhóm nào?",
+    "qEn": "When Then moves beyond belief rituals into stage shows or múa chầu dance, what extra group is used?",
     "options": [
       "Chỉ dùng trống trận",
       "Nhóm đạo cụ tạo âm & nhạc cụ phụ trợ",
       "Chỉ dùng cồng chiêng lớn",
       "Không dùng thêm gì"
     ],
+    "optionsEn": [
+      "Only war drums",
+      "Sound-making props & supporting instruments",
+      "Only big gongs",
+      "Nothing else"
+    ],
     "answer": 1
   },
   {
     "id": 126,
     "q": "Quạt giấy (quạt múa chầu) khi nghệ nhân xòe mạnh, gập hoặc vỗ theo nhịp sẽ tạo ra âm thanh như thế nào?",
+    "qEn": "When an artist snaps open, folds, or taps a paper fan (múa chầu fan) to the beat, what sound does it make?",
     "options": [
       "Âm thanh vang dội như sấm",
       "Tiếng ngân dài như dây đàn",
       "Âm thanh \"phành phạch\" rất dứt khoát",
       "Tiếng leng keng như chuông đồng"
     ],
+    "optionsEn": [
+      "Loud like thunder",
+      "Long like a lute string",
+      "Crisp \"phành phạch\" sounds",
+      "Jingling like a bronze bell"
+    ],
     "answer": 2
   },
   {
     "id": 127,
     "q": "Trong biểu diễn và múa Then, quạt giấy đóng vai trò âm thanh phụ trợ cho nhạc cụ nào?",
+    "qEn": "In Then shows and dance, whose sound does the paper fan support?",
     "options": [
       "Tiếng trống cái",
       "Tiếng thanh la",
       "Tiếng chũm chọe",
       "Tiếng xóc nhạc"
     ],
+    "optionsEn": [
+      "Big drum",
+      "Flat gong",
+      "Cymbals",
+      "Rattle bells (xóc nhạc)"
+    ],
     "answer": 3
   },
   {
     "id": 128,
     "q": "Sáo trúc và nhị (đàn cò) thường xuất hiện trong hoàn cảnh nào của hát Then?",
+    "qEn": "Where do bamboo flutes (sáo trúc) and nhị fiddles usually appear in Then?",
     "options": [
       "Các dàn nhạc dân tộc phối khí lại cho tiết mục hát Then sân khấu hóa hiện đại",
       "Nghi lễ cúng bái bí mật trong rừng sâu",
       "Hát Then nguyên bản cổ xưa",
       "Nghi lễ chôn cất tổ tiên"
     ],
+    "optionsEn": [
+      "Folk ensembles arranged for modern staged Then performances",
+      "Secret forest rites",
+      "Ancient original Then singing",
+      "Ancestor burials"
+    ],
     "answer": 0
   },
   {
     "id": 129,
     "q": "Việc đưa sáo trúc, nhị, trống dân tộc vào hòa tấu cùng đàn Tính trên sân khấu hiện đại nhằm mục đích gì?",
+    "qEn": "Why are bamboo flutes, nhị, and traditional drums added to play with Đàn Tính on modern stages?",
     "options": [
       "Làm mất đi tiếng đàn Tính",
       "Làm dày bè trầm và bè cao",
       "Làm giảm tính nghệ thuật",
       "Biến hát Then thành cải lương"
     ],
+    "optionsEn": [
+      "To drown out Đàn Tính",
+      "To make low and high harmony parts fuller",
+      "To lower artistic quality",
+      "To turn Then into cải lương"
+    ],
     "answer": 1
   },
   {
     "id": 130,
     "q": "Sáo trúc và nhị (đàn cò) có xuất hiện trong hát Then nguyên bản không?",
+    "qEn": "Do bamboo flutes and nhị fiddles appear in original Then singing?",
     "options": [
       "Luôn có trong mọi bài Then cổ",
       "Là nhạc cụ chính thay thế đàn Tính",
       "Không có trong hát Then nguyên bản",
       "Chỉ dùng trong lễ cấp sắc"
     ],
+    "optionsEn": [
+      "Always in every old Then song",
+      "Main instruments replacing Đàn Tính",
+      "Not in original Then singing",
+      "Only in Cấp sắc rituals"
+    ],
     "answer": 2
   },
   {
     "id": 131,
     "q": "Theo bảng phân loại, nhóm Nghi lễ / Lễ hội gồm những nhạc cụ nào?",
+    "qEn": "According to the classification table, which instruments belong to the Ritual / Festival group?",
     "options": [
       "Đàn Tính, Chùm xóc nhạc",
       "Quạt múa, Sáo, Nhị",
       "Đàn bầu, Đàn tranh",
       "Trống, Chũm chọe, Chuông"
     ],
+    "optionsEn": [
+      "Đàn Tính, rattle bells",
+      "Dance fan, flute, nhị",
+      "Đàn bầu, đàn tranh",
+      "Drum, cymbals, bell"
+    ],
     "answer": 3
   },
   {
     "id": 132,
     "q": "Vai trò chính của nhóm Trống, Chũm chọe, Chuông trong bảng phân loại là gì?",
+    "qEn": "What is the main role of the Drum, Cymbals, Bell group in the table?",
     "options": [
       "Tạo không khí trang nghiêm, báo hiệu nghi thức, khuấy động hội",
       "Dẫn giai điệu chính thay đàn Tính",
       "Chỉ dùng làm quạt mát",
       "Đệm nhịp bằng chân"
     ],
+    "optionsEn": [
+      "Creating solemnity, signaling rites, and energizing festivals",
+      "Leading the main melody instead of Đàn Tính",
+      "Cooling with air",
+      "Foot rhythm"
+    ],
     "answer": 0
   },
   {
     "id": 133,
     "q": "Không gian sử dụng của nhóm Trống, Chũm chọe, Chuông là gì?",
+    "qEn": "Where is the Drum, Cymbals, Bell group used?",
     "options": [
       "Chỉ sân khấu ca nhạc hiện đại",
       "Nghi lễ Then cổ, Lễ hội Lồng Tồng",
       "Chỉ phòng thu âm",
       "Chỉ lớp học nhạc"
     ],
+    "optionsEn": [
+      "Only modern pop stages",
+      "Old Then rituals, Lồng Tồng festival",
+      "Only recording studios",
+      "Only music classes"
+    ],
     "answer": 1
   },
   {
     "id": 134,
     "q": "Theo bảng phân loại, nhóm Biểu diễn / Phụ trợ gồm những yếu tố nào?",
+    "qEn": "According to the table, what is in the Performance / Supporting group?",
     "options": [
       "Trống cái, Não bạt, Linh đương",
       "Tính tẩu, Sáu mạ",
       "Quạt múa, Sáo, Nhị",
       "Kiếm, Nhang, Nến"
     ],
+    "optionsEn": [
+      "Big drum, não bạt, linh đương",
+      "Tính tẩu, sáu mạ",
+      "Dance fan, flute, nhị",
+      "Sword, incense, candles"
+    ],
     "answer": 2
   },
   {
     "id": 135,
     "q": "Vai trò chính của nhóm Quạt múa, Sáo, Nhị trong bảng phân loại là gì?",
+    "qEn": "What is the main role of the Dance fan, Flute, Nhị group in the table?",
     "options": [
       "Triệu thỉnh thần linh trong lễ cổ",
       "Giữ nhịp đoàn quân vượt ải",
       "Thay thế người hát",
       "Tạo điểm nhấn hình thể, âm thanh phụ họa, làm dày hòa âm"
     ],
+    "optionsEn": [
+      "Inviting spirits in old rites",
+      "Keeping marching beats",
+      "Replacing the singer",
+      "Adding visual highlights, sound accents, and fuller harmony"
+    ],
     "answer": 3
   },
   {
     "id": 136,
     "q": "Không gian sử dụng của nhóm Quạt múa, Sáo, Nhị là gì?",
+    "qEn": "Where is the Dance fan, Flute, Nhị group used?",
     "options": [
       "Sân khấu văn nghệ, hòa tấu hiện đại",
       "Nghi lễ giải hạn cổ truyền",
       "Nghi lễ cấp sắc nghiêm ngặt",
       "Bàn thờ tổ tiên"
     ],
+    "optionsEn": [
+      "Cultural stages, modern ensemble arrangements",
+      "Traditional bad-luck clearing rites",
+      "Strict Cấp sắc rites",
+      "Ancestor altars"
+    ],
     "answer": 0
   },
   {
     "id": 137,
     "q": "Nghi lễ nào sau đây được liệt kê trong nhóm nghi lễ lớn của Then?",
+    "qEn": "Which ceremony is listed among big Then rituals?",
     "options": [
       "Lễ mừng thọ 60 tuổi",
       "Lễ Cấp sắc, Lẩu Then, Cầu an, Giải hạn",
       "Lễ khánh thành trường học",
       "Lễ khai giảng năm học mới"
     ],
+    "optionsEn": [
+      "60th birthday party",
+      "Cấp sắc, Lẩu Then, Cầu an, Giải hạn",
+      "School opening ceremony",
+      "New school year ceremony"
+    ],
     "answer": 1
   },
   {
     "id": 138,
     "q": "Lễ hội Lồng Tồng gắn liền với không gian hoạt động nào?",
+    "qEn": "What is the Lồng Tồng festival?",
     "options": [
       "Lễ hội đua thuyền trên biển",
       "Lễ hội hóa trang phương Tây",
       "Lễ hội cộng đồng có thể dùng trống, chũm chọe để khuấy động không khí",
       "Lễ hội ẩm thực hiện đại"
     ],
+    "optionsEn": [
+      "Sea boat race",
+      "Western costume party",
+      "A community festival that can use drums and cymbals to liven up the mood",
+      "Modern food festival"
+    ],
     "answer": 2
   },
   {
     "id": 139,
     "q": "Khi chuyển sang \"hát Then đặt lời mới\", không gian diễn xướng thay đổi thế nào?",
+    "qEn": "When moving to \"new-lyric Then singing\", how does the performance space change?",
     "options": [
       "Trở thành nghi lễ cúng bái bắt buộc",
       "Chỉ diễn ra trong im lặng",
       "Không còn dùng lời ca",
       "Bước ra khỏi không gian tín ngưỡng để trở thành nghệ thuật biểu diễn văn nghệ"
     ],
+    "optionsEn": [
+      "Becomes a required prayer rite",
+      "Happens in silence",
+      "Has no lyrics",
+      "Steps out of belief space to become stage/cultural performance art"
+    ],
     "answer": 3
   },
   {
     "id": 140,
     "q": "Đâu là tên gọi khác của chũm chọe trong tài liệu?",
+    "qEn": "Which is another name for cymbals (chũm chọe) in the text?",
     "options": [
+      "Não bạt",
+      "Linh đương",
+      "Miạc",
+      "Pây mạ"
+    ],
+    "optionsEn": [
       "Não bạt",
       "Linh đương",
       "Miạc",
@@ -1542,7 +2522,14 @@
   {
     "id": 141,
     "q": "Đâu là tên gọi của chiếc chuông đồng nhỏ cầm tay của thầy/bà Then?",
+    "qEn": "What is the small hand-held bronze bell of a Then master/priest called?",
     "options": [
+      "Não bạt",
+      "Linh đương",
+      "Tính tẩu",
+      "Sáu mạ"
+    ],
+    "optionsEn": [
       "Não bạt",
       "Linh đương",
       "Tính tẩu",
@@ -1553,10 +2540,17 @@
   {
     "id": 142,
     "q": "Nhạc cụ nào thường vang lên ở những đoạn cao trào của đoàn quân Then?",
+    "qEn": "Which instrument often rings out during high-energy parts of the Then journey?",
     "options": [
       "Quạt giấy",
       "Sáo trúc",
       "Trống (trống cái / trống mặt da)",
+      "Nhị"
+    ],
+    "optionsEn": [
+      "Paper fan",
+      "Bamboo flute",
+      "Drum (big drum / skin drum)",
       "Nhị"
     ],
     "answer": 2
@@ -1564,40 +2558,68 @@
   {
     "id": 143,
     "q": "Khi cần báo hiệu chuyển sang một chương hoặc đoạn mới trong hành trình Then, thầy/bà Then có thể làm gì?",
+    "qEn": "To signal moving to a new part or stage in the Then journey, what can the Then master/priest do?",
     "options": [
       "Xòe quạt giấy mạnh",
       "Gảy 12 dây đàn",
       "Thổi sáo trúc",
       "Rung chiếc chuông đồng nhỏ (linh đương)"
     ],
+    "optionsEn": [
+      "Snap open a paper fan",
+      "Pluck 12 strings",
+      "Play a bamboo flute",
+      "Ring the small bronze bell (linh đương)"
+    ],
     "answer": 3
   },
   {
     "id": 144,
     "q": "Trong các nhạc cụ/đạo cụ sau, yếu tố nào vốn là đạo cụ múa nhưng tạo thêm âm thanh gõ?",
+    "qEn": "Among these items, which is a dance prop that also makes percussion sounds?",
     "options": [
       "Quạt giấy (quạt múa chầu)",
       "Trống cái",
       "Chũm chọe",
       "Thanh la"
     ],
+    "optionsEn": [
+      "Paper fan (múa chầu fan)",
+      "Big drum",
+      "Cymbals",
+      "Flat gong"
+    ],
     "answer": 0
   },
   {
     "id": 145,
     "q": "Âm thanh \"phành phạch\" xuất hiện khi nào?",
+    "qEn": "When does the \"phành phạch\" sound happen?",
     "options": [
       "Khi đánh chũm chọe",
       "Khi nghệ nhân xòe mạnh, gập hoặc vỗ quạt múa chầu theo nhịp",
       "Khi rung chuông linh đương",
       "Khi gảy đàn tính"
     ],
+    "optionsEn": [
+      "Hitting cymbals",
+      "Snapping open, folding, or tapping a múa chầu fan to the beat",
+      "Ringing a linh đương bell",
+      "Plucking đàn tính"
+    ],
     "answer": 1
   },
   {
     "id": 146,
     "q": "Nhạc cụ kéo dây nào được nhắc đến trong dàn nhạc phối khí hiện đại cho hát Then?",
+    "qEn": "Which bowed string instrument is named for modern Then arrangements?",
     "options": [
+      "Đàn bầu",
+      "Đàn nguyệt",
+      "Nhị (đàn cò)",
+      "Đàn tỳ bà"
+    ],
+    "optionsEn": [
       "Đàn bầu",
       "Đàn nguyệt",
       "Nhị (đàn cò)",
@@ -1608,87 +2630,143 @@
   {
     "id": 147,
     "q": "Nhạc cụ thổi hơi nào được nhắc đến trong hòa tấu sân khấu hóa hát Then hiện đại?",
+    "qEn": "Which wind instrument is named in modern staged Then ensembles?",
     "options": [
       "Kèn clarinet",
       "Kèn trumpet",
       "Sáo recorder",
       "Sáo trúc"
     ],
+    "optionsEn": [
+      "Clarinet",
+      "Trumpet",
+      "Recorder",
+      "Bamboo flute (sáo trúc)"
+    ],
     "answer": 3
   },
   {
     "id": 148,
     "q": "Thanh la / Chiêng nhỏ có tính chất sử dụng như thế nào theo tài liệu?",
+    "qEn": "How are flat gongs / small gongs used according to the text?",
     "options": [
       "Xuất hiện tùy vùng ở một số nhánh Then Nùng hoặc Then Thái để tăng phần trang trọng khi hành lễ",
       "Bắt buộc có trong mọi bài Then",
       "Chỉ dùng khi biểu diễn văn nghệ thiếu nhi",
       "Dùng thay cho chùm xóc nhạc"
     ],
+    "optionsEn": [
+      "Appearing by area in some Nùng or Thái Then branches to add solemnity during rites",
+      "Required in every Then song",
+      "Only for children's shows",
+      "Replacing rattle bells"
+    ],
     "answer": 0
   },
   {
     "id": 149,
     "q": "Khi rước lễ vật trong nghi lễ lớn, cặp nhạc cụ gõ nào thường đi cùng nhau?",
+    "qEn": "During offering processions in big rituals, which percussion pair often goes together?",
     "options": [
       "Sáo trúc và Nhị",
       "Trống và Chũm chọe (não bạt)",
       "Quạt giấy và Đàn cò",
       "Đàn tính và Sáo"
     ],
+    "optionsEn": [
+      "Flute and nhị",
+      "Drum and cymbals (não bạt)",
+      "Fan and đàn cò",
+      "Đàn tính and flute"
+    ],
     "answer": 1
   },
   {
     "id": 150,
     "q": "Sự phân chia nhạc cụ theo không gian diễn xướng cho thấy điều gì về nghệ thuật Then?",
+    "qEn": "What does grouping instruments by performance space show about Then art?",
     "options": [
       "Sự cứng nhắc, không bao giờ thay đổi",
       "Chỉ phù hợp với một hoàn cảnh duy nhất",
       "Tính linh hoạt, thích ứng cao giữa nghi lễ tâm linh truyền thống và biểu diễn nghệ thuật hiện đại",
       "Không có sự gắn kết với đời sống cộng đồng"
     ],
+    "optionsEn": [
+      "Rigid and never changing",
+      "Fits only one situation",
+      "Flexible and adaptable between traditional spiritual rites and modern shows",
+      "No link to community life"
+    ],
     "answer": 2
   },
   {
     "id": 151,
     "q": "Trong nghi lễ cầu an hoặc giải hạn, dàn nhạc lễ nghi đóng góp gì?",
+    "qEn": "In peace-praying (cầu an) or bad-luck-clearing (giải hạn) rites, what does the ritual band add?",
     "options": [
       "Làm trò hề giải trí",
       "Thay thế lời khấn của thầy Then",
       "Làm giảm sự tập trung",
       "Tăng tính trang nghiêm, uy lực tâm linh và nhịp điệu nghi thức"
     ],
+    "optionsEn": [
+      "Clown jokes",
+      "Replacing the Then master's prayers",
+      "Less focus",
+      "Solemnity, spiritual strength, and ritual rhythm"
+    ],
     "answer": 3
   },
   {
     "id": 152,
     "q": "Việc phối khí hiện đại với sáo, nhị, trống dân tộc nhằm mục đích gì?",
+    "qEn": "Why add flutes, nhị, and traditional drums in modern arrangements?",
     "options": [
       "Làm dày bè trầm và bè cao cho phần hòa tấu đàn Tính",
       "Xóa bỏ nét truyền thống của đàn Tính",
       "Giảm số lượng nhạc công",
       "Rút ngắn thời gian biểu diễn xuống dưới 1 phút"
     ],
+    "optionsEn": [
+      "To enrich low and high harmonies for Đàn Tính ensemble playing",
+      "To erase Đàn Tính tradition",
+      "To cut the number of players",
+      "To make songs under one minute"
+    ],
     "answer": 0
   },
   {
     "id": 153,
     "q": "Trong các nhạc cụ sau, nhạc cụ nào KHÔNG thuộc nhóm \"bộ đôi linh hồn\" bắt buộc?",
+    "qEn": "Which instrument is NOT part of the required \"soul pair\"?",
     "options": [
       "Đàn Tính",
       "Trống cái",
       "Chùm xóc nhạc",
       "Cả A và C đều thuộc nhóm bắt buộc"
     ],
+    "optionsEn": [
+      "Đàn Tính",
+      "Big drum",
+      "Rattle bells",
+      "Both A and C are in the required pair"
+    ],
     "answer": 1
   },
   {
     "id": 154,
     "q": "Nhạc cụ nào dùng để \"triệu thỉnh\" thần linh trong hành trình Then?",
+    "qEn": "Which instrument is used to \"invite\" spirits in the Then journey?",
     "options": [
       "Quạt múa",
       "Sáo trúc",
       "Chuông đồng nhỏ (linh đương)",
+      "Nhị"
+    ],
+    "optionsEn": [
+      "Dance fan",
+      "Bamboo flute",
+      "Small bronze bell (linh đương)",
       "Nhị"
     ],
     "answer": 2
@@ -1696,216 +2774,356 @@
   {
     "id": 155,
     "q": "Trong múa chầu, động tác múa kết hợp với quạt và xóc nhạc tạo nên nét đẹp gì?",
+    "qEn": "In múa chầu dance, combining dance moves with a fan and rattle bells creates what beauty?",
     "options": [
       "Sự rời rạc giữa âm thanh và hình ảnh",
       "Chỉ chú trọng vào động tác chân",
       "Không có nhịp điệu",
       "Sự kết hợp hài hòa giữa hình thể, nhịp điệu và sắc thái văn hóa đặc trưng"
     ],
+    "optionsEn": [
+      "Disconnected sound and movement",
+      "Only foot moves",
+      "No rhythm",
+      "A smooth blend of movement, rhythm, and distinct cultural style"
+    ],
     "answer": 3
   },
   {
     "id": 156,
     "q": "Thực hành Then của người Tày, Nùng, Thái ở Việt Nam được UNESCO ghi danh là Di sản văn hóa phi vật thể đại diện của nhân loại vào thời gian nào?",
+    "qEn": "When was Then practice of the Tày, Nùng, and Thái people in Vietnam inscribed by UNESCO as Intangible Cultural Heritage of Humanity?",
     "options": [
       "Ngày 12/12/2019 (rạng sáng ngày 13/12/2019 theo giờ Việt Nam)",
       "Ngày 12/12/2010",
       "Ngày 01/01/2020",
       "Ngày 30/04/2018"
     ],
+    "optionsEn": [
+      "December 12, 2019 (early morning December 13, 2019 Vietnam time)",
+      "December 12, 2010",
+      "January 1, 2020",
+      "April 30, 2018"
+    ],
     "answer": 0
   },
   {
     "id": 157,
     "q": "Sự kiện UNESCO ghi danh Thực hành Then diễn ra tại phiên họp lần thứ mấy?",
+    "qEn": "At which session did UNESCO inscribe Then practice?",
     "options": [
       "Phiên họp lần thứ 5",
       "Phiên họp lần thứ 14 của Ủy ban Liên Chính phủ Công ước 2003",
       "Phiên họp lần thứ 10",
       "Phiên họp lần thứ 20"
     ],
+    "optionsEn": [
+      "5th session",
+      "14th session of the Intergovernmental Committee for the 2003 Convention",
+      "10th session",
+      "20th session"
+    ],
     "answer": 1
   },
   {
     "id": 158,
     "q": "Địa điểm tổ chức phiên họp UNESCO ghi danh Thực hành Then là ở đâu?",
+    "qEn": "Where was the UNESCO session that inscribed Then practice held?",
     "options": [
       "Paris, Pháp",
       "Tokyo, Nhật Bản",
       "Bogotá, Colombia",
       "Hà Nội, Việt Nam"
     ],
+    "optionsEn": [
+      "Paris, France",
+      "Tokyo, Japan",
+      "Bogotá, Colombia",
+      "Hanoi, Vietnam"
+    ],
     "answer": 2
   },
   {
     "id": 159,
     "q": "Di sản được UNESCO ghi danh gọi đầy đủ theo nội dung tài liệu là gì?",
+    "qEn": "What is the full name of the inscribed heritage in the text?",
     "options": [
       "Đàn Tính của người Kinh",
       "Lễ hội Lồng Tồng của người Mông",
       "Múa xòe của người Dao",
       "Thực hành Then của người Tày, Nùng, Thái ở Việt Nam"
     ],
+    "optionsEn": [
+      "Đàn Tính of the Kinh people",
+      "Lồng Tồng festival of the Mông people",
+      "Xòe dance of the Dao people",
+      "Practices of Then by Tày, Nùng and Thái ethnic groups in Viet Nam"
+    ],
     "answer": 3
   },
   {
     "id": 160,
     "q": "Các cộng đồng dân tộc chủ thể gắn liền với di sản Thực hành Then được ghi danh là ai?",
+    "qEn": "Which ethnic communities are the main bearers of the inscribed Then heritage?",
     "options": [
       "Người Tày, Nùng, Thái ở Việt Nam",
       "Người Tày, Mông, Dao",
       "Người Nùng, Sán Chay, Ngái",
       "Người Thái, Mường, Khơ Mú"
     ],
+    "optionsEn": [
+      "Tày, Nùng, and Thái people in Vietnam",
+      "Tày, Mông, and Dao people",
+      "Nùng, Sán Chay, and Ngái people",
+      "Thái, Mường, and Khơ Mú people"
+    ],
     "answer": 0
   },
   {
     "id": 161,
     "q": "Cộng đồng thực hành Then tập trung chủ yếu ở những vùng nào của Việt Nam?",
+    "qEn": "Where in Vietnam do Then communities mostly live?",
     "options": [
       "Chỉ ở đồng bằng sông Cửu Long",
       "Vùng Đông Bắc, Tây Bắc và một số địa phương khác tại Việt Nam",
       "Chỉ ở duyên hải miền Trung",
       "Chỉ ở đảo Phú Quốc"
     ],
+    "optionsEn": [
+      "Only the Mekong Delta",
+      "The Northeast, Northwest, and some other places in Vietnam",
+      "Only the Central coast",
+      "Only Phú Quốc Island"
+    ],
     "answer": 1
   },
   {
     "id": 162,
     "q": "Đặc trưng cốt lõi của Thực hành Then là gì?",
+    "qEn": "What is the core feature of Then practice?",
     "options": [
       "Một môn thể thao đối kháng ngoài trời",
       "Một nghề thủ công làm đồ gốm",
       "Nghi lễ tâm linh kết hợp tiếng hát dân tộc, đàn tính (tính tẩu) và các nhạc cụ/đạo cụ",
       "Một trò chơi dân gian thiếu nhi"
     ],
+    "optionsEn": [
+      "An outdoor contact sport",
+      "Pottery making",
+      "A spiritual ritual combining folk singing, đàn tính (tính tẩu), and instruments/props",
+      "A children's game"
+    ],
     "answer": 2
   },
   {
     "id": 163,
     "q": "Những nhạc cụ và đạo cụ nào được nêu trong đặc trưng Thực hành Then?",
+    "qEn": "Which instruments and props are named in Then practice?",
     "options": [
       "Đàn piano, trống điện, kèn đồng",
       "Đàn bầu, đàn tranh, sáo dọc",
       "Trống cơm, phách, thanh la",
       "Đàn tính (tính tẩu), chùm xóc nhạc, quạt, kiếm…"
     ],
+    "optionsEn": [
+      "Piano, electronic drums, brass horn",
+      "Đàn bầu, đàn tranh, vertical flute",
+      "Rice drum, clappers, flat gong",
+      "Đàn tính (tính tẩu), rattle bells, fans, swords…"
+    ],
     "answer": 3
   },
   {
     "id": 164,
     "q": "Thực hành Then gắn liền với những mục đích đời sống, tâm linh nào?",
+    "qEn": "Which life and spiritual goals is Then practice connected with?",
     "options": [
       "Cầu an, cầu mùa, chữa bệnh và chúc mừng năm mới",
       "Chỉ dùng để tổ chức thi đấu thể thao",
       "Chỉ dùng để quảng cáo sản phẩm",
       "Chỉ dùng trong lễ tang"
     ],
+    "optionsEn": [
+      "Praying for peace, good harvest, healing, and New Year greetings",
+      "Only sports events",
+      "Only product ads",
+      "Only funerals"
+    ],
     "answer": 0
   },
   {
     "id": 165,
     "q": "Công ước 2003 của UNESCO liên quan đến lĩnh vực nào?",
+    "qEn": "What is UNESCO's 2003 Convention about?",
     "options": [
       "Bảo vệ di sản thiên nhiên biển",
       "Bảo vệ di sản văn hóa phi vật thể",
       "Bảo vệ tầng ozone",
       "Quyền sở hữu trí tuệ công nghiệp"
     ],
+    "optionsEn": [
+      "Marine natural heritage",
+      "Safeguarding intangible cultural heritage",
+      "Protecting the ozone layer",
+      "Industrial patents"
+    ],
     "answer": 1
   },
   {
     "id": 166,
     "q": "Vì sao rạng sáng ngày 13/12/2019 theo giờ Việt Nam trùng với ngày 12/12/2019 tại sự kiện ghi danh?",
+    "qEn": "Why did early morning December 13, 2019 in Vietnam match December 12, 2019 at the listing event?",
     "options": [
       "Do sự cố đường truyền",
       "Do thay đổi lịch âm",
       "Do chênh lệch múi giờ giữa Việt Nam và Bogotá, Colombia",
       "Do kéo dài họp sang ngày hôm sau"
     ],
+    "optionsEn": [
+      "Internet trouble",
+      "Lunar calendar change",
+      "Time zone difference between Vietnam and Bogotá, Colombia",
+      "Meeting running into the next day"
+    ],
     "answer": 2
   },
   {
     "id": 167,
     "q": "Việc UNESCO ghi danh Thực hành Then mang ý nghĩa gì đối với di sản của người Tày, Nùng, Thái?",
+    "qEn": "What does UNESCO listing mean for the heritage of the Tày, Nùng, and Thái people?",
     "options": [
       "Biến di sản thành tài sản riêng của một cá nhân",
       "Cấm cộng đồng thực hành theo cách truyền thống",
       "Làm mất đi bản sắc địa phương",
       "Khẳng định giá trị văn hóa, tâm linh, nghệ thuật đặc sắc của cộng đồng trên bản đồ di sản nhân loại"
     ],
+    "optionsEn": [
+      "Makes it one person's private property",
+      "Bans traditional practice",
+      "Erases local identity",
+      "Affirms the community's special cultural, spiritual, and artistic value on the world heritage map"
+    ],
     "answer": 3
   },
   {
     "id": 168,
     "q": "Ngoài hát và đàn tính, đạo cụ nào còn được nhắc đến trong Thực hành Then ở phần ghi danh?",
+    "qEn": "Besides singing and đàn tính, which props are mentioned in the Then listing part?",
     "options": [
       "Quạt, kiếm, chùm xóc nhạc",
       "Xe đạp, mũ bảo hiểm",
       "Dù, ô che nắng",
       "Kính mắt, đồng hồ"
     ],
+    "optionsEn": [
+      "Fans, swords, rattle bells",
+      "Bicycles, helmets",
+      "Umbrellas, sunshades",
+      "Glasses, watches"
+    ],
     "answer": 0
   },
   {
     "id": 169,
     "q": "Nghi thức cầu mùa trong thực hành Then phản ánh đời sống gắn bó với lĩnh vực nào của cư dân?",
+    "qEn": "What part of people's lives does the harvest prayer (cầu mùa) in Then show?",
     "options": [
       "Hàng không vũ trụ",
       "Nông nghiệp, trồng trọt, mùa màng",
       "Ngân hàng tài chính",
       "Công nghệ thông tin"
     ],
+    "optionsEn": [
+      "Space travel",
+      "Farming, crops, and harvests",
+      "Banking",
+      "IT"
+    ],
     "answer": 1
   },
   {
     "id": 170,
     "q": "Nghi thức cầu an và chúc mừng năm mới trong thực hành Then hướng tới điều gì?",
+    "qEn": "What do peace prayers (cầu an) and New Year greetings in Then aim for?",
     "options": [
       "Sự tranh chấp đất đai",
       "Việc dời bỏ bản làng",
       "Sự bình an, may mắn, tốt lành cho gia đình và cộng đồng",
       "Việc ngừng lao động sản xuất"
     ],
+    "optionsEn": [
+      "Land arguments",
+      "Leaving the village",
+      "Peace, good luck, and blessings for families and the community",
+      "Stopping work"
+    ],
     "answer": 2
   },
   {
     "id": 171,
     "q": "Trong thực hành Then, chữa bệnh mang ý nghĩa nào trong đời sống tâm linh truyền thống?",
+    "qEn": "In Then practice, what does \"healing\" mean in traditional folk belief?",
     "options": [
       "Thay thế hoàn toàn bệnh viện hiện đại",
       "Phẫu thuật ngoại khoa",
       "Kê đơn thuốc tây",
       "Cầu mong sức khỏe, xua đi điều không lành theo quan niệm tín ngưỡng dân gian"
     ],
+    "optionsEn": [
+      "Replacing modern hospitals completely",
+      "Surgery",
+      "Writing Western medicine prescriptions",
+      "Praying for good health and driving away bad luck according to folk belief"
+    ],
     "answer": 3
   },
   {
     "id": 172,
     "q": "Di sản Thực hành Then thuộc danh sách nào của UNESCO theo tài liệu?",
+    "qEn": "Which UNESCO list is Then practice on according to the text?",
     "options": [
       "Di sản văn hóa phi vật thể đại diện của nhân loại",
       "Di sản thiên nhiên thế giới",
       "Di sản tư liệu ký ức thế giới",
       "Khu dự trữ sinh quyển thế giới"
     ],
+    "optionsEn": [
+      "Representative List of the Intangible Cultural Heritage of Humanity",
+      "World Natural Heritage",
+      "Memory of the World",
+      "Biosphere Reserve"
+    ],
     "answer": 0
   },
   {
     "id": 173,
     "q": "Quốc gia nào tổ chức phiên họp lần thứ 14 nơi Thực hành Then của Việt Nam được ghi danh?",
+    "qEn": "Which country hosted the 14th session where Vietnam's Then practice was inscribed?",
     "options": [
       "Thái Lan",
       "Colombia",
       "Trung Quốc",
       "Lào"
     ],
+    "optionsEn": [
+      "Thailand",
+      "Colombia",
+      "China",
+      "Laos"
+    ],
     "answer": 1
   },
   {
     "id": 174,
     "q": "Thành phố nào của Colombia diễn ra sự kiện ghi danh Thực hành Then?",
+    "qEn": "Which city in Colombia hosted the Then inscription event?",
     "options": [
+      "Medellín",
+      "Cali",
+      "Bogotá",
+      "Cartagena"
+    ],
+    "optionsEn": [
       "Medellín",
       "Cali",
       "Bogotá",
@@ -1916,7 +3134,14 @@
   {
     "id": 175,
     "q": "Năm diễn ra sự kiện UNESCO ghi danh Thực hành Then là năm nào?",
+    "qEn": "In which year did UNESCO inscribe Then practice?",
     "options": [
+      "2015",
+      "2021",
+      "2024",
+      "2019"
+    ],
+    "optionsEn": [
       "2015",
       "2021",
       "2024",
@@ -1927,7 +3152,14 @@
   {
     "id": 176,
     "q": "Những dân tộc nào ở Việt Nam cùng được nêu tên trong di sản Thực hành Then được UNESCO ghi danh?",
+    "qEn": "Which ethnic groups in Vietnam are named together in the inscribed Then heritage?",
     "options": [
+      "Tày, Nùng, Thái",
+      "Tày, Mường, Kinh",
+      "Nùng, H'Mông, Dao",
+      "Thái, Khơ Mú, La Ha"
+    ],
+    "optionsEn": [
       "Tày, Nùng, Thái",
       "Tày, Mường, Kinh",
       "Nùng, H'Mông, Dao",
@@ -1938,264 +3170,432 @@
   {
     "id": 177,
     "q": "Vùng Đông Bắc và Tây Bắc là nơi tập trung chủ yếu của cộng đồng thực hành Then nào?",
+    "qEn": "The Northeast and Northwest are main homes of which Then communities?",
     "options": [
       "Người Chăm ở Ninh Thuận",
       "Người Tày, Nùng, Thái ở Việt Nam",
       "Người Khmer ở Sóc Trăng",
       "Người Hoa ở Chợ Lớn"
     ],
+    "optionsEn": [
+      "Chăm people in Ninh Thuận",
+      "Tày, Nùng, and Thái people in Vietnam",
+      "Khmer people in Sóc Trăng",
+      "Hoa people in Chợ Lớn"
+    ],
     "answer": 1
   },
   {
     "id": 178,
     "q": "Yếu tố tiếng hát dân tộc kết hợp với yếu tố nào tạo nên nét đặc trưng của Then?",
+    "qEn": "Folk singing plus which elements makes Then special?",
     "options": [
       "Tiếng động cơ ô tô",
       "Tiếng còi tàu hỏa",
       "Đàn tính (tính tẩu), nghi lễ tâm linh và các nhạc cụ/đạo cụ",
       "Tiếng chuông đồng hồ báo thức"
     ],
+    "optionsEn": [
+      "Car engines",
+      "Train horns",
+      "Đàn tính (tính tẩu), spiritual rituals, and instruments/props",
+      "Alarm clocks"
+    ],
     "answer": 2
   },
   {
     "id": 179,
     "q": "Khi tìm hiểu về di sản Thực hành Then của Việt Nam, cần lưu ý điều gì về chủ thể văn hóa?",
+    "qEn": "What should we keep in mind about the cultural bearers of Vietnam's Then heritage?",
     "options": [
       "Chỉ thuộc về một người duy nhất",
       "Không có yếu tố âm nhạc",
       "Không có nghi lễ tâm linh",
       "Là di sản của cộng đồng người Tày, Nùng, Thái (không phải của riêng một dân tộc đơn lẻ)"
     ],
+    "optionsEn": [
+      "Belongs to just one person",
+      "Has no music",
+      "Has no spiritual rituals",
+      "Belongs to the Tày, Nùng, and Thái communities (not just one single ethnic group)"
+    ],
     "answer": 3
   },
   {
     "id": 180,
     "q": "Sự kiện ghi danh năm 2019 đã góp phần nâng cao nhận thức về điều gì?",
+    "qEn": "What did the 2019 inscription help raise awareness of?",
     "options": [
       "Giá trị bảo tồn và phát huy Thực hành Then của người Tày, Nùng, Thái tại Việt Nam",
       "Việc phá bỏ các nghi lễ truyền thống",
       "Việc thay thế đàn tính bằng nhạc điện tử",
       "Việc thu hẹp không gian văn hóa dân tộc"
     ],
+    "optionsEn": [
+      "The value of protecting and promoting Then practice of the Tày, Nùng, and Thái in Vietnam",
+      "Removing traditional rites",
+      "Replacing đàn tính with electronic music",
+      "Shrinking ethnic cultural spaces"
+    ],
     "answer": 0
   },
   {
     "id": 181,
     "q": "Trong văn hóa dân gian của người Tày, Nùng, hát Then thường gắn với nhân vật hành lễ nào?",
+    "qEn": "In Tày and Nùng folk culture, which ritual figure is Then singing usually linked with?",
     "options": [
       "Người thợ rèn",
       "Ông Then / Bà Then (thầy Then)",
       "Người lái đò",
       "Người chăn vịt"
     ],
+    "optionsEn": [
+      "Blacksmith",
+      "Ông Then / Bà Then (Then master/priest)",
+      "Ferryman",
+      "Duck herder"
+    ],
     "answer": 1
   },
   {
     "id": 182,
     "q": "Trong đời sống văn hóa của người Tày, Nùng, hát Then thường mở đầu bằng việc gì?",
+    "qEn": "In Tày and Nùng culture, how does Then singing usually begin?",
     "options": [
       "Tổ chức thi đấu vật",
       "Phát biểu khai mạc hội nghị",
       "Khai đàn, dâng lễ, báo cáo và mở đường đi lên mường trời / hành trình Then",
       "Đọc báo cáo tài chính"
     ],
+    "optionsEn": [
+      "Wrestling match",
+      "Opening speech",
+      "Opening the lute (khai đàn), offering gifts, reporting, and opening the path to the sky mường / Then journey",
+      "Reading a financial report"
+    ],
     "answer": 2
   },
   {
     "id": 183,
     "q": "Lời ca trong hát Then truyền thống của người Tày, Nùng thường sử dụng biện pháp nghệ thuật nào?",
+    "qEn": "What literary devices do traditional Tày and Nùng Then lyrics often use?",
     "options": [
       "Ngôn ngữ khô khan, liệt kê số liệu",
       "Đối thoại bằng tiếng Anh",
       "Hát rap hiện đại",
       "Hình ảnh ẩn dụ, so sánh gần gũi với thiên nhiên, núi rừng, ruộng đồng và đời sống"
     ],
+    "optionsEn": [
+      "Dry numbers",
+      "English dialogue",
+      "Modern rap",
+      "Metaphors and comparisons close to nature, hills, fields, and daily life"
+    ],
     "answer": 3
   },
   {
     "id": 184,
     "q": "Khi người Tày, Nùng hát Then mới (đặt lời mới), nội dung lời ca thường hướng tới điều gì?",
+    "qEn": "When Tày and Nùng people sing Then with new lyrics, what do the songs often talk about?",
     "options": [
       "Ca ngợi quê hương đổi mới, tình yêu lao động, đoàn kết dân tộc, bảo vệ di sản",
       "Kêu gọi sự sầu não, bi ai",
       "Xóa bỏ mọi phong tục cũ",
       "Chỉ nói về chuyện chiến tranh"
     ],
+    "optionsEn": [
+      "Praising a changing homeland, love of work, ethnic unity, protecting heritage",
+      "Calling for sadness and grief",
+      "Dropping all old customs",
+      "Only talking about war"
+    ],
     "answer": 0
   },
   {
     "id": 185,
     "q": "Vì sao tiếng đàn Tính của người Tày, Nùng thường được ví như \"suối nguồn\" của điệu Then?",
+    "qEn": "Why is the Đàn Tính sound of the Tày and Nùng often called the \"spring/source\" of Then?",
     "options": [
       "Vì đàn Tính chứa nước bên trong",
       "Vì giai điệu mộc mạc, sâu lắng, trong trẻo và nâng đỡ trọn vẹn mạch cảm xúc của lời hát",
       "Vì đàn Tính chỉ chơi bên bờ suối",
       "Vì dây đàn làm bằng nước"
     ],
+    "optionsEn": [
+      "It holds water inside",
+      "Its simple, deep, clear melody carries the full emotion of the song",
+      "It is only played by a stream",
+      "Its strings are made of water"
+    ],
     "answer": 1
   },
   {
     "id": 186,
     "q": "Khi chơi đàn Tính đệm cho hát Then, tay gảy và tay bấm trên cần đàn phối hợp thế nào?",
+    "qEn": "When playing Đàn Tính to accompany Then, how do the plucking hand and fretting hand work together?",
     "options": [
       "Cả hai tay đều đập mạnh vào mặt đàn",
       "Chỉ dùng một ngón tay ấn giữ một chỗ",
       "Tay phải gảy dây tạo nhịp/giai điệu, tay trái bấm/vuốt trên cần đàn trơn để điều chỉnh cao độ, luyến láy",
       "Dùng dùi gõ lên trục dây"
     ],
+    "optionsEn": [
+      "Both hands slap the soundboard hard",
+      "Only one finger presses one spot",
+      "Right hand plucks for rhythm/melody; left hand presses/slides on the smooth neck for pitch and grace notes",
+      "Hitting tuning pegs with a stick"
+    ],
     "answer": 2
   },
   {
     "id": 187,
     "q": "Trong nghi lễ Then của người Tày, Nùng, hành trình của Then thường đi qua các chặng nào?",
+    "qEn": "In Tày and Nùng Then rituals, what stages does the Then journey usually cross?",
     "options": [
       "Từ tầng hầm lên tầng thượng",
       "Từ trong nhà ra ngoài sân",
       "Từ đồng bằng ra đảo xa",
       "Từ trần gian/mường đất vượt qua các cửa ải, sông suối lên mường trời"
     ],
+    "optionsEn": [
+      "Basement to roof",
+      "Indoors to yard",
+      "Lowland to far island",
+      "From earth/mường đất, past passes and streams, to the sky/mường trời"
+    ],
     "answer": 3
   },
   {
     "id": 188,
     "q": "Ngoài đàn Tính và chùm xóc nhạc, trong các nghi lễ Then của người Tày, Nùng đôi khi có thêm đạo cụ nào?",
+    "qEn": "Besides Đàn Tính and rattle bells, what extra props may appear in Tày and Nùng Then rites?",
     "options": [
       "Quạt, kiếm (hoặc chuông nhỏ, trống, não bạt tùy nghi thức)",
       "Vợt cầu lông, bóng đá",
       "Máy tính bảng, loa bluetooth",
       "Cờ lê, tua vít"
     ],
+    "optionsEn": [
+      "Fans, swords (or small bell, drum, não bạt depending on the rite)",
+      "Badminton rackets, soccer balls",
+      "Tablets, Bluetooth speakers",
+      "Wrenches, screwdrivers"
+    ],
     "answer": 0
   },
   {
     "id": 189,
     "q": "Trong văn hóa cộng đồng Tày, Nùng, đàn Tính không chỉ là nhạc cụ nghi lễ mà còn hiện diện ở đâu?",
+    "qEn": "In Tày and Nùng community life, where else is Đàn Tính found besides rituals?",
     "options": [
       "Chỉ trong kho lưu trữ bảo tàng",
       "Trong sinh hoạt văn hóa, giao lưu, tiếp khách, hội xuân và biểu diễn nghệ thuật quần chúng",
       "Chỉ trong phòng thí nghiệm",
       "Chỉ ở các cửa hàng nhạc cụ phương Tây"
     ],
+    "optionsEn": [
+      "Only in museum storage",
+      "In cultural life, social visits, welcoming guests, spring festivals, and community shows",
+      "Only in labs",
+      "Only in Western music shops"
+    ],
     "answer": 1
   },
   {
     "id": 190,
     "q": "Điệu hát Then của người Tày, Nùng mang sắc thái chung như thế nào?",
+    "qEn": "What is the general mood of Tày and Nùng Then singing?",
     "options": [
       "Chỉ ồn ào, náo nhiệt",
       "Chỉ u ám, tang thương",
       "Vừa trang nghiêm, linh thiêng trong nghi lễ, vừa mềm mại, tha thiết, trữ tình trong lời ca",
       "Hoàn toàn vô cảm"
     ],
+    "optionsEn": [
+      "Only loud and noisy",
+      "Only sad and gloomy",
+      "Solemn and sacred in rituals, yet gentle, heartfelt, and lyrical in song",
+      "Completely emotionless"
+    ],
     "answer": 2
   },
   {
     "id": 191,
     "q": "Người nghệ nhân chơi đàn Tính và hát Then của người Tày, Nùng thường cần rèn luyện yếu tố nào?",
+    "qEn": "What must a Tày or Nùng artist playing Đàn Tính and singing Then practice?",
     "options": [
       "Biết lái ô tô tải",
       "Biết sửa chữa đồng hồ cơ",
       "Biết thổi thủy tinh",
       "Thuộc lời Then, làm chủ nhịp điệu, cảm thụ âm nhạc và kỹ thuật gảy đàn"
     ],
+    "optionsEn": [
+      "Driving a dump truck",
+      "Fixing mechanical watches",
+      "Glassblowing",
+      "Knowing Then lyrics, keeping rhythm, musical feel, and plucking skill"
+    ],
     "answer": 3
   },
   {
     "id": 192,
     "q": "Trong truyền dạy hát Then và đàn Tính cho thế hệ trẻ Tày, Nùng hiện nay, yếu tố nào rất quan trọng?",
+    "qEn": "Today, what is very important when teaching Then singing and Đàn Tính to young Tày and Nùng people?",
     "options": [
       "Sự truyền dạy trực tiếp từ nghệ nhân, mở câu lạc bộ và đưa vào sinh hoạt văn hóa cộng đồng",
       "Cấm trẻ em tiếp xúc với nhạc cụ truyền thống",
       "Chỉ đọc sách mà không nghe, không thực hành",
       "Thay thế hoàn toàn tiếng dân tộc bằng tiếng nước ngoài"
     ],
+    "optionsEn": [
+      "Direct teaching by elders/artists, opening clubs, and joining community activities",
+      "Stopping kids from touching traditional instruments",
+      "Only reading books without listening or practicing",
+      "Replacing local language with foreign languages"
+    ],
     "answer": 0
   },
   {
     "id": 193,
     "q": "Khi nghe một bài hát Then có đàn Tính đệm, điểm dễ nhận biết nhất là gì?",
+    "qEn": "When listening to a Then song with Đàn Tính, what is easiest to notice?",
     "options": [
       "Tiếng đàn piano dồn dập",
       "Tiếng đàn tính mộc mạc, vang thanh thoát dẫn dắt cùng tiếng xóc nhạc leng keng đều nhịp",
       "Tiếng trống điện tử mạnh",
       "Tiếng kèn đồng chói tai"
     ],
+    "optionsEn": [
+      "Fast piano chords",
+      "Simple, clear đàn tính leading alongside steady \"leng keng\" rattle bells",
+      "Loud electronic drums",
+      "Harsh brass horns"
+    ],
     "answer": 1
   },
   {
     "id": 194,
     "q": "Trong không gian văn hóa của người Tày, Nùng, đàn Tính thường được treo hoặc cất giữ ra sao để bảo quản?",
+    "qEn": "In Tày and Nùng homes, how is Đàn Tính usually kept or hung?",
     "options": [
       "Ngâm trong nước mưa",
       "Phơi trực tiếp dưới nắng gắt quanh năm",
       "Treo ở nơi khô ráo, thoáng mát, tránh ẩm mốc hoặc va đập mạnh để giữ độ bền của bầu và gỗ",
       "Đè vật nặng lên mặt đàn"
     ],
+    "optionsEn": [
+      "Left out in rain",
+      "Left in hot sun all year",
+      "Hung in a dry, airy place away from dampness or hard knocks to protect gourd and wood",
+      "Under heavy objects"
+    ],
     "answer": 2
   },
   {
     "id": 195,
     "q": "Tại sao đàn Tính lại có sức sống bền bỉ trong đời sống người Tày, Nùng qua nhiều thế hệ?",
+    "qEn": "Why has Đàn Tính stayed strong in Tày and Nùng life across generations?",
     "options": [
       "Vì là nhạc cụ sản xuất hàng loạt bằng nhựa",
       "Vì không cần người chơi",
       "Vì chỉ xuất hiện một lần mỗi thập kỷ",
       "Vì gắn chặt với tín ngưỡng, phong tục, sinh hoạt cộng đồng và khả năng sáng tạo lời mới phù hợp thời đại"
     ],
+    "optionsEn": [
+      "Made of plastic in factories",
+      "Needs no player",
+      "Appears only once a decade",
+      "Closely tied to beliefs, customs, community life, and writing new lyrics for modern times"
+    ],
     "answer": 3
   },
   {
     "id": 196,
     "q": "Khi biểu diễn văn nghệ, \"hát Then đặt lời mới\" của người Tày, Nùng giúp gì cho di sản?",
+    "qEn": "In cultural shows, how does \"new-lyric Then singing\" help the heritage?",
     "options": [
       "Giúp di sản gần gũi hơn với công chúng rộng rãi và phản ánh sinh động đời sống đương đại",
       "Làm mất đi hoàn toàn hát Then cổ",
       "Khiến người nghe không hiểu nội dung",
       "Làm giảm giá trị nghệ thuật"
     ],
+    "optionsEn": [
+      "Brings it closer to more audiences and reflects modern life",
+      "Wipes out old Then singing",
+      "Makes listeners not understand",
+      "Lowers artistic value"
+    ],
     "answer": 0
   },
   {
     "id": 197,
     "q": "Trong các điệu Then của người Tày, Nùng, sự kết hợp giữa lời ca, đàn Tính và động tác múa/lễ tạo nên điều gì?",
+    "qEn": "In Tày and Nùng Then, what does combining lyrics, Đàn Tính, and dance/ritual moves create?",
     "options": [
       "Các yếu tố rời rạc, không liên quan nhau",
       "Một tổng thể nghệ thuật – văn hóa – tâm linh giàu bản sắc",
       "Một tiết mục thể dục đồng diễn",
       "Một bài giảng lý thuyết khô khan"
     ],
+    "optionsEn": [
+      "Unrelated pieces",
+      "A rich whole of art, culture, and spirituality",
+      "A group exercise routine",
+      "A dry lecture"
+    ],
     "answer": 1
   },
   {
     "id": 198,
     "q": "Khi giới thiệu đàn Tính của người Tày, Nùng với bạn bè quốc tế, nên nhấn mạnh điều gì?",
+    "qEn": "When introducing Tày and Nùng Đàn Tính to international friends, what should be highlighted?",
     "options": [
       "Đây là cây đàn guitar điện của phương Tây",
       "Đây là nhạc cụ chỉ dùng để đánh trận",
       "Nguồn gốc chế tác từ quả bầu và tơ tằm, vai trò cốt lõi trong Thực hành Then được UNESCO ghi danh năm 2019",
       "Đây là loại trống lớn làm bằng đồng"
     ],
+    "optionsEn": [
+      "It is a Western electric guitar",
+      "Used only in battle",
+      "Made from gourd and silk, with a core role in Then practice inscribed by UNESCO in 2019",
+      "A large bronze drum"
+    ],
     "answer": 2
   },
   {
     "id": 199,
     "q": "Việc kết hợp đàn Tính với các nhạc cụ dân tộc khác trên sân khấu hiện đại cần lưu ý điều gì?",
+    "qEn": "When joining Đàn Tính with other folk instruments on modern stages, what must artists watch out for?",
     "options": [
       "Làm mất hẳn tiếng đàn Tính",
       "Bỏ qua nhịp điệu của bài Then",
       "Thay đổi tên gọi thành nhạc cụ khác",
       "Giữ được âm sắc đặc trưng và vai trò dẫn dắt của đàn Tính thay vì lấn át bản sắc gốc"
     ],
+    "optionsEn": [
+      "Losing the Đàn Tính sound",
+      "Ignoring the Then rhythm",
+      "Renaming it another instrument",
+      "Keeping Đàn Tính's special tone and leading role instead of drowning out its roots"
+    ],
     "answer": 3
   },
   {
     "id": 200,
     "q": "Giá trị lớn nhất của bộ đôi hát Then – đàn Tính đối với đồng bào dân tộc Tày, Nùng là gì?",
+    "qEn": "What is the greatest value of the Then singing – Đàn Tính pair for Tày and Nùng people?",
     "options": [
       "Là sợi dây kết nối tâm linh, lưu giữ ký ức, bản sắc văn hóa và gắn kết cộng đồng qua các thế hệ",
       "Chỉ là vật trang trí trong nhà",
       "Chỉ dùng để tiêu khiển tạm thời",
       "Không có ý nghĩa gì trong đời sống xã hội"
+    ],
+    "optionsEn": [
+      "A spiritual bridge that keeps memories, cultural identity, and community bonds across generations",
+      "Just house decoration",
+      "Just passing time",
+      "No social meaning"
     ],
     "answer": 0
   }
