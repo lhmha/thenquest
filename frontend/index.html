@@ -48,7 +48,7 @@
 .quiz-polished .panel>.row .outline{border-radius:15px;padding:12px 23px}
 .quiz-polished .bar{height:12px;border:1px solid #ffffff70}
 @media(max-width:800px){.quiz-polished{padding:18px 4% 28px}.quiz-polished .answers{grid-template-columns:1fr;gap:12px}.quiz-polished .answer{min-height:82px;padding:12px;grid-template-columns:36px minmax(0,1fr);gap:9px}.quiz-polished .answer b{width:34px;height:34px;font-size:17px}.quiz-polished .answer-copy{padding-left:10px}.quiz-polished .panel>.row .blue,.quiz-polished .panel>.row .outline{padding:10px 13px}}
-</style></head><body><div id="root"></div><script>
+.crv-split.crv-solo{grid-template-columns:minmax(0,1fr)}.crv-solo .crv-player #vid{width:100%;max-width:100%;max-height:65vh;object-fit:contain;display:block;margin:0 auto}</style></head><body><div id="root"></div><script>
 const root=document.getElementById('root');const embedded=window.parent!==window;let page='home',profileTab='Thông tin cá nhân',loginTab='Đăng nhập',rankMode='total',rankPeriod='all',awardPeriod='week',rankRound=1,cat='Tất cả',idx=0,answers={},timer=null,ready=false,submitting=false,lastRoute=null;let state={name:'Khách',logged:false,points:0,total:0,attempts:[],gifts:[],ranks:[],opened:10,quiz:null,result:null,video:false,mode:'preview',scoringV2:true},bank=[];const G=[['Móc khóa thổ cẩm',300,'keychain.jpg','Đồ lưu niệm'],['Sổ tay ThenQuest',1000,'notebook.jpg','Văn phòng phẩm'],['Khuy cài áo ThenQuest',500,'pin.jpg','Đồ lưu niệm']];const navs=[['home','⌂','Trang chủ'],['intro','▤','Giới thiệu'],['rounds','🏆','Thi trắc nghiệm'],['video','▷','Video CRV'],['rewards','🎁','Giải thưởng'],['ranking','▥','Xếp hạng']];const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const fmt=n=>Number(n||0).toLocaleString('vi-VN');const send=(type,data={})=>parent.postMessage({isStreamlitMessage:true,type,...data},'*');const act=(action,data={})=>{if(embedded){send('streamlit:setComponentValue',{value:{action,...data,nonce:crypto.randomUUID()},dataType:'json'});return;}demo(action,data)};const go=p=>{if(state.quiz||submitting||state.needsProfile)return;page=p;render();window.scrollTo(0,0)};const button=(text,code,cls='blue',disabled=false)=>`<button class="${cls}" onclick="${code}" ${disabled?'disabled':''}>${text}</button>`;const metric=(label,value)=>`<div class="metric">${label}<b>${value}</b></div>`;const title=(t,s='')=>`<h1 class="heading">${t}</h1><div class="muted">${s}</div>`;const rows=(heads,body)=>`<div class="tablewrap"><table><thead><tr>${heads.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table></div>`;const tr=(cells,cl='')=>`<tr class="${cl}">${cells.map(x=>`<td>${x}</td>`).join('')}</tr>`;const brand=`<div class="brand">🎵 Then<span>Quest</span><small>Học điều hay, giữ bản sắc</small></div>`;
 const videos=[1,2,3,4,5];
 const videoBase=embedded?'../../app/static/':'../static/';
@@ -80,8 +80,7 @@ function answerVideo(id,question,choice){
   act('video_answer',{videoId:id,question,choice});
 }
 function refreshVideoQuestions(){
- const area=document.getElementById('video-question-area');if(!area)return;
- const scroll=area.scrollTop;area.innerHTML=renderVideoQuestions(selectedVideo);area.scrollTop=scroll;
+ const area=document.getElementById('video-question-area');if(area){const scroll=area.scrollTop;area.innerHTML=renderVideoQuestions(selectedVideo);area.scrollTop=scroll;}
  const account=root.querySelector('header .account');if(account&&state.logged)account.textContent='◉ '+state.name+' · ⭐ '+fmt(state.points)+' điểm';
  const notice=document.getElementById('video-reward-notice');if(notice)notice.textContent=videoClaimed(selectedVideo)?'🎁 Bạn đã nhận 100 điểm cho video này!':'🎁 Xem hết video +100 điểm';
  const tile=root.querySelector('.video-tile[aria-pressed="true"] small');if(tile&&videoClaimed(selectedVideo))tile.textContent='Đã nhận điểm';
@@ -108,12 +107,12 @@ else if(page==='video'){
 const percent=videoPercent(selectedVideo),claimed=videoClaimed(selectedVideo);
 body=`<div class="wrap video-wrap">${title('▶ Không gian văn hóa CRV','CRV Cultural Space: Vietnamese Heritage')}
 <div class="video-tiles" role="group" aria-label="Chọn video">${videos.map(id=>`<button class="video-tile" type="button" aria-pressed="${id===selectedVideo}" onclick="selectVideo(${id})">▷ Video ${id}<small>${videoClaimed(id)?'Đã nhận điểm':videoPercent(id)+'%'}</small></button>`).join('')}</div>
-<div class="crv-split"><div class="crv-player"><div class="panel"><h2 class="sub">Video ${selectedVideo}</h2><video id="vid" playsinline preload="metadata" disablepictureinpicture disableremoteplayback src="${videoBase}Media${selectedVideo}.mp4${selectedVideo<=3?'?v=2':''}"></video>
+<div class="crv-split ${state.videoQuestions?.[selectedVideo]?.questions?.length||state.videoQuestions?.[selectedVideo]?.discussion?.length?'':'crv-solo'}"><div class="crv-player"><div class="panel"><h2 class="sub">Video ${selectedVideo}</h2><video id="vid" playsinline preload="metadata" disablepictureinpicture disableremoteplayback src="${videoBase}Media${selectedVideo}.mp4${selectedVideo<=3?'?v=2':''}"></video>
 <div class="row video-controls"><button id="video-play" class="blue" type="button">Phát</button><button id="video-mute" class="outline" type="button" aria-pressed="false">Tắt tiếng</button><span id="video-time">0:00</span></div>
 <p class="muted" id="video-error" role="status" hidden>Video chưa tải được. Hãy thử tải lại trang.</p>
 <div style="margin-top:12px"><div class="row between"><b>Tiến trình xem video</b><b id="vp">${percent}%</b></div><div class="bar" id="video-progress" role="progressbar" aria-label="Tiến trình xem video" aria-valuenow="${percent}"><i id="vb" style="width:${percent}%"></i></div></div></div>
 <div class="notice" id="video-reward-notice">🎁 ${claimed?'Bạn đã nhận 100 điểm cho video này!':'Xem hết video +100 điểm'}</div>
-</div><div id="video-question-area" class="crv-questions">${renderVideoQuestions(selectedVideo)}</div></div>
+</div>${state.videoQuestions?.[selectedVideo]?.questions?.length||state.videoQuestions?.[selectedVideo]?.discussion?.length?`<div id="video-question-area" class="crv-questions">${renderVideoQuestions(selectedVideo)}</div>`:""}</div>
 </div>`;
 }
 
