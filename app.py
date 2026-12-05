@@ -165,8 +165,6 @@ elif action=='video_answer':
  if not 0<=question<len(questions) or not 0<=choice<len(questions[question]['options']):st.stop()
  key=f'{video_id}:{question}'
  with db() as c:
-  watched=c.execute('SELECT 1 FROM ledger WHERE uid=? AND event=?',(uid,f'video:media{video_id}')).fetchone()
-  if not watched:st.stop()
   correct=choice==questions[question]['answer']
   awarded=0
   if correct:
