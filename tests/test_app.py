@@ -9,7 +9,7 @@ import types
 import unittest
 from unittest.mock import patch
 from urllib.parse import urlparse
-from database import DatabaseConfig, db
+from database import DatabaseConfig, db, Connection
 
 
 APP=Path(__file__).resolve().parents[1]/"app.py"
@@ -75,15 +75,29 @@ class AppIntegrationTests(unittest.TestCase):
                     pass
                 return st.state
             send.n=0
-            with patch.dict(sys.modules,{"streamlit":st,"streamlit.components":comps,"streamlit.components.v1":v1}), patch.dict(os.environ,{
+            statements=[]
+            original_execute=Connection.execute
+            def counted_execute(conn,sql,params=()):
+                statements.append(sql)
+                return original_execute(conn,sql,params)
+            with patch.object(Connection,"execute",counted_execute), patch.dict(sys.modules,{"streamlit":st,"streamlit.components":comps,"streamlit.components.v1":v1}), patch.dict(os.environ,{
                 "THEN_DB":target.sqlite_path,"THEN_DATABASE_URL":url,"THEN_REQUIRE_POSTGRES":"0","THEN_SAMPLE_DATA":"0"
             }):
                 state=send()
                 self.assertTrue(state["logged"])
                 self.assertTrue(state["needsProfile"])
+                self.assertFalse(state["ranksLoaded"])
+                self.assertFalse(any("GROUP BY" in sql for sql in statements))
+                statements.clear()
+                send()
+                self.assertEqual(statements,[], "Warm rerun should not query the database")
                 send("profile",name="Test Student",**{"class":"9A"},phone="",email="")
                 self.assertFalse(send()["needsProfile"])
+                # A start event does not reload the entire profile or leaderboard.
+                statements.clear()
                 send("start",round=1)
+                self.assertEqual(sum("SELECT round,ids" in sql for sql in statements),1)
+                self.assertFalse(any("GROUP BY" in sql for sql in statements))
                 quiz=st.session_state.quiz
                 answers={str(j):bank[k]["answer"] for j,k in enumerate(quiz["ids"])}
                 public=send()["quiz"]
@@ -93,7 +107,25 @@ class AppIntegrationTests(unittest.TestCase):
                 state=send()
                 self.assertEqual(state["points"],100)
                 self.assertEqual(state["attempts"][0]["score"],100)
+                self.assertFalse(state["ranksLoaded"])
+                self.assertFalse(state["ranks"])
+                statements.clear()
+                send("rankings")
+                state=send()
+                self.assertTrue(state["ranksLoaded"])
                 self.assertEqual(len(state["ranks"]),2)
+                self.assertEqual(sum("a.completed_at>=?" in sql for sql in statements),1)
+                statements.clear()
+                send("rankings")
+                send()
+                self.assertEqual(statements,[], "Fresh rankings should not repeat SQL")
+                cached=st.session_state['_rank_cache']
+                st.session_state['_rank_cache']=(cached[0]-21,cached[1],cached[2])
+                send("rankings")
+                state=send()
+                self.assertTrue(state["ranksLoaded"])
+                self.assertEqual(sum("a.completed_at>=?" in sql for sql in statements),1)
+
                 self.assertTrue(any(row["score"]==100 for row in state["periodRanks"]["week"]))
                 send("video",videoId=1)
                 send("video",videoId=1)
@@ -101,6 +133,23 @@ class AppIntegrationTests(unittest.TestCase):
                 self.assertEqual(state["points"],200)
                 self.assertEqual(state["watchedVideos"],[1])
                 self.assertEqual(state["videoHistory"][0]["video_id"],1)
+                # Other tabs/users must not receive the previous account snapshot.
+                st.user=State(is_logged_in=True,sub="another-test-user",name="Other Account")
+                state=send()
+                self.assertEqual(state["name"],"Other Account")
+                self.assertEqual(state["points"],0)
+                self.assertEqual(state["attempts"],[])
+                self.assertFalse(state["ranksLoaded"])
+                # Public leaderboard can still be loaded while logged out.
+                st.user=State(is_logged_in=False)
+                state=send()
+                self.assertFalse(state["logged"])
+                self.assertFalse(state["ranksLoaded"])
+                send("rankings")
+                state=send()
+                self.assertTrue(state["ranksLoaded"])
+                self.assertEqual(len(state["ranks"]),2)
+                self.assertFalse(any(row["mine"] for row in state["ranks"]))
 
 
 if __name__=="__main__":

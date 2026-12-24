@@ -91,6 +91,14 @@ class Connection:
         cursor = self.raw.execute(sql, params) if params else self.raw.execute(sql)
         return Cursor(cursor)
 
+    def read_many(self, statements):
+        """Send independent queries together over PostgreSQL's pipeline protocol."""
+        if self.postgres:
+            with self.raw.pipeline():
+                cursors = [self.execute(sql, params) for sql, params in statements]
+            return cursors
+        return [self.execute(sql, params) for sql, params in statements]
+
     def lock_user(self, uid):
         # SQLite transactions are serialized by BEGIN IMMEDIATE. In PostgreSQL,
         # lock the user's row before computing an incremental best-score reward.
@@ -99,25 +107,44 @@ class Connection:
             raise ValueError("Unknown user")
 
 
+_pools = {}
+_pool_lock = Lock()
+
+
+def _pool(config):
+    """One bounded, thread-safe connection pool per database and TLS policy."""
+    from psycopg.rows import dict_row
+    from psycopg_pool import ConnectionPool
+    key = (config.url, config.require_postgres)
+    with _pool_lock:
+        pool = _pools.get(key)
+        if pool is None:
+            kwargs = {"row_factory": dict_row, "connect_timeout": 15}
+            if config.require_postgres and "sslmode" not in parse_qs(urlsplit(config.url).query):
+                kwargs["sslmode"] = "require"
+            # Supabase Session pooler: reuse sessions, cap concurrent server connections.
+            pool = ConnectionPool(conninfo=config.url, kwargs=kwargs, min_size=1,
+                                  max_size=5, timeout=15, max_idle=90,
+                                  max_lifetime=600, open=True)
+            _pools[key] = pool
+        return pool
+
+
 @contextmanager
 def _transaction(config):
     if config.postgres:
-        import psycopg
-        from psycopg.rows import dict_row
-        kwargs = {}
-        if config.require_postgres and "sslmode" not in parse_qs(urlsplit(config.url).query):
-            kwargs["sslmode"] = "require"
-        raw = psycopg.connect(config.url, row_factory=dict_row, connect_timeout=15, **kwargs)
-    else:
-        raw = sqlite3.connect(config.sqlite_path, timeout=20)
-        raw.row_factory = sqlite3.Row
-    conn = Connection(raw, config.postgres)
-    try:
-        if config.postgres:
-            # Dedicated, non-public schema; no Data API grants needed.
+        # The pool commits or rolls back each checkout and returns it for reuse.
+        with _pool(config).connection() as raw:
+            conn = Connection(raw, True)
             conn.execute("SET LOCAL search_path TO thenquest, pg_catalog")
-        else:
-            raw.execute("BEGIN IMMEDIATE")
+            yield conn
+        return
+
+    raw = sqlite3.connect(config.sqlite_path, timeout=20)
+    raw.row_factory = sqlite3.Row
+    conn = Connection(raw, False)
+    try:
+        raw.execute("BEGIN IMMEDIATE")
         yield conn
         raw.commit()
     except BaseException:

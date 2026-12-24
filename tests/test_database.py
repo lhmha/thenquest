@@ -37,6 +37,23 @@ class DatabaseTests(unittest.TestCase):
             for table in ("attempts","ledger","video_history","gifts","users"):
                 c.execute(f"DELETE FROM {table}")
 
+    def test_batch_reads_and_connection_reuse(self):
+        with db(self.config) as c:
+            insert_user(c)
+            profile,count=c.read_many([
+                ("SELECT name FROM users WHERE uid=?",(STUDENT,)),
+                ("SELECT COUNT(*) AS n FROM users",()),
+            ])
+            self.assertEqual(profile.fetchone()["name"],"Học sinh")
+            self.assertEqual(count.fetchone()["n"],1)
+        if self.config.postgres:
+            # More checkouts than the pool capacity must reuse existing sessions.
+            pids=set()
+            for _ in range(10):
+                with db(self.config) as c:
+                    pids.add(c.execute("SELECT pg_backend_pid()").fetchone()[0])
+            self.assertLessEqual(len(pids),5)
+
     def test_record_best_score_and_duplicate(self):
         with db(self.config) as c:
             insert_user(c)

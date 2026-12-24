@@ -69,3 +69,10 @@ Script yêu cầu URL PostgreSQL qua nhập ẩn (hoặc lấy `THEN_DATABASE_UR
 python -m unittest discover -s tests -v
 ```
 CI dùng database PostgreSQL test riêng. Không chạy thử nghiệm trên DB production; test PostgreSQL từ chối URL không phải localhost và database `thenquest_test`. Cần xác nhận OAuth/Streamlit và kết nối project Supabase thật sau khi cấu hình.
+
+### Hiệu năng
+- PostgreSQL dùng pool kết nối có giới hạn (1–5 kết nối mỗi tiến trình) và Session pooler. Không phải mở lại kết nối cho từng thao tác.
+- Hồ sơ và điểm hiển thị được cache riêng trong **phiên** tối đa 15 giây; khi ghi hồ sơ, nộp bài hoặc nhận điểm, cache của phiên đó được xóa để đọc kết quả thật ngay. Không cache chéo tài khoản.
+- Bảng xếp hạng/giải thưởng được tải khi học sinh mở mục tương ứng, làm mới khi mở lại sau 20 giây. Kết quả tuần/tháng dùng một truy vấn chung. Báo cáo quản trị đọc trực tiếp database; chấm điểm và chống cộng điểm trùng giữ nguyên giao dịch.
+- Không cần chỉnh lại Streamlit Secrets hoặc tạo bảng mới khi cập nhật bản tối ưu. Lần mở đầu sau khi Streamlit ngủ vẫn có thể chậm do khởi động dịch vụ và tải nội dung.
+- Bộ kiểm thử bao gồm xác nhận không truy vấn lại ở rerun còn cache, tải xếp hạng theo yêu cầu, xóa cache đúng tài khoản, giao dịch điểm và tái sử dụng kết nối PostgreSQL.
